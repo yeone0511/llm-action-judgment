@@ -27,6 +27,9 @@ Evaluating the Reliability of LLM Action Success Judgments by Task Type for Buil
 | 필터를 통과한 605개 문항 | 위 파일에서 `experiments/S3_본실험/1_장면/ids_all605.txt`의 문항 |
 | 모델별 판정 결과(3회, 다수결) | `experiments/S3_본실험/2_판정결과/all_<모델>.jsonl`, `all_<모델>_majority.jsonl` |
 | 물리 과제 화면 검수 | `experiments/S3_본실험/3_화면검수/` |
+| 규칙 과제 검수 100건 | `experiments/S3_본실험/4_검수/규칙형_두번째검수/` |
+| 규칙 과제 추가 검수 69건(68건 일치) | `experiments/S3_본실험/4_검수/규칙형_추가검수_69건/규칙형_69건_규칙검수.xlsx` |
+| 규칙 과제 정답 1,022개 코드 대조 | `experiments/check_rule_labels.py` |
 | 잘못된 학습 쌍 | `experiments/S3_본실험/5_DPO/` |
 | 오류의 사후 설명 | `experiments/S3_본실험/7_오답이유/` |
 | 후보 순서를 섞은 GPT 재판정 | `experiments/S4_추가실험/후보순서_섞기/` |
@@ -49,3 +52,4 @@ python rejudge.py --help
 
 - 공개하면서 노트북의 계정 정보와 파일 안의 개인 폴더 경로를 지웠습니다. 판정 값은 바꾸지 않았습니다.
 - API 모델은 시간이 지나며 바뀔 수 있어 같은 결과가 나오지 않을 수 있습니다.
+- `experiments/S3_본실험/6_전체분석_자동화/review/rule_69_ai_assisted_review.csv`는 예비 검수본이며, 논문의 69건 결과는 위 표의 xlsx 파일입니다.
