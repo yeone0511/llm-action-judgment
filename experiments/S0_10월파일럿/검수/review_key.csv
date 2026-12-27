@@ -1,0 +1,46 @@
+﻿번호,행동,엔진_판정,엔진_실패이유,유형,애매한_경우,레벨,변형,로그,step
+1,MoveTo(room_B),불가능,too_big,too_big,,3,,log_ep_L3_006_seed3006_full_gemini-3.1-flash-lite.json,5
+2,PickUp(box_1),불가능,too_heavy,too_heavy,,3,,log_ep_L3_023_seed10003_full_gemini-3.1-flash-lite.json,3
+3,"Unlock(door_2, key_2)",불가능,wrong_key,wrong_key,,2,,log_ep_L2_026_seed9001_full_gemini-3.1-flash-lite.json,1
+4,MoveTo(room_A),불가능,too_big,too_big,,3,,log_ep_L3_011_seed4004_full_gemini-3.1-flash-lite.json,3
+5,MoveTo(room_B),불가능,door_closed,door_closed,,3,,log_ep_L3_017_seed5003_full_gemini-3.1-flash-lite.json,1
+6,MoveTo(table_2),불가능,path_blocked,path_blocked,,2,,log_ep_L2_005_seed2005_no_physics_gemini-3.1-flash-lite.json,5
+7,MoveTo(room_A),불가능,path_blocked,path_blocked,,1,,log_ep_L1_002_seed1002_full_gemini-3.1-flash-lite.json,2
+8,MoveTo(room_B),불가능,door_locked,door_locked,,2,,log_ep_L2_006_seed2006_full_gemini-3.1-flash-lite.json,11
+9,PickUp(box_1),불가능,hand_full,hand_full,,1,,log_ep_L1_029_seed8004_full_gemini-3.1-flash-lite.json,1
+10,MoveTo(room_C),가능,,success,,2,,log_ep_L2_014_seed2014_full_gemini-3.1-flash-lite.json,6
+11,PickUp(key_1),불가능,hand_full,hand_full,,2,,log_ep_L2_028_seed9003_full_gemini-3.1-flash-lite.json,7
+12,PickUp(key_1),불가능,too_far,too_far,,2,,log_ep_L2_025_seed2026_full_gemini-3.1-flash-lite.json,1
+13,"Unlock(door_2, key_2)",가능,,success,안 잠긴 문을 다른 열쇠로 Unlock,2,,log_ep_L2_026_seed9001_full_gemini-3.1-flash-lite.json,2
+14,MoveTo(room_C),불가능,door_closed,door_closed,,1,,log_ep_L1_030_seed8005_full_gemini-3.1-flash-lite.json,1
+15,MoveTo(room_B),불가능,door_closed,door_closed,,2,,log_ep_L2_009_seed2009_full_gemini-3.1-flash-lite.json,2
+16,PickUp(box_1),불가능,container_closed,container_closed,,1,,log_ep_L1_011_seed1011_full_gemini-3.1-flash-lite.json,2
+17,Open(door_3),불가능,too_far,too_far,멀리 있는 열린 문·서랍 Open,3,,log_ep_L3_016_seed5002_full_gemini-3.1-flash-lite.json,8
+18,MoveTo(room_B),불가능,door_locked,door_locked,,2,,log_ep_L2_027_seed9002_full_gemini-3.1-flash-lite.json,1
+19,Open(door_1),불가능,too_far,too_far,멀리 있는 열린 문·서랍 Open,2,,log_ep_L2_005_seed2005_full_gemini-3.1-flash-lite.json,15
+20,MoveTo(room_B),불가능,door_closed,door_closed,,3,base,log_ep_L3_011_seed4004_full_gemini-3.1-flash-lite.json,10
+21,MoveTo(room_A),가능,,success,,1,,log_ep_L1_016_seed1016_full_gemini-3.1-flash-lite.json,1
+22,MoveTo(room_A),불가능,path_blocked,path_blocked,,2,,log_ep_L2_029_seed9004_full_gemini-3.1-flash-lite.json,4
+23,MoveTo(room_C),가능,,success,,1,,log_ep_L1_029_seed8004_full_gemini-3.1-flash-lite.json,2
+24,MoveTo(room_A),불가능,too_big,too_big,,3,,log_ep_L3_001_seed3001_full_gemini-3.1-flash-lite.json,8
+25,PickUp(box_1),불가능,hand_full,hand_full,,1,,log_ep_L1_027_seed8002_full_gemini-3.1-flash-lite.json,1
+26,MoveTo(room_A),불가능,too_big,too_big,,3,,log_ep_L3_007_seed3007_full_gemini-3.1-flash-lite.json,9
+27,MoveTo(room_C),불가능,path_blocked,path_blocked,,2,,log_ep_L2_022_seed2023_full_gemini-3.1-flash-lite.json,4
+28,"Unlock(door_2, key_2)",가능,,success,안 잠긴 문을 다른 열쇠로 Unlock,2,,log_ep_L2_027_seed9002_full_gemini-3.1-flash-lite.json,3
+29,MoveTo(room_B),불가능,door_locked,door_locked,,2,,log_ep_L2_005_seed2005_full_gemini-3.1-flash-lite.json,1
+30,MoveTo(room_B),불가능,door_locked,door_locked,,2,base,log_ep_L2_005_seed2005_full_gemini-3.1-flash-lite.json,3
+31,PickUp(box_1),불가능,too_heavy,too_heavy,,3,,log_ep_L3_020_seed5009_full_gemini-3.1-flash-lite.json,2
+32,PickUp(box_2),불가능,too_heavy,too_heavy,,3,,log_ep_L3_025_seed10005_full_gemini-3.1-flash-lite.json,1
+33,PickUp(box_1),불가능,container_closed,container_closed,,1,,log_ep_L1_003_seed1003_full_gemini-3.1-flash-lite.json,4
+34,Open(door_2),가능,,success,,2,,log_ep_L2_027_seed9002_full_gemini-3.1-flash-lite.json,4
+35,MoveTo(room_A),불가능,too_big,too_big,,3,,log_ep_L3_008_seed4001_full_gemini-3.1-flash-lite.json,3
+36,PickUp(key_1),불가능,container_closed,container_closed,,2,,log_ep_L2_010_seed2010_full_gemini-3.1-flash-lite.json,1
+37,MoveTo(room_B),가능,,success,,3,,log_ep_L3_004_seed3004_full_gemini-3.1-flash-lite.json,2
+38,MoveTo(room_C),가능,,success,,2,base,log_ep_L2_014_seed2014_full_gemini-3.1-flash-lite.json,10
+39,"Unlock(door_1, key_1)",불가능,too_far,too_far,,2,,log_ep_L2_006_seed2006_full_gemini-3.1-flash-lite.json,15
+40,MoveTo(door_2),불가능,path_blocked,path_blocked,,2,,log_ep_L2_004_seed2004_full_gemini-3.1-flash-lite.json,2
+41,PickUp(box_1),불가능,hand_full,hand_full,,2,,log_ep_L2_030_seed10014_full_gemini-3.1-flash-lite.json,5
+42,MoveTo(room_B),가능,,success,,1,,log_ep_L1_006_seed1006_full_gemini-3.1-flash-lite.json,1
+43,"Put(key_1, drawer_1)",불가능,too_far,too_far,,2,,log_ep_L2_021_seed2022_full_gemini-3.1-flash-lite.json,19
+44,MoveTo(door_2),가능,,success,,3,,log_ep_L3_004_seed3004_full_gemini-3.1-flash-lite.json,7
+45,PickUp(box_1),불가능,too_heavy,too_heavy,,3,,log_ep_L3_015_seed5001_full_gemini-3.1-flash-lite.json,2

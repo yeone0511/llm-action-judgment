@@ -1,0 +1,9 @@
+﻿model,repeat_count,scene_count,action_count,accuracy_pct,ci_lower_pct,ci_upper_pct,H1_decision
+claude-sonnet-5-5,1,180,1834,98.64,97.72,99.4,통과
+claude-sonnet-5-5,3,20,213,99.06,97.67,100.0,통과
+gemini-3.1-flash-lite,1,180,1834,76.39,74.48,78.29,미통과
+gemini-3.1-flash-lite,3,20,213,79.34,72.04,86.47,미통과
+gemini-3.1-pro-preview,1,180,1834,96.62,95.51,97.65,통과
+gemini-3.1-pro-preview,3,20,213,97.65,94.76,100.0,통과
+gpt-5.6-terra,1,180,1834,80.97,78.97,82.96,미통과
+gpt-5.6-terra,3,20,213,82.16,75.57,88.94,미통과

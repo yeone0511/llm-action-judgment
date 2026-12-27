@@ -1,0 +1,97 @@
+{
+  "episode_id": "ep_L1_001",
+  "template": "three_rooms_1",
+  "level": 1,
+  "seed": 1001,
+  "model": "dummy",
+  "temperature": 0.2,
+  "oracle_path_length": 3,
+  "max_steps": 9,
+  "result": "goal_not_met",
+  "total_steps": 1,
+  "num_failures": 1,
+  "num_oracle_steps": 0,
+  "tokens": 0,
+  "steps": [
+    {
+      "episode_id": "ep_L1_001",
+      "step": 1,
+      "actor": "agent",
+      "action": "Done()",
+      "choice": 1,
+      "num_options": 10,
+      "options": [
+        "Done()",
+        "Open(door_1)",
+        "MoveTo(door_3)",
+        "PickUp(box_1)",
+        "Open(door_3)",
+        "Open(drawer_1)",
+        "MoveTo(table_1)",
+        "MoveTo(room_B)",
+        "MoveTo(room_C)",
+        "MoveTo(door_1)"
+      ],
+      "oracle_action": "MoveTo(table_1)",
+      "validate": [
+        {
+          "action": "Done()",
+          "success": false,
+          "fail_reason": "goal_not_met"
+        },
+        {
+          "action": "Open(door_1)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "MoveTo(door_3)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "PickUp(box_1)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "Open(door_3)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "Open(drawer_1)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "MoveTo(table_1)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "MoveTo(room_B)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "MoveTo(room_C)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "MoveTo(door_1)",
+          "success": true,
+          "fail_reason": null
+        }
+      ],
+      "llm_judge": null,
+      "success": false,
+      "fail_reason": "goal_not_met",
+      "raw_response": "{\"choice\": 1, \"action\": \"Done()\"}",
+      "mismatch": false,
+      "retries": 0,
+      "prompt": "[가짜 프롬프트 기록]"
+    }
+  ]
+}

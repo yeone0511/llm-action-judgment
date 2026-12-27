@@ -1,0 +1,43 @@
+﻿model,비교 유형,최종 오류 유형,건수
+claude-sonnet-5-5,성공·실패 판정 불일치,Done 목표 판정,1
+claude-sonnet-5-5,성공·실패 판정 불일치,near 대상,38
+claude-sonnet-5-5,성공·실패 판정 불일치,near 범위,1
+claude-sonnet-5-5,성공·실패 판정 불일치,상태 읽기 후보,7
+claude-sonnet-5-5,성공·실패 판정 불일치,소지·무게 제약,1
+claude-sonnet-5-5,성공·실패 판정 불일치,이동 규칙 오류,3
+claude-sonnet-5-5,성공·실패 판정 불일치,이동·크기 제약,27
+claude-sonnet-5-5,실패 사유만 불일치,near 조건 오판,9
+claude-sonnet-5-5,실패 사유만 불일치,상태·조건 판정 불일치,3
+gemini-3.1-flash-lite,성공·실패 판정 불일치,Done 목표 판정,38
+gemini-3.1-flash-lite,성공·실패 판정 불일치,near 대상,572
+gemini-3.1-flash-lite,성공·실패 판정 불일치,near 범위,47
+gemini-3.1-flash-lite,성공·실패 판정 불일치,상태 읽기 후보,51
+gemini-3.1-flash-lite,성공·실패 판정 불일치,소지·무게 제약,20
+gemini-3.1-flash-lite,성공·실패 판정 불일치,이동 규칙 오류,19
+gemini-3.1-flash-lite,성공·실패 판정 불일치,이동·크기 제약,99
+gemini-3.1-flash-lite,성공·실패 판정 불일치,추가 검수,7
+gemini-3.1-flash-lite,실패 사유만 불일치,near 조건 오판,21
+gemini-3.1-flash-lite,실패 사유만 불일치,상태·조건 판정 불일치,15
+gemini-3.1-flash-lite,실패 사유만 불일치,추가 검수,6
+gemini-3.1-flash-lite,실패 사유만 불일치,판정 우선순위 후보,50
+gemini-3.1-pro-preview,성공·실패 판정 불일치,Done 목표 판정,4
+gemini-3.1-pro-preview,성공·실패 판정 불일치,near 대상,60
+gemini-3.1-pro-preview,성공·실패 판정 불일치,near 범위,8
+gemini-3.1-pro-preview,성공·실패 판정 불일치,상태 읽기 후보,4
+gemini-3.1-pro-preview,성공·실패 판정 불일치,소지·무게 제약,6
+gemini-3.1-pro-preview,성공·실패 판정 불일치,이동 규칙 오류,9
+gemini-3.1-pro-preview,성공·실패 판정 불일치,이동·크기 제약,2
+gemini-3.1-pro-preview,실패 사유만 불일치,near 조건 오판,14
+gemini-3.1-pro-preview,실패 사유만 불일치,상태·조건 판정 불일치,1
+gemini-3.1-pro-preview,실패 사유만 불일치,추가 검수,1
+gemini-3.1-pro-preview,실패 사유만 불일치,판정 우선순위 후보,3
+gpt-5.6-terra,성공·실패 판정 불일치,Done 목표 판정,33
+gpt-5.6-terra,성공·실패 판정 불일치,near 대상,507
+gpt-5.6-terra,성공·실패 판정 불일치,near 범위,84
+gpt-5.6-terra,성공·실패 판정 불일치,상태 읽기 후보,34
+gpt-5.6-terra,성공·실패 판정 불일치,소지·무게 제약,6
+gpt-5.6-terra,성공·실패 판정 불일치,이동 규칙 오류,1
+gpt-5.6-terra,성공·실패 판정 불일치,이동·크기 제약,43
+gpt-5.6-terra,실패 사유만 불일치,near 조건 오판,42
+gpt-5.6-terra,실패 사유만 불일치,상태·조건 판정 불일치,14
+gpt-5.6-terra,실패 사유만 불일치,판정 우선순위 후보,13

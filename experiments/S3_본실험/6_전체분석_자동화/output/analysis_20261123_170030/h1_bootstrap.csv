@@ -1,0 +1,13 @@
+﻿model,task_group,repeat_count,scene_count,action_count,accuracy_pct,ci_lower_pct,ci_upper_pct,H1_decision
+claude-sonnet-5-5,계산형,3,54,301,99.0,97.69,100.0,통과
+claude-sonnet-5-5,규칙형,3,100,1022,97.75,96.0,99.14,통과
+claude-sonnet-5-5,충돌형,3,62,304,68.75,63.67,73.81,미통과
+gemini-3.1-flash-lite,계산형,3,54,301,55.48,50.17,60.66,미통과
+gemini-3.1-flash-lite,규칙형,3,100,1022,72.11,69.78,74.39,미통과
+gemini-3.1-flash-lite,충돌형,3,62,304,73.36,67.45,79.02,미통과
+gemini-3.1-pro-preview,계산형,3,54,301,96.35,93.69,98.68,통과
+gemini-3.1-pro-preview,규칙형,3,100,1022,97.65,96.24,98.86,통과
+gemini-3.1-pro-preview,충돌형,3,62,304,60.2,54.82,65.7,미통과
+gpt-5.6-terra,계산형,3,54,301,99.0,97.71,100.0,통과
+gpt-5.6-terra,규칙형,3,100,1022,77.01,74.66,79.36,미통과
+gpt-5.6-terra,충돌형,3,62,304,67.76,62.83,72.76,미통과

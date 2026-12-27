@@ -1,0 +1,12 @@
+{
+  "pairing_policy": "all_success_x_failure",
+  "rule_failure_policy": "all_failures",
+  "previous_results_archive": "공유_S3_본실험/5_DPO/previous_documented_physical_errors.zip",
+  "physics_input": "공유_S3_본실험/1_장면/main_physics_1121_cut.jsonl",
+  "majority_dir": "공유_S3_본실험/2_판정결과",
+  "physics_test_input": "공유_S1(1116)/physics/physics_samples_12.jsonl",
+  "physics_test_limit": 10,
+  "rule_test_input": "공유_S1(1116)/13_llm_pipeline/rejudge/2026-10-22/pilot_anthropic_low.jsonl",
+  "rule_log_roots": ["본수집전_백업_1120/2_샘플/규칙형_10월로그", "공유_S2/LLM_logs"],
+  "policy_sources": ["02_형식문서/형식문서_v3.pdf", "99_예전파일/15_dpo_pairs/README.md", "본수집전_백업_1120/6_판정코드/rejudge.py"]
+}

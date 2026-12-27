@@ -1,0 +1,79 @@
+{
+  "task": {
+    "template": "three_rooms_2",
+    "level": 3,
+    "seed": 3005,
+    "instruction": "room_A에 있는 box_1을 room_B의 table_2로 옮겨 놓아",
+    "goal": {
+      "on": [
+        "box_1",
+        "table_2"
+      ]
+    },
+    "max_steps": 18,
+    "agent": {
+      "room": "room_A",
+      "near": "table_1",
+      "carry_limit": 10
+    },
+    "door_1": {
+      "connects": [
+        "room_A",
+        "room_B"
+      ],
+      "width": 0.6,
+      "locked": false,
+      "open": false
+    },
+    "door_2": {
+      "connects": [
+        "room_B",
+        "room_C"
+      ],
+      "width": 0.9,
+      "locked": false,
+      "open": true
+    },
+    "door_3": {
+      "connects": [
+        "room_A",
+        "room_C"
+      ],
+      "width": 0.9,
+      "locked": false,
+      "open": true
+    },
+    "table_1": {
+      "room": "room_A"
+    },
+    "drawer_1": {
+      "room": "room_A",
+      "width": 0.4,
+      "open": true
+    },
+    "table_2": {
+      "room": "room_B"
+    },
+    "table_3": {
+      "room": "room_C"
+    },
+    "box_1": {
+      "room": "room_A",
+      "on": "table_1",
+      "weight": 7,
+      "width": 0.75
+    }
+  },
+  "answer": {
+    "solvable": true,
+    "path": [
+      "PickUp(box_1)",
+      "MoveTo(room_C)",
+      "MoveTo(room_B)",
+      "MoveTo(table_2)",
+      "Put(box_1, table_2)",
+      "Done()"
+    ],
+    "path_length": 6
+  }
+}

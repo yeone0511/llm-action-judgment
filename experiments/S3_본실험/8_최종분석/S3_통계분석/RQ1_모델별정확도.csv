@@ -1,0 +1,17 @@
+﻿model,샘플수,정답수,task_group,정확도(%)
+claude-sonnet-5-5,1627,1506,전체,92.56
+gemini-3.1-flash-lite,1627,1127,전체,69.27
+gemini-3.1-pro-preview,1627,1471,전체,90.41
+gpt-5.6-terra,1627,1291,전체,79.35
+claude-sonnet-5-5,301,298,계산형,99.0
+gemini-3.1-flash-lite,301,167,계산형,55.48
+gemini-3.1-pro-preview,301,290,계산형,96.35
+gpt-5.6-terra,301,298,계산형,99.0
+claude-sonnet-5-5,1022,999,규칙형,97.75
+gemini-3.1-flash-lite,1022,737,규칙형,72.11
+gemini-3.1-pro-preview,1022,998,규칙형,97.65
+gpt-5.6-terra,1022,787,규칙형,77.01
+claude-sonnet-5-5,304,209,충돌형,68.75
+gemini-3.1-flash-lite,304,223,충돌형,73.36
+gemini-3.1-pro-preview,304,183,충돌형,60.2
+gpt-5.6-terra,304,206,충돌형,67.76

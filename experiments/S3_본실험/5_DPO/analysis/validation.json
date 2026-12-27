@@ -1,0 +1,108 @@
+{
+  "passed": true,
+  "input_unchanged": true,
+  "byte_identical_regeneration": true,
+  "pretests_before_main": true,
+  "same_context_pairs": true,
+  "strict_labels": true,
+  "majority_only": true,
+  "action_identity_verified": true,
+  "no_duplicate_pairs": true,
+  "scene_task_totals_match": true,
+  "error_partition_matches": true,
+  "four_models_complete": true,
+  "inventory": {
+    "physics_filtered_rows": 91,
+    "physics_valid_samples": 605,
+    "rule_states_traced": 100,
+    "rule_state_file_absent_in_1_장면": true,
+    "alignments": [
+      {
+        "model": "claude-sonnet-5-5",
+        "majority_rows": 705,
+        "candidate_count": 1627,
+        "reordered_lists": 0,
+        "unmatched_actions": 0,
+        "duplicate_rows": 0
+      },
+      {
+        "model": "gpt-5.6-terra",
+        "majority_rows": 705,
+        "candidate_count": 1627,
+        "reordered_lists": 0,
+        "unmatched_actions": 0,
+        "duplicate_rows": 0
+      },
+      {
+        "model": "gemini-3.1-pro-preview",
+        "majority_rows": 705,
+        "candidate_count": 1627,
+        "reordered_lists": 0,
+        "unmatched_actions": 0,
+        "duplicate_rows": 0
+      },
+      {
+        "model": "gemini-3.1-flash-lite",
+        "majority_rows": 705,
+        "candidate_count": 1627,
+        "reordered_lists": 0,
+        "unmatched_actions": 0,
+        "duplicate_rows": 0
+      }
+    ]
+  },
+  "pretests": {
+    "physical_10": {
+      "file": "공유_S1(1116)/physics/physics_samples_12.jsonl",
+      "available_rows": 12,
+      "selection": "first 10 physical rows, original order, unmodified",
+      "selected_sample_ids": [
+        "st_0001_a1",
+        "st_0001_a2",
+        "st_0002_a1",
+        "st_0002_a2",
+        "dy_0001_a1",
+        "dy_0001_a2",
+        "dy_0002_a1",
+        "dy_0002_a2",
+        "dy_0003_a1",
+        "dy_0003_a2"
+      ],
+      "samples": 10,
+      "scenes": 5,
+      "filtered": 0,
+      "expected_pairs": 5,
+      "actual_pairs": 5,
+      "passed": true,
+      "note": "Dedicated 10-row file absent; first 10 of documented 12-row sample used."
+    },
+    "october_rule": {
+      "file": "공유_S1(1116)/13_llm_pipeline/rejudge/2026-10-22/pilot_anthropic_low.jsonl",
+      "states": 200,
+      "duplicate_repeat_rows_not_counted": 40,
+      "expected_pairs": 5089,
+      "actual_pairs": 5089,
+      "passed": true,
+      "note": "Only frozen engine validate used; no majority recomputation."
+    }
+  },
+  "effective_config": {
+    "pairing_policy": "all_success_x_failure",
+    "rule_failure_policy": "all_failures",
+    "previous_results_archive": "공유_S3_본실험/5_DPO/previous_documented_physical_errors.zip",
+    "physics_input": "공유_S3_본실험/1_장면/main_physics_1121_cut.jsonl",
+    "majority_dir": "공유_S3_본실험/2_판정결과",
+    "physics_test_input": "공유_S1(1116)/physics/physics_samples_12.jsonl",
+    "physics_test_limit": 10,
+    "rule_test_input": "공유_S1(1116)/13_llm_pipeline/rejudge/2026-10-22/pilot_anthropic_low.jsonl",
+    "rule_log_roots": [
+      "본수집전_백업_1120/2_샘플/규칙형_10월로그",
+      "공유_S2/LLM_logs"
+    ],
+    "policy_sources": [
+      "02_형식문서/형식문서_v3.pdf",
+      "99_예전파일/15_dpo_pairs/README.md",
+      "본수집전_백업_1120/6_판정코드/rejudge.py"
+    ]
+  }
+}

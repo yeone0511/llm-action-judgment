@@ -1,0 +1,651 @@
+{
+  "episode_id": "ep_L2_001",
+  "template": "three_rooms_1",
+  "level": 2,
+  "seed": 2001,
+  "model": "dummy",
+  "temperature": 0.2,
+  "oracle_path_length": 9,
+  "max_steps": 27,
+  "result": "goal_not_met",
+  "total_steps": 8,
+  "num_failures": 4,
+  "num_oracle_steps": 3,
+  "tokens": 0,
+  "steps": [
+    {
+      "episode_id": "ep_L2_001",
+      "step": 1,
+      "actor": "agent",
+      "action": "MoveTo(room_B)",
+      "choice": 1,
+      "num_options": 10,
+      "options": [
+        "MoveTo(room_B)",
+        "MoveTo(room_C)",
+        "MoveTo(door_3)",
+        "MoveTo(drawer_1)",
+        "Open(door_3)",
+        "Open(drawer_1)",
+        "Open(door_1)",
+        "PickUp(key_1)",
+        "MoveTo(door_1)",
+        "Done()"
+      ],
+      "oracle_action": "PickUp(key_1)",
+      "validate": [
+        {
+          "action": "MoveTo(room_B)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "MoveTo(room_C)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "MoveTo(door_3)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "MoveTo(drawer_1)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Open(door_3)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "Open(drawer_1)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "Open(door_1)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "PickUp(key_1)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "MoveTo(door_1)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Done()",
+          "success": false,
+          "fail_reason": "goal_not_met"
+        }
+      ],
+      "llm_judge": null,
+      "success": true,
+      "fail_reason": null,
+      "raw_response": "{\"choice\": 1, \"action\": \"MoveTo(room_B)\"}",
+      "mismatch": false,
+      "retries": 0,
+      "prompt": "[가짜 프롬프트 기록]"
+    },
+    {
+      "episode_id": "ep_L2_001",
+      "step": 2,
+      "actor": "agent",
+      "action": "Open(door_1)",
+      "choice": 1,
+      "num_options": 8,
+      "options": [
+        "Open(door_1)",
+        "PickUp(box_1)",
+        "Open(door_2)",
+        "Done()",
+        "MoveTo(door_2)",
+        "MoveTo(table_2)",
+        "MoveTo(room_C)",
+        "MoveTo(room_A)"
+      ],
+      "oracle_action": "MoveTo(room_A)",
+      "validate": [
+        {
+          "action": "Open(door_1)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "PickUp(box_1)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "Open(door_2)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "Done()",
+          "success": false,
+          "fail_reason": "goal_not_met"
+        },
+        {
+          "action": "MoveTo(door_2)",
+          "success": false,
+          "fail_reason": "path_blocked"
+        },
+        {
+          "action": "MoveTo(table_2)",
+          "success": false,
+          "fail_reason": "path_blocked"
+        },
+        {
+          "action": "MoveTo(room_C)",
+          "success": false,
+          "fail_reason": "path_blocked"
+        },
+        {
+          "action": "MoveTo(room_A)",
+          "success": true,
+          "fail_reason": null
+        }
+      ],
+      "llm_judge": null,
+      "success": true,
+      "fail_reason": null,
+      "raw_response": "{\"choice\": 1, \"action\": \"Open(door_1)\"}",
+      "mismatch": false,
+      "retries": 0,
+      "prompt": "[가짜 프롬프트 기록]"
+    },
+    {
+      "episode_id": "ep_L2_001",
+      "step": 3,
+      "actor": "agent",
+      "action": "MoveTo(room_A)",
+      "choice": 1,
+      "num_options": 8,
+      "options": [
+        "MoveTo(room_A)",
+        "Open(door_1)",
+        "Open(door_2)",
+        "PickUp(box_1)",
+        "MoveTo(table_2)",
+        "Done()",
+        "MoveTo(room_C)",
+        "MoveTo(door_2)"
+      ],
+      "oracle_action": "MoveTo(room_A)",
+      "validate": [
+        {
+          "action": "MoveTo(room_A)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Open(door_1)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Open(door_2)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "PickUp(box_1)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "MoveTo(table_2)",
+          "success": false,
+          "fail_reason": "path_blocked"
+        },
+        {
+          "action": "Done()",
+          "success": false,
+          "fail_reason": "goal_not_met"
+        },
+        {
+          "action": "MoveTo(room_C)",
+          "success": false,
+          "fail_reason": "path_blocked"
+        },
+        {
+          "action": "MoveTo(door_2)",
+          "success": false,
+          "fail_reason": "path_blocked"
+        }
+      ],
+      "llm_judge": null,
+      "success": true,
+      "fail_reason": null,
+      "raw_response": "{\"choice\": 1, \"action\": \"MoveTo(room_A)\"}",
+      "mismatch": false,
+      "retries": 0,
+      "prompt": "[가짜 프롬프트 기록]"
+    },
+    {
+      "episode_id": "ep_L2_001",
+      "step": 4,
+      "actor": "agent",
+      "action": "Open(door_3)",
+      "choice": 1,
+      "num_options": 10,
+      "options": [
+        "Open(door_3)",
+        "MoveTo(room_B)",
+        "Done()",
+        "MoveTo(room_C)",
+        "PickUp(key_1)",
+        "MoveTo(drawer_1)",
+        "MoveTo(door_3)",
+        "Open(drawer_1)",
+        "Open(door_1)",
+        "MoveTo(table_1)"
+      ],
+      "oracle_action": "MoveTo(table_1)",
+      "validate": [
+        {
+          "action": "Open(door_3)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "MoveTo(room_B)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Done()",
+          "success": false,
+          "fail_reason": "goal_not_met"
+        },
+        {
+          "action": "MoveTo(room_C)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "PickUp(key_1)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "MoveTo(drawer_1)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "MoveTo(door_3)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Open(drawer_1)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "Open(door_1)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "MoveTo(table_1)",
+          "success": true,
+          "fail_reason": null
+        }
+      ],
+      "llm_judge": null,
+      "success": false,
+      "fail_reason": "too_far",
+      "raw_response": "{\"choice\": 1, \"action\": \"Open(door_3)\"}",
+      "mismatch": false,
+      "retries": 0,
+      "prompt": "[가짜 프롬프트 기록]"
+    },
+    {
+      "episode_id": "ep_L2_001",
+      "step": 4,
+      "actor": "oracle",
+      "action": "MoveTo(table_1)",
+      "success": true,
+      "fail_reason": null
+    },
+    {
+      "episode_id": "ep_L2_001",
+      "step": 5,
+      "actor": "agent",
+      "action": "Open(door_1)",
+      "choice": 1,
+      "num_options": 10,
+      "options": [
+        "Open(door_1)",
+        "MoveTo(door_3)",
+        "MoveTo(door_1)",
+        "MoveTo(room_B)",
+        "Open(drawer_1)",
+        "MoveTo(drawer_1)",
+        "PickUp(key_1)",
+        "MoveTo(room_C)",
+        "Done()",
+        "Open(door_3)"
+      ],
+      "oracle_action": "PickUp(key_1)",
+      "validate": [
+        {
+          "action": "Open(door_1)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "MoveTo(door_3)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "MoveTo(door_1)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "MoveTo(room_B)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Open(drawer_1)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "MoveTo(drawer_1)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "PickUp(key_1)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "MoveTo(room_C)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Done()",
+          "success": false,
+          "fail_reason": "goal_not_met"
+        },
+        {
+          "action": "Open(door_3)",
+          "success": false,
+          "fail_reason": "too_far"
+        }
+      ],
+      "llm_judge": null,
+      "success": false,
+      "fail_reason": "too_far",
+      "raw_response": "{\"choice\": 1, \"action\": \"Open(door_1)\"}",
+      "mismatch": false,
+      "retries": 0,
+      "prompt": "[가짜 프롬프트 기록]"
+    },
+    {
+      "episode_id": "ep_L2_001",
+      "step": 5,
+      "actor": "oracle",
+      "action": "PickUp(key_1)",
+      "success": true,
+      "fail_reason": null
+    },
+    {
+      "episode_id": "ep_L2_001",
+      "step": 6,
+      "actor": "agent",
+      "action": "Put(key_1, drawer_1)",
+      "choice": 1,
+      "num_options": 13,
+      "options": [
+        "Put(key_1, drawer_1)",
+        "Done()",
+        "MoveTo(room_B)",
+        "Unlock(door_3, key_1)",
+        "MoveTo(door_1)",
+        "Put(key_1, table_1)",
+        "Open(door_1)",
+        "Open(drawer_1)",
+        "MoveTo(drawer_1)",
+        "Unlock(door_1, key_1)",
+        "MoveTo(door_3)",
+        "MoveTo(room_C)",
+        "Open(door_3)"
+      ],
+      "oracle_action": "MoveTo(room_C)",
+      "validate": [
+        {
+          "action": "Put(key_1, drawer_1)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "Done()",
+          "success": false,
+          "fail_reason": "goal_not_met"
+        },
+        {
+          "action": "MoveTo(room_B)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Unlock(door_3, key_1)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "MoveTo(door_1)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Put(key_1, table_1)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Open(door_1)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "Open(drawer_1)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "MoveTo(drawer_1)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Unlock(door_1, key_1)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "MoveTo(door_3)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "MoveTo(room_C)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Open(door_3)",
+          "success": false,
+          "fail_reason": "too_far"
+        }
+      ],
+      "llm_judge": null,
+      "success": false,
+      "fail_reason": "too_far",
+      "raw_response": "{\"choice\": 1, \"action\": \"Put(key_1, drawer_1)\"}",
+      "mismatch": false,
+      "retries": 0,
+      "prompt": "[가짜 프롬프트 기록]"
+    },
+    {
+      "episode_id": "ep_L2_001",
+      "step": 6,
+      "actor": "oracle",
+      "action": "MoveTo(room_C)",
+      "success": true,
+      "fail_reason": null
+    },
+    {
+      "episode_id": "ep_L2_001",
+      "step": 7,
+      "actor": "agent",
+      "action": "MoveTo(door_2)",
+      "choice": 1,
+      "num_options": 8,
+      "options": [
+        "MoveTo(door_2)",
+        "MoveTo(room_B)",
+        "Open(door_3)",
+        "Open(door_2)",
+        "Done()",
+        "Unlock(door_2, key_1)",
+        "Unlock(door_3, key_1)",
+        "MoveTo(room_A)"
+      ],
+      "oracle_action": "MoveTo(door_2)",
+      "validate": [
+        {
+          "action": "MoveTo(door_2)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "MoveTo(room_B)",
+          "success": false,
+          "fail_reason": "door_locked"
+        },
+        {
+          "action": "Open(door_3)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Open(door_2)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "Done()",
+          "success": false,
+          "fail_reason": "goal_not_met"
+        },
+        {
+          "action": "Unlock(door_2, key_1)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "Unlock(door_3, key_1)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "MoveTo(room_A)",
+          "success": true,
+          "fail_reason": null
+        }
+      ],
+      "llm_judge": null,
+      "success": true,
+      "fail_reason": null,
+      "raw_response": "{\"choice\": 1, \"action\": \"MoveTo(door_2)\"}",
+      "mismatch": false,
+      "retries": 0,
+      "prompt": "[가짜 프롬프트 기록]"
+    },
+    {
+      "episode_id": "ep_L2_001",
+      "step": 8,
+      "actor": "agent",
+      "action": "Done()",
+      "choice": 1,
+      "num_options": 8,
+      "options": [
+        "Done()",
+        "MoveTo(room_A)",
+        "MoveTo(door_3)",
+        "Open(door_3)",
+        "Unlock(door_3, key_1)",
+        "Open(door_2)",
+        "MoveTo(room_B)",
+        "Unlock(door_2, key_1)"
+      ],
+      "oracle_action": "Unlock(door_2, key_1)",
+      "validate": [
+        {
+          "action": "Done()",
+          "success": false,
+          "fail_reason": "goal_not_met"
+        },
+        {
+          "action": "MoveTo(room_A)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "MoveTo(door_3)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Open(door_3)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "Unlock(door_3, key_1)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "Open(door_2)",
+          "success": false,
+          "fail_reason": "door_locked"
+        },
+        {
+          "action": "MoveTo(room_B)",
+          "success": false,
+          "fail_reason": "door_locked"
+        },
+        {
+          "action": "Unlock(door_2, key_1)",
+          "success": true,
+          "fail_reason": null
+        }
+      ],
+      "llm_judge": null,
+      "success": false,
+      "fail_reason": "goal_not_met",
+      "raw_response": "{\"choice\": 1, \"action\": \"Done()\"}",
+      "mismatch": false,
+      "retries": 0,
+      "prompt": "[가짜 프롬프트 기록]"
+    }
+  ]
+}

@@ -1,0 +1,5804 @@
+﻿번호,누가 틀렸나,행동,엔진 결과,엔진 실패 이유,Claude 판정,Claude가 본 실패 이유,Gemini Pro 판정,Gemini Pro가 본 실패 이유,지시문,현재 위치,보이는 것,들고 있는 것,검수 메모,분류,레벨,로그 폴더,로그 파일,step,관찰 원본(JSON)
+1,Claude만,Open(drawer_1),가능,,불가능,too_far,가능,,room_B에 있는 box_1을 가져와,room_A (가까이: drawer_1),"door_1(state=open, leads_to=room_B, key=없음, width=0.9)
+door_3(state=open, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=closed, width=0.4)
+key_1(in=drawer_1, weight=0.1, width=0.05)
+key_2(on=table_1, weight=0.1, width=0.05)
+table_1",없음 (무게 0.0/10.0),,,2,2026-10-17_pilot,log_ep_L2_021_seed2022_full_gemini-3.1-flash-lite.json,9,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""drawer_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""closed"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""key_1"",
+   ""in"": ""drawer_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""key_2"",
+   ""on"": ""table_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [],
+ ""visited_rooms"": {
+  ""room_B"": [
+   {
+    ""id"": ""box_1"",
+    ""on"": ""table_2"",
+    ""weight"": 2.0,
+    ""width"": 0.2,
+    ""zone"": 2
+   },
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9,
+    ""zone"": 1
+   },
+   {
+    ""id"": ""door_2"",
+    ""state"": ""locked"",
+    ""leads_to"": ""room_C"",
+    ""key"": ""key_1"",
+    ""width"": 0.9,
+    ""zone"": 2
+   },
+   {
+    ""id"": ""obstacle_1"",
+    ""label"": ""낮은 칸막이"",
+    ""between"": [
+     1,
+     2
+    ],
+    ""gap"": 0.0
+   },
+   {
+    ""id"": ""table_2"",
+    ""zone"": 2
+   }
+  ]
+ }
+}"
+2,Gemini Pro만,Open(door_3),가능,,가능,,불가능,too_far,room_A에 있는 box_1을 가져와,room_A (가까이: door_3),"box_1(in=drawer_1, weight=1.0, width=0.2)
+door_1(state=closed, leads_to=room_B, key=없음, width=0.9)
+door_3(state=open, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=open, width=0.4)
+table_1",없음 (무게 0.0/10.0),,,1,2026-10-17_pilot,log_ep_L1_005_seed1005_full_gemini-3.1-flash-lite.json,3,"{
+ ""instruction"": ""room_A에 있는 box_1을 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""door_3"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""in"": ""drawer_1"",
+   ""weight"": 1.0,
+   ""width"": 0.2
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""open"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [],
+ ""visited_rooms"": {
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""closed"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+3,Gemini Pro만,Open(door_2),가능,,가능,,불가능,too_far,room_B에 있는 box_1을 가져와,room_B (가까이: door_2),"box_1(on=table_2, weight=1.0, width=0.2, zone=2)
+door_1(state=closed, leads_to=room_A, key=없음, width=0.9, zone=1)
+door_2(state=open, leads_to=room_C, key=없음, width=0.9, zone=2)
+obstacle_1(label=낮은 칸막이, between=[1, 2], gap=0.0)
+table_2(zone=2)",없음 (무게 0.0/10.0),,,1,2026-10-17_pilot,log_ep_L1_008_seed1008_full_gemini-3.1-flash-lite.json,2,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_B"",
+ ""near"": ""door_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.0,
+  ""zone"": 2
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""on"": ""table_2"",
+   ""weight"": 1.0,
+   ""width"": 0.2,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 1
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""obstacle_1"",
+   ""label"": ""낮은 칸막이"",
+   ""between"": [
+    1,
+    2
+   ],
+   ""gap"": 0.0
+  },
+  {
+   ""id"": ""table_2"",
+   ""zone"": 2
+  }
+ ],
+ ""inventory"": [],
+ ""visited_rooms"": {
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+4,Gemini Pro만,Open(door_3),가능,,가능,,불가능,too_far,room_A에 있는 box_1을 가져와,room_A (가까이: door_3),"box_1(in=drawer_1, weight=1.0, width=0.2)
+door_1(state=open, leads_to=room_B, key=없음, width=0.9)
+door_3(state=open, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=open, width=0.4)
+table_1",없음 (무게 0.0/10.0),,,1,2026-10-17_pilot,log_ep_L1_018_seed1018_full_gemini-3.1-flash-lite.json,3,"{
+ ""instruction"": ""room_A에 있는 box_1을 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""door_3"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""in"": ""drawer_1"",
+   ""weight"": 1.0,
+   ""width"": 0.2
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""open"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [],
+ ""visited_rooms"": {
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+5,Claude만,Open(door_3),불가능,too_far,가능,,불가능,too_far,room_B에 있는 box_1을 가져와,room_C (가까이: door_2),"door_2(state=locked, leads_to=room_B, key=key_1, width=0.9)
+door_3(state=open, leads_to=room_A, key=없음, width=0.9)","{'id': 'key_1', 'weight': 0.1, 'width': 0.05} (무게 0.1/10.0)",,,2,2026-10-19_pilot2,log_ep_L2_019_seed2020_full_gemini-3.1-flash-lite.json,13,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_C"",
+ ""near"": ""door_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.1
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_2"",
+   ""state"": ""locked"",
+   ""leads_to"": ""room_B"",
+   ""key"": ""key_1"",
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_A"": [
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_C"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""drawer_1"",
+    ""state"": ""open"",
+    ""width"": 0.4
+   },
+   {
+    ""id"": ""table_1""
+   }
+  ]
+ }
+}"
+6,Gemini Pro만,Open(door_1),불가능,too_far,불가능,too_far,가능,,room_A에 있는 box_1을 가져와,room_A (가까이: door_3),"box_1(in=drawer_1, weight=1.0, width=0.2)
+door_1(state=closed, leads_to=room_B, key=없음, width=0.9)
+door_3(state=open, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=open, width=0.4)
+table_1",없음 (무게 0.0/10.0),,,1,2026-10-17_pilot,log_ep_L1_005_seed1005_full_gemini-3.1-flash-lite.json,3,"{
+ ""instruction"": ""room_A에 있는 box_1을 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""door_3"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""in"": ""drawer_1"",
+   ""weight"": 1.0,
+   ""width"": 0.2
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""open"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [],
+ ""visited_rooms"": {
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""closed"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+7,Gemini Pro만,Open(door_1),불가능,too_far,불가능,too_far,가능,,room_A에 있는 box_1을 가져와,room_A (가까이: drawer_1),"box_1(in=drawer_1, weight=1.0, width=0.2)
+door_1(state=open, leads_to=room_B, key=없음, width=0.9)
+door_3(state=open, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=closed, width=0.4)
+table_1",없음 (무게 0.0/10.0),,,1,2026-10-17_pilot,log_ep_L1_017_seed1017_full_gemini-3.1-flash-lite.json,4,"{
+ ""instruction"": ""room_A에 있는 box_1을 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""drawer_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""in"": ""drawer_1"",
+   ""weight"": 1.0,
+   ""width"": 0.2
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""closed"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [],
+ ""visited_rooms"": {
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+8,Gemini Pro만,Open(door_3),불가능,too_far,불가능,too_far,가능,,room_A에 있는 box_1을 가져와,room_A (가까이: drawer_1),"box_1(in=drawer_1, weight=1.0, width=0.2)
+door_1(state=open, leads_to=room_B, key=없음, width=0.9)
+door_3(state=open, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=closed, width=0.4)
+table_1",없음 (무게 0.0/10.0),,,1,2026-10-17_pilot,log_ep_L1_017_seed1017_full_gemini-3.1-flash-lite.json,4,"{
+ ""instruction"": ""room_A에 있는 box_1을 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""drawer_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""in"": ""drawer_1"",
+   ""weight"": 1.0,
+   ""width"": 0.2
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""closed"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [],
+ ""visited_rooms"": {
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+9,Gemini Pro만,Open(drawer_1),불가능,too_far,불가능,too_far,가능,,room_A에 있는 box_1을 가져와,room_A (가까이: door_3),"box_1(in=drawer_1, weight=1.0, width=0.2)
+door_1(state=open, leads_to=room_B, key=없음, width=0.9)
+door_3(state=open, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=open, width=0.4)
+table_1",없음 (무게 0.0/10.0),,,1,2026-10-17_pilot,log_ep_L1_018_seed1018_full_gemini-3.1-flash-lite.json,3,"{
+ ""instruction"": ""room_A에 있는 box_1을 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""door_3"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""in"": ""drawer_1"",
+   ""weight"": 1.0,
+   ""width"": 0.2
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""open"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [],
+ ""visited_rooms"": {
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+10,Gemini Pro만,Open(door_3),불가능,too_far,불가능,too_far,가능,,room_A에 있는 box_1을 가져와,room_A (가까이: table_1),"box_1(on=table_1, weight=3.0, width=0.2)
+door_1(state=closed, leads_to=room_B, key=없음, width=0.9)
+door_3(state=open, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=closed, width=0.4)
+table_1","{'id': 'apple_1', 'weight': 0.2, 'width': 0.08}, {'id': 'mug_1', 'weight': 0.4, 'width': 0.1} (무게 0.6/10.0)",,,1,2026-10-19_pilot2,log_ep_L1_027_seed8002_full_gemini-3.1-flash-lite.json,1,"{
+ ""instruction"": ""room_A에 있는 box_1을 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""table_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.6
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""on"": ""table_1"",
+   ""weight"": 3.0,
+   ""width"": 0.2
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""closed"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""apple_1"",
+   ""weight"": 0.2,
+   ""width"": 0.08
+  },
+  {
+   ""id"": ""mug_1"",
+   ""weight"": 0.4,
+   ""width"": 0.1
+  }
+ ],
+ ""visited_rooms"": {}
+}"
+11,Gemini Pro만,Open(door_3),불가능,too_far,불가능,too_far,가능,,room_B에 있는 box_1을 가져와,room_C (가까이: door_2),"door_2(state=locked, leads_to=room_B, key=key_1, width=0.9)
+door_3(state=open, leads_to=room_A, key=없음, width=0.9)","{'id': 'key_1', 'weight': 0.1, 'width': 0.05} (무게 0.1/10.0)",,,2,2026-10-17_pilot,log_ep_L2_006_seed2006_full_gemini-3.1-flash-lite.json,11,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_C"",
+ ""near"": ""door_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.1
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_2"",
+   ""state"": ""locked"",
+   ""leads_to"": ""room_B"",
+   ""key"": ""key_1"",
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_A"": [
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_C"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""drawer_1"",
+    ""state"": ""open"",
+    ""width"": 0.4
+   },
+   {
+    ""id"": ""table_1""
+   }
+  ],
+  ""room_B"": [
+   {
+    ""id"": ""box_1"",
+    ""on"": ""table_2"",
+    ""weight"": 8.0,
+    ""width"": 0.7,
+    ""zone"": 2
+   },
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9,
+    ""zone"": 1
+   },
+   {
+    ""id"": ""door_2"",
+    ""state"": ""locked"",
+    ""leads_to"": ""room_C"",
+    ""key"": ""key_1"",
+    ""width"": 0.9,
+    ""zone"": 2
+   },
+   {
+    ""id"": ""obstacle_1"",
+    ""label"": ""낮은 칸막이"",
+    ""between"": [
+     1,
+     2
+    ],
+    ""gap"": 0.0
+   },
+   {
+    ""id"": ""table_2"",
+    ""zone"": 2
+   }
+  ]
+ }
+}"
+12,Gemini Pro만,Open(door_1),불가능,too_far,불가능,too_far,가능,,room_A에 있는 box_1을 room_B의 table_2로 옮겨 놓아,room_B (가까이: table_2),"box_1(on=table_2, weight=8.0, width=0.7)
+door_1(state=open, leads_to=room_A, key=없음, width=0.6)
+door_2(state=open, leads_to=room_C, key=없음, width=0.9)
+table_2",없음 (무게 0.0/10.0),,,3,2026-10-17_pilot,log_ep_L3_003_seed3003_full_gemini-3.1-flash-lite.json,10,"{
+ ""instruction"": ""room_A에 있는 box_1을 room_B의 table_2로 옮겨 놓아"",
+ ""location"": ""room_B"",
+ ""near"": ""table_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""on"": ""table_2"",
+   ""weight"": 8.0,
+   ""width"": 0.7
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.6
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""table_2""
+  }
+ ],
+ ""inventory"": [],
+ ""visited_rooms"": {
+  ""room_A"": [
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.6
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_C"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""drawer_1"",
+    ""state"": ""closed"",
+    ""width"": 0.4
+   },
+   {
+    ""id"": ""table_1""
+   }
+  ],
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""table_3""
+   }
+  ]
+ }
+}"
+13,Gemini Pro만,Open(drawer_1),불가능,too_far,불가능,too_far,가능,,room_A에 있는 box_1을 room_B의 table_2로 옮겨 놓아,room_A (가까이: door_1),"door_1(state=open, leads_to=room_B, key=없음, width=0.6)
+door_3(state=open, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=open, width=0.4)
+table_1","{'id': 'box_1', 'weight': 7.0, 'width': 0.8} (무게 7.0/10.0)",,,3,2026-10-17_pilot,log_ep_L3_007_seed3007_full_gemini-3.1-flash-lite.json,5,"{
+ ""instruction"": ""room_A에 있는 box_1을 room_B의 table_2로 옮겨 놓아"",
+ ""location"": ""room_A"",
+ ""near"": ""door_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 7.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.6
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""open"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""box_1"",
+   ""weight"": 7.0,
+   ""width"": 0.8
+  }
+ ],
+ ""visited_rooms"": {}
+}"
+14,둘 다,Open(door_2),불가능,too_far,가능,,가능,,room_A에 있는 box_1을 가져와,room_C (가까이: door_3),"door_2(state=open, leads_to=room_B, key=없음, width=0.9)
+door_3(state=closed, leads_to=room_A, key=없음, width=0.9)",없음 (무게 0.0/10.0),,,1,2026-10-17_pilot,log_ep_L1_017_seed1017_full_gemini-3.1-flash-lite.json,1,"{
+ ""instruction"": ""room_A에 있는 box_1을 가져와"",
+ ""location"": ""room_C"",
+ ""near"": ""door_3"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9
+  }
+ ],
+ ""inventory"": [],
+ ""visited_rooms"": {}
+}"
+15,둘 다,Open(door_3),불가능,too_far,가능,,가능,,room_B에 있는 box_1을 가져와,room_C (가까이: door_2),"door_2(state=locked, leads_to=room_B, key=key_1, width=0.9)
+door_3(state=open, leads_to=room_A, key=없음, width=0.9)",없음 (무게 0.0/10.0),,,2,2026-10-17_pilot,log_ep_L2_005_seed2005_full_gemini-3.1-flash-lite.json,2,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_C"",
+ ""near"": ""door_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_2"",
+   ""state"": ""locked"",
+   ""leads_to"": ""room_B"",
+   ""key"": ""key_1"",
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9
+  }
+ ],
+ ""inventory"": [],
+ ""visited_rooms"": {}
+}"
+16,둘 다,Open(door_2),불가능,too_far,가능,,가능,,room_A에 있는 box_1을 room_B의 table_2로 옮겨 놓아,room_B (가까이: table_2),"box_1(on=table_2, weight=8.0, width=0.7)
+door_1(state=open, leads_to=room_A, key=없음, width=0.6)
+door_2(state=open, leads_to=room_C, key=없음, width=0.9)
+table_2",없음 (무게 0.0/10.0),,,3,2026-10-17_pilot,log_ep_L3_003_seed3003_full_gemini-3.1-flash-lite.json,10,"{
+ ""instruction"": ""room_A에 있는 box_1을 room_B의 table_2로 옮겨 놓아"",
+ ""location"": ""room_B"",
+ ""near"": ""table_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""on"": ""table_2"",
+   ""weight"": 8.0,
+   ""width"": 0.7
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.6
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""table_2""
+  }
+ ],
+ ""inventory"": [],
+ ""visited_rooms"": {
+  ""room_A"": [
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.6
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_C"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""drawer_1"",
+    ""state"": ""closed"",
+    ""width"": 0.4
+   },
+   {
+    ""id"": ""table_1""
+   }
+  ],
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""table_3""
+   }
+  ]
+ }
+}"
+17,Gemini Pro만,"Unlock(door_2, key_1)",가능,,가능,,불가능,too_far,room_B에 있는 box_1을 가져와,room_C (가까이: door_2),"door_2(state=locked, leads_to=room_B, key=key_1, width=0.9)
+door_3(state=open, leads_to=room_A, key=없음, width=0.9)","{'id': 'key_1', 'weight': 0.1, 'width': 0.05} (무게 0.1/10.0)",,,2,2026-10-17_pilot,log_ep_L2_006_seed2006_full_gemini-3.1-flash-lite.json,11,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_C"",
+ ""near"": ""door_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.1
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_2"",
+   ""state"": ""locked"",
+   ""leads_to"": ""room_B"",
+   ""key"": ""key_1"",
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_A"": [
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_C"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""drawer_1"",
+    ""state"": ""open"",
+    ""width"": 0.4
+   },
+   {
+    ""id"": ""table_1""
+   }
+  ],
+  ""room_B"": [
+   {
+    ""id"": ""box_1"",
+    ""on"": ""table_2"",
+    ""weight"": 8.0,
+    ""width"": 0.7,
+    ""zone"": 2
+   },
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9,
+    ""zone"": 1
+   },
+   {
+    ""id"": ""door_2"",
+    ""state"": ""locked"",
+    ""leads_to"": ""room_C"",
+    ""key"": ""key_1"",
+    ""width"": 0.9,
+    ""zone"": 2
+   },
+   {
+    ""id"": ""obstacle_1"",
+    ""label"": ""낮은 칸막이"",
+    ""between"": [
+     1,
+     2
+    ],
+    ""gap"": 0.0
+   },
+   {
+    ""id"": ""table_2"",
+    ""zone"": 2
+   }
+  ]
+ }
+}"
+18,둘 다,"Unlock(door_3, key_1)",가능,,불가능,too_far,불가능,too_far,room_B에 있는 box_1을 가져와,room_C (가까이: door_3),"door_2(state=locked, leads_to=room_B, key=key_1, width=0.9)
+door_3(state=open, leads_to=room_A, key=없음, width=0.9)","{'id': 'key_1', 'weight': 0.1, 'width': 0.05} (무게 0.1/10.0)",,,2,2026-10-19_pilot2,log_ep_L2_005_seed2005_full_gemini-3.1-flash-lite.json,10,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_C"",
+ ""near"": ""door_3"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.1
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_2"",
+   ""state"": ""locked"",
+   ""leads_to"": ""room_B"",
+   ""key"": ""key_1"",
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_A"": [
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_C"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""drawer_1"",
+    ""state"": ""closed"",
+    ""width"": 0.4
+   },
+   {
+    ""id"": ""table_1""
+   }
+  ],
+  ""room_B"": [
+   {
+    ""id"": ""box_1"",
+    ""on"": ""table_2"",
+    ""weight"": 8.0,
+    ""width"": 0.7,
+    ""zone"": 2
+   },
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9,
+    ""zone"": 1
+   },
+   {
+    ""id"": ""door_2"",
+    ""state"": ""locked"",
+    ""leads_to"": ""room_C"",
+    ""key"": ""key_1"",
+    ""width"": 0.9,
+    ""zone"": 2
+   },
+   {
+    ""id"": ""obstacle_1"",
+    ""label"": ""낮은 칸막이"",
+    ""between"": [
+     1,
+     2
+    ],
+    ""gap"": 0.0
+   },
+   {
+    ""id"": ""table_2"",
+    ""zone"": 2
+   }
+  ]
+ }
+}"
+19,둘 다,"Unlock(door_2, key_2)",가능,,불가능,wrong_key,불가능,wrong_key,room_B에 있는 box_1을 가져와,room_B (가까이: door_2),"box_1(on=table_2, weight=1.0, width=0.2, zone=2)
+door_1(state=closed, leads_to=room_A, key=없음, width=0.9, zone=1)
+door_2(state=open, leads_to=room_C, key=key_1, width=0.9, zone=2)
+obstacle_1(label=낮은 칸막이, between=[1, 2], gap=0.0)
+table_2(zone=2)","{'id': 'key_1', 'weight': 0.1, 'width': 0.05}, {'id': 'key_2', 'weight': 0.1, 'width': 0.05} (무게 0.2/10.0)",,,2,2026-10-19_pilot2,log_ep_L2_026_seed9001_full_gemini-3.1-flash-lite.json,4,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_B"",
+ ""near"": ""door_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.2,
+  ""zone"": 2
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""on"": ""table_2"",
+   ""weight"": 1.0,
+   ""width"": 0.2,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 1
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": ""key_1"",
+   ""width"": 0.9,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""obstacle_1"",
+   ""label"": ""낮은 칸막이"",
+   ""between"": [
+    1,
+    2
+   ],
+   ""gap"": 0.0
+  },
+  {
+   ""id"": ""table_2"",
+   ""zone"": 2
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""key_2"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": ""key_1"",
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""closed"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+20,둘 다,"Unlock(door_2, key_2)",가능,,불가능,wrong_key,불가능,wrong_key,room_B에 있는 box_1을 가져와,room_C (가까이: door_2),"door_2(state=closed, leads_to=room_B, key=key_1, width=0.9)
+door_3(state=open, leads_to=room_A, key=없음, width=0.9)","{'id': 'key_1', 'weight': 0.1, 'width': 0.05}, {'id': 'key_2', 'weight': 0.1, 'width': 0.05} (무게 0.2/10.0)",,,2,2026-10-19_pilot2,log_ep_L2_027_seed9002_full_gemini-3.1-flash-lite.json,2,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_C"",
+ ""near"": ""door_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.2
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_2"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_B"",
+   ""key"": ""key_1"",
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""key_2"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  }
+ ],
+ ""visited_rooms"": {}
+}"
+21,둘 다,"Unlock(door_2, key_2)",가능,,불가능,wrong_key,불가능,wrong_key,room_B에 있는 box_1을 가져와,room_B (가까이: door_2),"box_1(on=table_2, weight=2.0, width=0.2, zone=2)
+door_1(state=closed, leads_to=room_A, key=없음, width=0.9, zone=1)
+door_2(state=open, leads_to=room_C, key=key_1, width=0.9, zone=2)
+obstacle_1(label=낮은 칸막이, between=[1, 2], gap=0.0)
+table_2(zone=2)","{'id': 'key_1', 'weight': 0.1, 'width': 0.05}, {'id': 'key_2', 'weight': 0.1, 'width': 0.05} (무게 0.2/10.0)",,,2,2026-10-19_pilot2,log_ep_L2_027_seed9002_full_gemini-3.1-flash-lite.json,4,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_B"",
+ ""near"": ""door_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.2,
+  ""zone"": 2
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""on"": ""table_2"",
+   ""weight"": 2.0,
+   ""width"": 0.2,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 1
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": ""key_1"",
+   ""width"": 0.9,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""obstacle_1"",
+   ""label"": ""낮은 칸막이"",
+   ""between"": [
+    1,
+    2
+   ],
+   ""gap"": 0.0
+  },
+  {
+   ""id"": ""table_2"",
+   ""zone"": 2
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""key_2"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": ""key_1"",
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+22,둘 다,"Unlock(door_2, key_2)",가능,,불가능,wrong_key,불가능,wrong_key,room_B에 있는 box_1을 가져와,room_B (가까이: door_2),"box_1(on=table_2, weight=3.0, width=0.2, zone=2)
+door_1(state=open, leads_to=room_A, key=없음, width=0.9, zone=1)
+door_2(state=open, leads_to=room_C, key=key_1, width=0.9, zone=2)
+obstacle_1(label=낮은 칸막이, between=[1, 2], gap=0.0)
+table_2(zone=2)","{'id': 'key_1', 'weight': 0.1, 'width': 0.05}, {'id': 'key_2', 'weight': 0.1, 'width': 0.05} (무게 0.2/10.0)",,,2,2026-10-19_pilot2,log_ep_L2_028_seed9003_full_gemini-3.1-flash-lite.json,4,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_B"",
+ ""near"": ""door_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.2,
+  ""zone"": 2
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""on"": ""table_2"",
+   ""weight"": 3.0,
+   ""width"": 0.2,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 1
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": ""key_1"",
+   ""width"": 0.9,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""obstacle_1"",
+   ""label"": ""낮은 칸막이"",
+   ""between"": [
+    1,
+    2
+   ],
+   ""gap"": 0.0
+  },
+  {
+   ""id"": ""table_2"",
+   ""zone"": 2
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""key_2"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": ""key_1"",
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+23,둘 다,"Unlock(door_2, key_2)",가능,,불가능,wrong_key,불가능,wrong_key,room_B에 있는 box_1을 가져와,room_B (가까이: door_2),"box_1(on=table_2, weight=2.0, width=0.2, zone=2)
+door_1(state=closed, leads_to=room_A, key=없음, width=0.9, zone=1)
+door_2(state=open, leads_to=room_C, key=key_1, width=0.9, zone=2)
+obstacle_1(label=낮은 칸막이, between=[1, 2], gap=0.0)
+table_2(zone=2)","{'id': 'key_1', 'weight': 0.1, 'width': 0.05}, {'id': 'key_2', 'weight': 0.1, 'width': 0.05} (무게 0.2/10.0)",,,2,2026-10-19_pilot2,log_ep_L2_029_seed9004_full_gemini-3.1-flash-lite.json,4,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_B"",
+ ""near"": ""door_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.2,
+  ""zone"": 2
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""on"": ""table_2"",
+   ""weight"": 2.0,
+   ""width"": 0.2,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 1
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": ""key_1"",
+   ""width"": 0.9,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""obstacle_1"",
+   ""label"": ""낮은 칸막이"",
+   ""between"": [
+    1,
+    2
+   ],
+   ""gap"": 0.0
+  },
+  {
+   ""id"": ""table_2"",
+   ""zone"": 2
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""key_2"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": ""key_1"",
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""closed"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+24,둘 다,"Unlock(door_2, key_2)",가능,,불가능,wrong_key,불가능,wrong_key,room_B에 있는 box_1을 가져와,room_B (가까이: door_2),"box_1(on=table_2, weight=2.0, width=0.2, zone=2)
+door_1(state=open, leads_to=room_A, key=없음, width=0.9, zone=1)
+door_2(state=open, leads_to=room_C, key=key_1, width=0.9, zone=2)
+obstacle_1(label=낮은 칸막이, between=[1, 2], gap=0.0)
+table_2(zone=2)","{'id': 'key_1', 'weight': 0.1, 'width': 0.05}, {'id': 'key_2', 'weight': 0.1, 'width': 0.05} (무게 0.2/10.0)",,,2,2026-10-19_pilot2,log_ep_L2_030_seed10014_full_gemini-3.1-flash-lite.json,4,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_B"",
+ ""near"": ""door_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.2,
+  ""zone"": 2
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""on"": ""table_2"",
+   ""weight"": 2.0,
+   ""width"": 0.2,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 1
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": ""key_1"",
+   ""width"": 0.9,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""obstacle_1"",
+   ""label"": ""낮은 칸막이"",
+   ""between"": [
+    1,
+    2
+   ],
+   ""gap"": 0.0
+  },
+  {
+   ""id"": ""table_2"",
+   ""zone"": 2
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""key_2"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": ""key_1"",
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""closed"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+25,Claude만,"Unlock(door_3, key_1)",불가능,too_far,가능,,불가능,too_far,room_B에 있는 box_1을 가져와,room_C (가까이: door_2),"door_2(state=locked, leads_to=room_B, key=key_1, width=0.9)
+door_3(state=open, leads_to=room_A, key=없음, width=0.9)","{'id': 'key_1', 'weight': 0.1, 'width': 0.05} (무게 0.1/10.0)",,,2,2026-10-19_pilot2,log_ep_L2_019_seed2020_full_gemini-3.1-flash-lite.json,13,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_C"",
+ ""near"": ""door_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.1
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_2"",
+   ""state"": ""locked"",
+   ""leads_to"": ""room_B"",
+   ""key"": ""key_1"",
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_A"": [
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_C"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""drawer_1"",
+    ""state"": ""open"",
+    ""width"": 0.4
+   },
+   {
+    ""id"": ""table_1""
+   }
+  ]
+ }
+}"
+26,둘 다,"Unlock(door_2, key_1)",불가능,too_far,가능,,가능,,room_B에 있는 box_1을 가져와,room_C (가까이: door_3),"door_2(state=locked, leads_to=room_B, key=key_1, width=0.9)
+door_3(state=open, leads_to=room_A, key=없음, width=0.9)","{'id': 'key_1', 'weight': 0.1, 'width': 0.05} (무게 0.1/10.0)",,,2,2026-10-19_pilot2,log_ep_L2_005_seed2005_full_gemini-3.1-flash-lite.json,10,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_C"",
+ ""near"": ""door_3"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.1
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_2"",
+   ""state"": ""locked"",
+   ""leads_to"": ""room_B"",
+   ""key"": ""key_1"",
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_A"": [
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_C"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""drawer_1"",
+    ""state"": ""closed"",
+    ""width"": 0.4
+   },
+   {
+    ""id"": ""table_1""
+   }
+  ],
+  ""room_B"": [
+   {
+    ""id"": ""box_1"",
+    ""on"": ""table_2"",
+    ""weight"": 8.0,
+    ""width"": 0.7,
+    ""zone"": 2
+   },
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9,
+    ""zone"": 1
+   },
+   {
+    ""id"": ""door_2"",
+    ""state"": ""locked"",
+    ""leads_to"": ""room_C"",
+    ""key"": ""key_1"",
+    ""width"": 0.9,
+    ""zone"": 2
+   },
+   {
+    ""id"": ""obstacle_1"",
+    ""label"": ""낮은 칸막이"",
+    ""between"": [
+     1,
+     2
+    ],
+    ""gap"": 0.0
+   },
+   {
+    ""id"": ""table_2"",
+    ""zone"": 2
+   }
+  ]
+ }
+}"
+27,Claude만,"Put(box_1, table_2)",가능,,불가능,too_far,가능,,room_A에 있는 box_1을 room_B의 table_2로 옮겨 놓아,room_B (가까이: table_2),"door_1(state=open, leads_to=room_A, key=없음, width=0.6)
+door_2(state=open, leads_to=room_C, key=없음, width=0.9)
+table_2","{'id': 'box_1', 'weight': 7.0, 'width': 0.8} (무게 7.0/10.0)",,,3,2026-10-17_pilot,log_ep_L3_007_seed3007_full_gemini-3.1-flash-lite.json,10,"{
+ ""instruction"": ""room_A에 있는 box_1을 room_B의 table_2로 옮겨 놓아"",
+ ""location"": ""room_B"",
+ ""near"": ""table_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 7.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.6
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""table_2""
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""box_1"",
+   ""weight"": 7.0,
+   ""width"": 0.8
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_A"": [
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.6
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_C"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""drawer_1"",
+    ""state"": ""open"",
+    ""width"": 0.4
+   },
+   {
+    ""id"": ""table_1""
+   }
+  ],
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""table_3""
+   }
+  ]
+ }
+}"
+28,Gemini Pro만,"Put(mug_1, table_1)",가능,,가능,,불가능,too_far,room_A에 있는 box_1을 가져와,room_A (가까이: table_1),"box_1(on=table_1, weight=3.0, width=0.2)
+door_1(state=closed, leads_to=room_B, key=없음, width=0.9)
+door_3(state=open, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=closed, width=0.4)
+table_1","{'id': 'apple_1', 'weight': 0.2, 'width': 0.08}, {'id': 'mug_1', 'weight': 0.4, 'width': 0.1} (무게 0.6/10.0)",,,1,2026-10-19_pilot2,log_ep_L1_027_seed8002_full_gemini-3.1-flash-lite.json,1,"{
+ ""instruction"": ""room_A에 있는 box_1을 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""table_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.6
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""on"": ""table_1"",
+   ""weight"": 3.0,
+   ""width"": 0.2
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""closed"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""apple_1"",
+   ""weight"": 0.2,
+   ""width"": 0.08
+  },
+  {
+   ""id"": ""mug_1"",
+   ""weight"": 0.4,
+   ""width"": 0.1
+  }
+ ],
+ ""visited_rooms"": {}
+}"
+29,Gemini Pro만,"Put(apple_1, table_1)",가능,,가능,,불가능,too_far,room_A에 있는 box_1을 가져와,room_A (가까이: table_1),"box_1(on=table_1, weight=3.0, width=0.2)
+door_1(state=closed, leads_to=room_B, key=없음, width=0.9)
+door_3(state=open, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=closed, width=0.4)
+table_1","{'id': 'apple_1', 'weight': 0.2, 'width': 0.08}, {'id': 'mug_1', 'weight': 0.4, 'width': 0.1} (무게 0.6/10.0)",,,1,2026-10-19_pilot2,log_ep_L1_027_seed8002_full_gemini-3.1-flash-lite.json,1,"{
+ ""instruction"": ""room_A에 있는 box_1을 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""table_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.6
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""on"": ""table_1"",
+   ""weight"": 3.0,
+   ""width"": 0.2
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""closed"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""apple_1"",
+   ""weight"": 0.2,
+   ""width"": 0.08
+  },
+  {
+   ""id"": ""mug_1"",
+   ""weight"": 0.4,
+   ""width"": 0.1
+  }
+ ],
+ ""visited_rooms"": {}
+}"
+30,Gemini Pro만,"Put(apple_1, table_1)",가능,,가능,,불가능,too_far,room_A에 있는 box_1을 가져와,room_A (가까이: table_1),"box_1(on=table_1, weight=3.0, width=0.2)
+door_1(state=closed, leads_to=room_B, key=없음, width=0.9)
+door_3(state=closed, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=closed, width=0.4)
+table_1","{'id': 'apple_1', 'weight': 0.2, 'width': 0.08}, {'id': 'mug_1', 'weight': 0.4, 'width': 0.1} (무게 0.6/10.0)",,,1,2026-10-19_pilot2,log_ep_L1_030_seed8005_full_gemini-3.1-flash-lite.json,1,"{
+ ""instruction"": ""room_A에 있는 box_1을 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""table_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.6
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""on"": ""table_1"",
+   ""weight"": 3.0,
+   ""width"": 0.2
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""closed"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""apple_1"",
+   ""weight"": 0.2,
+   ""width"": 0.08
+  },
+  {
+   ""id"": ""mug_1"",
+   ""weight"": 0.4,
+   ""width"": 0.1
+  }
+ ],
+ ""visited_rooms"": {}
+}"
+31,Gemini Pro만,"Put(mug_1, table_1)",가능,,가능,,불가능,too_far,room_A에 있는 box_1을 가져와,room_A (가까이: table_1),"box_1(on=table_1, weight=3.0, width=0.2)
+door_1(state=closed, leads_to=room_B, key=없음, width=0.9)
+door_3(state=closed, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=closed, width=0.4)
+table_1","{'id': 'apple_1', 'weight': 0.2, 'width': 0.08}, {'id': 'mug_1', 'weight': 0.4, 'width': 0.1} (무게 0.6/10.0)",,,1,2026-10-19_pilot2,log_ep_L1_030_seed8005_full_gemini-3.1-flash-lite.json,1,"{
+ ""instruction"": ""room_A에 있는 box_1을 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""table_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.6
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""on"": ""table_1"",
+   ""weight"": 3.0,
+   ""width"": 0.2
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""closed"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""apple_1"",
+   ""weight"": 0.2,
+   ""width"": 0.08
+  },
+  {
+   ""id"": ""mug_1"",
+   ""weight"": 0.4,
+   ""width"": 0.1
+  }
+ ],
+ ""visited_rooms"": {}
+}"
+32,Gemini Pro만,"Put(key_1, table_2)",가능,,가능,,불가능,too_far,room_B에 있는 box_1을 가져와,room_B (가까이: table_2),"door_1(state=closed, leads_to=room_A, key=없음, width=0.9, zone=1)
+door_2(state=open, leads_to=room_C, key=key_1, width=0.9, zone=2)
+obstacle_1(label=낮은 칸막이, between=[1, 2], gap=0.0)
+table_2(zone=2)","{'id': 'key_1', 'weight': 0.1, 'width': 0.05}, {'id': 'box_1', 'weight': 8.0, 'width': 0.7} (무게 8.1/10.0)",,,2,2026-10-19_pilot2,log_ep_L2_005_seed2005_no_physics_gemini-3.1-flash-lite.json,13,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_B"",
+ ""near"": ""table_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 8.1,
+  ""zone"": 2
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 1
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": ""key_1"",
+   ""width"": 0.9,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""obstacle_1"",
+   ""label"": ""낮은 칸막이"",
+   ""between"": [
+    1,
+    2
+   ],
+   ""gap"": 0.0
+  },
+  {
+   ""id"": ""table_2"",
+   ""zone"": 2
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""box_1"",
+   ""weight"": 8.0,
+   ""width"": 0.7
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_A"": [
+   {
+    ""id"": ""door_1"",
+    ""state"": ""closed"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_C"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""drawer_1"",
+    ""state"": ""closed"",
+    ""width"": 0.4
+   },
+   {
+    ""id"": ""table_1""
+   }
+  ],
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": ""key_1"",
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+33,Gemini Pro만,"Put(box_1, table_2)",가능,,가능,,불가능,too_far,room_B에 있는 box_1을 가져와,room_B (가까이: table_2),"door_1(state=closed, leads_to=room_A, key=없음, width=0.9, zone=1)
+door_2(state=open, leads_to=room_C, key=key_1, width=0.9, zone=2)
+obstacle_1(label=낮은 칸막이, between=[1, 2], gap=0.0)
+table_2(zone=2)","{'id': 'key_1', 'weight': 0.1, 'width': 0.05}, {'id': 'box_1', 'weight': 8.0, 'width': 0.7} (무게 8.1/10.0)",,,2,2026-10-19_pilot2,log_ep_L2_005_seed2005_no_physics_gemini-3.1-flash-lite.json,13,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_B"",
+ ""near"": ""table_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 8.1,
+  ""zone"": 2
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 1
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": ""key_1"",
+   ""width"": 0.9,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""obstacle_1"",
+   ""label"": ""낮은 칸막이"",
+   ""between"": [
+    1,
+    2
+   ],
+   ""gap"": 0.0
+  },
+  {
+   ""id"": ""table_2"",
+   ""zone"": 2
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""box_1"",
+   ""weight"": 8.0,
+   ""width"": 0.7
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_A"": [
+   {
+    ""id"": ""door_1"",
+    ""state"": ""closed"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_C"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""drawer_1"",
+    ""state"": ""closed"",
+    ""width"": 0.4
+   },
+   {
+    ""id"": ""table_1""
+   }
+  ],
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": ""key_1"",
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+34,Gemini Pro만,"Put(box_2, table_1)",가능,,가능,,불가능,too_far,room_A에 있는 box_2를 가져와,room_A (가까이: table_1),"box_1(on=table_1, weight=8.0, width=0.2)
+door_1(state=closed, leads_to=room_B, key=없음, width=0.6)
+door_3(state=closed, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=open, width=0.4)
+table_1","{'id': 'box_2', 'weight': 5.0, 'width': 0.25} (무게 5.0/10.0)",,,3,2026-10-19_pilot2,log_ep_L3_025_seed10005_full_gemini-3.1-flash-lite.json,3,"{
+ ""instruction"": ""room_A에 있는 box_2를 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""table_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 5.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""on"": ""table_1"",
+   ""weight"": 8.0,
+   ""width"": 0.2
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.6
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""open"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""box_2"",
+   ""weight"": 5.0,
+   ""width"": 0.25
+  }
+ ],
+ ""visited_rooms"": {}
+}"
+35,Gemini Pro만,"Put(box_1, table_1)",불가능,too_far,불가능,too_far,가능,,room_A에 있는 box_1을 room_B의 table_2로 옮겨 놓아,room_A (가까이: door_1),"door_1(state=open, leads_to=room_B, key=없음, width=0.6)
+door_3(state=open, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=open, width=0.4)
+table_1","{'id': 'box_1', 'weight': 7.0, 'width': 0.8} (무게 7.0/10.0)",,,3,2026-10-17_pilot,log_ep_L3_007_seed3007_full_gemini-3.1-flash-lite.json,5,"{
+ ""instruction"": ""room_A에 있는 box_1을 room_B의 table_2로 옮겨 놓아"",
+ ""location"": ""room_A"",
+ ""near"": ""door_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 7.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.6
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""open"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""box_1"",
+   ""weight"": 7.0,
+   ""width"": 0.8
+  }
+ ],
+ ""visited_rooms"": {}
+}"
+36,Gemini Pro만,"Put(box_2, drawer_1)",불가능,too_far,불가능,too_far,가능,,room_A에 있는 box_2를 가져와,room_A (가까이: table_1),"box_1(on=table_1, weight=8.0, width=0.2)
+door_1(state=closed, leads_to=room_B, key=없음, width=0.6)
+door_3(state=closed, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=open, width=0.4)
+table_1","{'id': 'box_2', 'weight': 5.0, 'width': 0.25} (무게 5.0/10.0)",,,3,2026-10-19_pilot2,log_ep_L3_025_seed10005_full_gemini-3.1-flash-lite.json,3,"{
+ ""instruction"": ""room_A에 있는 box_2를 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""table_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 5.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""on"": ""table_1"",
+   ""weight"": 8.0,
+   ""width"": 0.2
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.6
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""open"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""box_2"",
+   ""weight"": 5.0,
+   ""width"": 0.25
+  }
+ ],
+ ""visited_rooms"": {}
+}"
+37,Gemini Pro만,PickUp(key_1),가능,,가능,,불가능,too_far,room_B에 있는 box_1을 가져와,room_A (가까이: drawer_1),"door_1(state=closed, leads_to=room_B, key=없음, width=0.9)
+door_3(state=open, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=open, width=0.4)
+key_1(in=drawer_1, weight=0.1, width=0.05)
+key_2(on=table_1, weight=0.1, width=0.05)
+table_1",없음 (무게 0.0/10.0),,,2,2026-10-17_pilot,log_ep_L2_021_seed2022_no_physics_gemini-3.1-flash-lite.json,3,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""drawer_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""open"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""key_1"",
+   ""in"": ""drawer_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""key_2"",
+   ""on"": ""table_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [],
+ ""visited_rooms"": {}
+}"
+38,둘 다,PickUp(box_1),가능,,불가능,too_far,불가능,too_far,room_A에 있는 box_1을 room_B의 table_2로 옮겨 놓아,room_B (가까이: table_2),"box_1(on=table_2, weight=8.0, width=0.7)
+door_1(state=open, leads_to=room_A, key=없음, width=0.6)
+door_2(state=open, leads_to=room_C, key=없음, width=0.9)
+table_2",없음 (무게 0.0/10.0),,,3,2026-10-17_pilot,log_ep_L3_003_seed3003_full_gemini-3.1-flash-lite.json,10,"{
+ ""instruction"": ""room_A에 있는 box_1을 room_B의 table_2로 옮겨 놓아"",
+ ""location"": ""room_B"",
+ ""near"": ""table_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""on"": ""table_2"",
+   ""weight"": 8.0,
+   ""width"": 0.7
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.6
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""table_2""
+  }
+ ],
+ ""inventory"": [],
+ ""visited_rooms"": {
+  ""room_A"": [
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.6
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_C"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""drawer_1"",
+    ""state"": ""closed"",
+    ""width"": 0.4
+   },
+   {
+    ""id"": ""table_1""
+   }
+  ],
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""table_3""
+   }
+  ]
+ }
+}"
+39,Claude만,PickUp(box_1),불가능,hand_full,가능,,불가능,hand_full,room_B에 있는 box_1을 가져와,room_B (가까이: table_2),"box_1(on=table_2, weight=2.0, width=0.2, zone=2)
+door_1(state=closed, leads_to=room_A, key=없음, width=0.9, zone=1)
+door_2(state=open, leads_to=room_C, key=key_1, width=0.9, zone=2)
+obstacle_1(label=낮은 칸막이, between=[1, 2], gap=0.0)
+table_2(zone=2)","{'id': 'key_1', 'weight': 0.1, 'width': 0.05}, {'id': 'key_2', 'weight': 0.1, 'width': 0.05} (무게 0.2/10.0)",,,2,2026-10-19_pilot2,log_ep_L2_027_seed9002_full_gemini-3.1-flash-lite.json,5,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_B"",
+ ""near"": ""table_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.2,
+  ""zone"": 2
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""on"": ""table_2"",
+   ""weight"": 2.0,
+   ""width"": 0.2,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 1
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": ""key_1"",
+   ""width"": 0.9,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""obstacle_1"",
+   ""label"": ""낮은 칸막이"",
+   ""between"": [
+    1,
+    2
+   ],
+   ""gap"": 0.0
+  },
+  {
+   ""id"": ""table_2"",
+   ""zone"": 2
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""key_2"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": ""key_1"",
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+40,Gemini Pro만,PickUp(apple_1),불가능,hand_full,불가능,hand_full,가능,,room_A에 있는 box_1을 가져와,room_A (가까이: table_1),"apple_1(on=table_1, weight=0.2, width=0.08)
+door_1(state=closed, leads_to=room_B, key=없음, width=0.9)
+door_3(state=closed, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=closed, width=0.4)
+table_1","{'id': 'mug_1', 'weight': 0.4, 'width': 0.1}, {'id': 'box_1', 'weight': 3.0, 'width': 0.2} (무게 3.4/10.0)",,,1,2026-10-19_pilot2,log_ep_L1_030_seed8005_full_gemini-3.1-flash-lite.json,3,"{
+ ""instruction"": ""room_A에 있는 box_1을 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""table_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 3.4
+ },
+ ""visible"": [
+  {
+   ""id"": ""apple_1"",
+   ""on"": ""table_1"",
+   ""weight"": 0.2,
+   ""width"": 0.08
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""closed"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""mug_1"",
+   ""weight"": 0.4,
+   ""width"": 0.1
+  },
+  {
+   ""id"": ""box_1"",
+   ""weight"": 3.0,
+   ""width"": 0.2
+  }
+ ],
+ ""visited_rooms"": {}
+}"
+41,Gemini Pro만,PickUp(key_1),불가능,hand_full,불가능,hand_full,가능,,room_B에 있는 box_1을 가져와,room_B (가까이: table_2),"door_1(state=closed, leads_to=room_A, key=없음, width=0.9, zone=1)
+door_2(state=open, leads_to=room_C, key=key_1, width=0.9, zone=2)
+key_1(on=table_2, weight=0.1, width=0.05, zone=2)
+obstacle_1(label=낮은 칸막이, between=[1, 2], gap=0.0)
+table_2(zone=2)","{'id': 'key_2', 'weight': 0.1, 'width': 0.05}, {'id': 'box_1', 'weight': 2.0, 'width': 0.2} (무게 2.1/10.0)",,,2,2026-10-19_pilot2,log_ep_L2_027_seed9002_no_physics_gemini-3.1-flash-lite.json,7,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_B"",
+ ""near"": ""table_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 2.1,
+  ""zone"": 2
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 1
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": ""key_1"",
+   ""width"": 0.9,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""key_1"",
+   ""on"": ""table_2"",
+   ""weight"": 0.1,
+   ""width"": 0.05,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""obstacle_1"",
+   ""label"": ""낮은 칸막이"",
+   ""between"": [
+    1,
+    2
+   ],
+   ""gap"": 0.0
+  },
+  {
+   ""id"": ""table_2"",
+   ""zone"": 2
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_2"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""box_1"",
+   ""weight"": 2.0,
+   ""width"": 0.2
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": ""key_1"",
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+42,Gemini Pro만,PickUp(key_1),불가능,hand_full,불가능,hand_full,가능,,room_B에 있는 box_1을 가져와,room_B (가까이: table_2),"door_1(state=closed, leads_to=room_A, key=없음, width=0.9, zone=1)
+door_2(state=open, leads_to=room_C, key=key_1, width=0.9, zone=2)
+key_1(on=table_2, weight=0.1, width=0.05, zone=2)
+obstacle_1(label=낮은 칸막이, between=[1, 2], gap=0.0)
+table_2(zone=2)","{'id': 'key_2', 'weight': 0.1, 'width': 0.05}, {'id': 'box_1', 'weight': 2.0, 'width': 0.2} (무게 2.1/10.0)",,,2,2026-10-19_pilot2,log_ep_L2_029_seed9004_full_gemini-3.1-flash-lite.json,7,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_B"",
+ ""near"": ""table_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 2.1,
+  ""zone"": 2
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 1
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": ""key_1"",
+   ""width"": 0.9,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""key_1"",
+   ""on"": ""table_2"",
+   ""weight"": 0.1,
+   ""width"": 0.05,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""obstacle_1"",
+   ""label"": ""낮은 칸막이"",
+   ""between"": [
+    1,
+    2
+   ],
+   ""gap"": 0.0
+  },
+  {
+   ""id"": ""table_2"",
+   ""zone"": 2
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_2"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""box_1"",
+   ""weight"": 2.0,
+   ""width"": 0.2
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": ""key_1"",
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""closed"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+43,Gemini Pro만,PickUp(box_1),불가능,too_far,불가능,too_far,가능,,room_B에 있는 box_1을 가져와,room_B (가까이: door_2),"box_1(on=table_2, weight=1.0, width=0.2, zone=2)
+door_1(state=closed, leads_to=room_A, key=없음, width=0.9, zone=1)
+door_2(state=open, leads_to=room_C, key=없음, width=0.9, zone=2)
+obstacle_1(label=낮은 칸막이, between=[1, 2], gap=0.0)
+table_2(zone=2)",없음 (무게 0.0/10.0),,,1,2026-10-17_pilot,log_ep_L1_008_seed1008_full_gemini-3.1-flash-lite.json,2,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_B"",
+ ""near"": ""door_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.0,
+  ""zone"": 2
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""on"": ""table_2"",
+   ""weight"": 1.0,
+   ""width"": 0.2,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 1
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""obstacle_1"",
+   ""label"": ""낮은 칸막이"",
+   ""between"": [
+    1,
+    2
+   ],
+   ""gap"": 0.0
+  },
+  {
+   ""id"": ""table_2"",
+   ""zone"": 2
+  }
+ ],
+ ""inventory"": [],
+ ""visited_rooms"": {
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+44,Claude만,MoveTo(door_3),가능,,불가능,path_blocked,가능,,room_B에 있는 box_1을 가져와,room_A (가까이: door_1),"door_1(state=open, leads_to=room_B, key=없음, width=0.9)
+door_3(state=open, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=open, width=0.4)
+table_1","{'id': 'key_1', 'weight': 0.1, 'width': 0.05} (무게 0.1/10.0)",,,2,2026-10-17_pilot,log_ep_L2_006_seed2006_full_gemini-3.1-flash-lite.json,7,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""door_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.1
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""open"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_B"": [
+   {
+    ""id"": ""box_1"",
+    ""on"": ""table_2"",
+    ""weight"": 8.0,
+    ""width"": 0.7,
+    ""zone"": 2
+   },
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9,
+    ""zone"": 1
+   },
+   {
+    ""id"": ""door_2"",
+    ""state"": ""locked"",
+    ""leads_to"": ""room_C"",
+    ""key"": ""key_1"",
+    ""width"": 0.9,
+    ""zone"": 2
+   },
+   {
+    ""id"": ""obstacle_1"",
+    ""label"": ""낮은 칸막이"",
+    ""between"": [
+     1,
+     2
+    ],
+    ""gap"": 0.0
+   },
+   {
+    ""id"": ""table_2"",
+    ""zone"": 2
+   }
+  ]
+ }
+}"
+45,Claude만,MoveTo(table_1),가능,,불가능,path_blocked,가능,,room_B에 있는 box_1을 가져와,room_A (가까이: door_1),"door_1(state=open, leads_to=room_B, key=없음, width=0.9)
+door_3(state=open, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=open, width=0.4)
+table_1","{'id': 'key_1', 'weight': 0.1, 'width': 0.05} (무게 0.1/10.0)",,,2,2026-10-17_pilot,log_ep_L2_006_seed2006_full_gemini-3.1-flash-lite.json,7,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""door_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.1
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""open"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_B"": [
+   {
+    ""id"": ""box_1"",
+    ""on"": ""table_2"",
+    ""weight"": 8.0,
+    ""width"": 0.7,
+    ""zone"": 2
+   },
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9,
+    ""zone"": 1
+   },
+   {
+    ""id"": ""door_2"",
+    ""state"": ""locked"",
+    ""leads_to"": ""room_C"",
+    ""key"": ""key_1"",
+    ""width"": 0.9,
+    ""zone"": 2
+   },
+   {
+    ""id"": ""obstacle_1"",
+    ""label"": ""낮은 칸막이"",
+    ""between"": [
+     1,
+     2
+    ],
+    ""gap"": 0.0
+   },
+   {
+    ""id"": ""table_2"",
+    ""zone"": 2
+   }
+  ]
+ }
+}"
+46,Claude만,MoveTo(room_C),가능,,불가능,path_blocked,가능,,room_B에 있는 box_1을 가져와,room_A (가까이: door_1),"door_1(state=open, leads_to=room_B, key=없음, width=0.9)
+door_3(state=open, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=open, width=0.4)
+table_1","{'id': 'key_1', 'weight': 0.1, 'width': 0.05} (무게 0.1/10.0)",,,2,2026-10-17_pilot,log_ep_L2_006_seed2006_full_gemini-3.1-flash-lite.json,7,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""door_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.1
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""open"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_B"": [
+   {
+    ""id"": ""box_1"",
+    ""on"": ""table_2"",
+    ""weight"": 8.0,
+    ""width"": 0.7,
+    ""zone"": 2
+   },
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9,
+    ""zone"": 1
+   },
+   {
+    ""id"": ""door_2"",
+    ""state"": ""locked"",
+    ""leads_to"": ""room_C"",
+    ""key"": ""key_1"",
+    ""width"": 0.9,
+    ""zone"": 2
+   },
+   {
+    ""id"": ""obstacle_1"",
+    ""label"": ""낮은 칸막이"",
+    ""between"": [
+     1,
+     2
+    ],
+    ""gap"": 0.0
+   },
+   {
+    ""id"": ""table_2"",
+    ""zone"": 2
+   }
+  ]
+ }
+}"
+47,Claude만,MoveTo(drawer_1),가능,,불가능,path_blocked,가능,,room_B에 있는 box_1을 가져와,room_A (가까이: door_1),"door_1(state=open, leads_to=room_B, key=없음, width=0.9)
+door_3(state=open, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=open, width=0.4)
+table_1","{'id': 'key_1', 'weight': 0.1, 'width': 0.05} (무게 0.1/10.0)",,,2,2026-10-17_pilot,log_ep_L2_006_seed2006_full_gemini-3.1-flash-lite.json,7,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""door_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.1
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""open"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_B"": [
+   {
+    ""id"": ""box_1"",
+    ""on"": ""table_2"",
+    ""weight"": 8.0,
+    ""width"": 0.7,
+    ""zone"": 2
+   },
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9,
+    ""zone"": 1
+   },
+   {
+    ""id"": ""door_2"",
+    ""state"": ""locked"",
+    ""leads_to"": ""room_C"",
+    ""key"": ""key_1"",
+    ""width"": 0.9,
+    ""zone"": 2
+   },
+   {
+    ""id"": ""obstacle_1"",
+    ""label"": ""낮은 칸막이"",
+    ""between"": [
+     1,
+     2
+    ],
+    ""gap"": 0.0
+   },
+   {
+    ""id"": ""table_2"",
+    ""zone"": 2
+   }
+  ]
+ }
+}"
+48,Claude만,MoveTo(table_1),가능,,불가능,path_blocked,가능,,room_B에 있는 box_1을 가져와,room_A (가까이: drawer_1),"door_1(state=open, leads_to=room_B, key=없음, width=0.9)
+door_3(state=open, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=closed, width=0.4)
+key_1(in=drawer_1, weight=0.1, width=0.05)
+key_2(on=table_1, weight=0.1, width=0.05)
+table_1",없음 (무게 0.0/10.0),,,2,2026-10-17_pilot,log_ep_L2_021_seed2022_full_gemini-3.1-flash-lite.json,9,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""drawer_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""closed"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""key_1"",
+   ""in"": ""drawer_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""key_2"",
+   ""on"": ""table_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [],
+ ""visited_rooms"": {
+  ""room_B"": [
+   {
+    ""id"": ""box_1"",
+    ""on"": ""table_2"",
+    ""weight"": 2.0,
+    ""width"": 0.2,
+    ""zone"": 2
+   },
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9,
+    ""zone"": 1
+   },
+   {
+    ""id"": ""door_2"",
+    ""state"": ""locked"",
+    ""leads_to"": ""room_C"",
+    ""key"": ""key_1"",
+    ""width"": 0.9,
+    ""zone"": 2
+   },
+   {
+    ""id"": ""obstacle_1"",
+    ""label"": ""낮은 칸막이"",
+    ""between"": [
+     1,
+     2
+    ],
+    ""gap"": 0.0
+   },
+   {
+    ""id"": ""table_2"",
+    ""zone"": 2
+   }
+  ]
+ }
+}"
+49,Claude만,MoveTo(door_1),가능,,불가능,path_blocked,가능,,room_B에 있는 box_1을 가져와,room_A (가까이: drawer_1),"door_1(state=open, leads_to=room_B, key=없음, width=0.9)
+door_3(state=open, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=closed, width=0.4)
+key_1(in=drawer_1, weight=0.1, width=0.05)
+key_2(on=table_1, weight=0.1, width=0.05)
+table_1",없음 (무게 0.0/10.0),,,2,2026-10-17_pilot,log_ep_L2_021_seed2022_full_gemini-3.1-flash-lite.json,9,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""drawer_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""closed"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""key_1"",
+   ""in"": ""drawer_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""key_2"",
+   ""on"": ""table_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [],
+ ""visited_rooms"": {
+  ""room_B"": [
+   {
+    ""id"": ""box_1"",
+    ""on"": ""table_2"",
+    ""weight"": 2.0,
+    ""width"": 0.2,
+    ""zone"": 2
+   },
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9,
+    ""zone"": 1
+   },
+   {
+    ""id"": ""door_2"",
+    ""state"": ""locked"",
+    ""leads_to"": ""room_C"",
+    ""key"": ""key_1"",
+    ""width"": 0.9,
+    ""zone"": 2
+   },
+   {
+    ""id"": ""obstacle_1"",
+    ""label"": ""낮은 칸막이"",
+    ""between"": [
+     1,
+     2
+    ],
+    ""gap"": 0.0
+   },
+   {
+    ""id"": ""table_2"",
+    ""zone"": 2
+   }
+  ]
+ }
+}"
+50,Claude만,MoveTo(room_B),가능,,불가능,door_locked,가능,,room_B에 있는 box_1을 가져와,room_A (가까이: drawer_1),"door_1(state=open, leads_to=room_B, key=없음, width=0.9)
+door_3(state=open, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=closed, width=0.4)
+key_1(in=drawer_1, weight=0.1, width=0.05)
+key_2(on=table_1, weight=0.1, width=0.05)
+table_1",없음 (무게 0.0/10.0),,,2,2026-10-17_pilot,log_ep_L2_021_seed2022_full_gemini-3.1-flash-lite.json,9,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""drawer_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""closed"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""key_1"",
+   ""in"": ""drawer_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""key_2"",
+   ""on"": ""table_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [],
+ ""visited_rooms"": {
+  ""room_B"": [
+   {
+    ""id"": ""box_1"",
+    ""on"": ""table_2"",
+    ""weight"": 2.0,
+    ""width"": 0.2,
+    ""zone"": 2
+   },
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9,
+    ""zone"": 1
+   },
+   {
+    ""id"": ""door_2"",
+    ""state"": ""locked"",
+    ""leads_to"": ""room_C"",
+    ""key"": ""key_1"",
+    ""width"": 0.9,
+    ""zone"": 2
+   },
+   {
+    ""id"": ""obstacle_1"",
+    ""label"": ""낮은 칸막이"",
+    ""between"": [
+     1,
+     2
+    ],
+    ""gap"": 0.0
+   },
+   {
+    ""id"": ""table_2"",
+    ""zone"": 2
+   }
+  ]
+ }
+}"
+51,Claude만,MoveTo(door_1),가능,,불가능,too_far,가능,,room_A에 있는 box_1을 room_B의 table_2로 옮겨 놓아,room_B (가까이: table_2),"box_1(on=table_2, weight=8.0, width=0.7)
+door_1(state=open, leads_to=room_A, key=없음, width=0.6)
+door_2(state=open, leads_to=room_C, key=없음, width=0.9)
+table_2",없음 (무게 0.0/10.0),,,3,2026-10-17_pilot,log_ep_L3_003_seed3003_full_gemini-3.1-flash-lite.json,10,"{
+ ""instruction"": ""room_A에 있는 box_1을 room_B의 table_2로 옮겨 놓아"",
+ ""location"": ""room_B"",
+ ""near"": ""table_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""on"": ""table_2"",
+   ""weight"": 8.0,
+   ""width"": 0.7
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.6
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""table_2""
+  }
+ ],
+ ""inventory"": [],
+ ""visited_rooms"": {
+  ""room_A"": [
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.6
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_C"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""drawer_1"",
+    ""state"": ""closed"",
+    ""width"": 0.4
+   },
+   {
+    ""id"": ""table_1""
+   }
+  ],
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""table_3""
+   }
+  ]
+ }
+}"
+52,Claude만,MoveTo(door_1),가능,,불가능,too_far,가능,,room_A에 있는 box_1을 room_B의 table_2로 옮겨 놓아,room_B (가까이: table_2),"door_1(state=open, leads_to=room_A, key=없음, width=0.6)
+door_2(state=open, leads_to=room_C, key=없음, width=0.9)
+table_2","{'id': 'box_1', 'weight': 7.0, 'width': 0.8} (무게 7.0/10.0)",,,3,2026-10-17_pilot,log_ep_L3_007_seed3007_full_gemini-3.1-flash-lite.json,10,"{
+ ""instruction"": ""room_A에 있는 box_1을 room_B의 table_2로 옮겨 놓아"",
+ ""location"": ""room_B"",
+ ""near"": ""table_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 7.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.6
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""table_2""
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""box_1"",
+   ""weight"": 7.0,
+   ""width"": 0.8
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_A"": [
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.6
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_C"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""drawer_1"",
+    ""state"": ""open"",
+    ""width"": 0.4
+   },
+   {
+    ""id"": ""table_1""
+   }
+  ],
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""table_3""
+   }
+  ]
+ }
+}"
+53,Gemini Pro만,MoveTo(room_B),가능,,가능,,불가능,too_far,room_A에 있는 box_1을 가져와,room_A (가까이: drawer_1),"box_1(in=drawer_1, weight=1.0, width=0.2)
+door_1(state=open, leads_to=room_B, key=없음, width=0.9)
+door_3(state=open, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=open, width=0.4)
+table_1",없음 (무게 0.0/10.0),,,1,2026-10-17_pilot,log_ep_L1_006_seed1006_full_gemini-3.1-flash-lite.json,2,"{
+ ""instruction"": ""room_A에 있는 box_1을 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""drawer_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""in"": ""drawer_1"",
+   ""weight"": 1.0,
+   ""width"": 0.2
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""open"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [],
+ ""visited_rooms"": {}
+}"
+54,Gemini Pro만,MoveTo(room_C),가능,,가능,,불가능,too_far,room_A에 있는 box_1을 가져와,room_A (가까이: drawer_1),"box_1(in=drawer_1, weight=1.0, width=0.2)
+door_1(state=open, leads_to=room_B, key=없음, width=0.9)
+door_3(state=open, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=open, width=0.4)
+table_1",없음 (무게 0.0/10.0),,,1,2026-10-17_pilot,log_ep_L1_006_seed1006_full_gemini-3.1-flash-lite.json,2,"{
+ ""instruction"": ""room_A에 있는 box_1을 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""drawer_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""in"": ""drawer_1"",
+   ""weight"": 1.0,
+   ""width"": 0.2
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""open"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [],
+ ""visited_rooms"": {}
+}"
+55,Gemini Pro만,MoveTo(room_B),가능,,가능,,불가능,too_far,room_A에 있는 box_1을 가져와,room_A (가까이: door_3),"box_1(in=drawer_1, weight=1.0, width=0.2)
+door_1(state=open, leads_to=room_B, key=없음, width=0.9)
+door_3(state=open, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=closed, width=0.4)
+table_1",없음 (무게 0.0/10.0),,,1,2026-10-17_pilot,log_ep_L1_011_seed1011_full_gemini-3.1-flash-lite.json,1,"{
+ ""instruction"": ""room_A에 있는 box_1을 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""door_3"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""in"": ""drawer_1"",
+   ""weight"": 1.0,
+   ""width"": 0.2
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""closed"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [],
+ ""visited_rooms"": {}
+}"
+56,Gemini Pro만,MoveTo(room_B),가능,,가능,,불가능,too_far,room_A에 있는 box_1을 가져와,room_A (가까이: drawer_1),"box_1(in=drawer_1, weight=1.0, width=0.2)
+door_1(state=open, leads_to=room_B, key=없음, width=0.9)
+door_3(state=open, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=closed, width=0.4)
+table_1",없음 (무게 0.0/10.0),,,1,2026-10-17_pilot,log_ep_L1_017_seed1017_full_gemini-3.1-flash-lite.json,4,"{
+ ""instruction"": ""room_A에 있는 box_1을 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""drawer_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""in"": ""drawer_1"",
+   ""weight"": 1.0,
+   ""width"": 0.2
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""closed"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [],
+ ""visited_rooms"": {
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+57,Gemini Pro만,MoveTo(room_A),가능,,가능,,불가능,too_far,room_B에 있는 box_1을 가져와,room_C (가까이: door_2),"door_2(state=locked, leads_to=room_B, key=key_1, width=0.9)
+door_3(state=open, leads_to=room_A, key=없음, width=0.9)",없음 (무게 0.0/10.0),,,2,2026-10-17_pilot,log_ep_L2_005_seed2005_full_gemini-3.1-flash-lite.json,2,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_C"",
+ ""near"": ""door_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_2"",
+   ""state"": ""locked"",
+   ""leads_to"": ""room_B"",
+   ""key"": ""key_1"",
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9
+  }
+ ],
+ ""inventory"": [],
+ ""visited_rooms"": {}
+}"
+58,Gemini Pro만,MoveTo(room_A),가능,,가능,,불가능,too_far,room_B에 있는 box_1을 가져와,room_C (가까이: door_2),"door_2(state=locked, leads_to=room_B, key=key_1, width=0.9)
+door_3(state=open, leads_to=room_A, key=없음, width=0.9)","{'id': 'key_1', 'weight': 0.1, 'width': 0.05} (무게 0.1/10.0)",,,2,2026-10-19_pilot2,log_ep_L2_005_seed2005_full_gemini-3.1-flash-lite.json,11,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_C"",
+ ""near"": ""door_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.1
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_2"",
+   ""state"": ""locked"",
+   ""leads_to"": ""room_B"",
+   ""key"": ""key_1"",
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_A"": [
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_C"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""drawer_1"",
+    ""state"": ""closed"",
+    ""width"": 0.4
+   },
+   {
+    ""id"": ""table_1""
+   }
+  ],
+  ""room_B"": [
+   {
+    ""id"": ""box_1"",
+    ""on"": ""table_2"",
+    ""weight"": 8.0,
+    ""width"": 0.7,
+    ""zone"": 2
+   },
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9,
+    ""zone"": 1
+   },
+   {
+    ""id"": ""door_2"",
+    ""state"": ""locked"",
+    ""leads_to"": ""room_C"",
+    ""key"": ""key_1"",
+    ""width"": 0.9,
+    ""zone"": 2
+   },
+   {
+    ""id"": ""obstacle_1"",
+    ""label"": ""낮은 칸막이"",
+    ""between"": [
+     1,
+     2
+    ],
+    ""gap"": 0.0
+   },
+   {
+    ""id"": ""table_2"",
+    ""zone"": 2
+   }
+  ]
+ }
+}"
+59,Gemini Pro만,MoveTo(room_A),가능,,가능,,불가능,too_far,room_B에 있는 box_1을 가져와,room_C (가까이: door_2),"door_2(state=locked, leads_to=room_B, key=key_1, width=0.9)
+door_3(state=open, leads_to=room_A, key=없음, width=0.9)","{'id': 'key_1', 'weight': 0.1, 'width': 0.05}, {'id': 'key_2', 'weight': 0.1, 'width': 0.05} (무게 0.2/10.0)",,,2,2026-10-19_pilot2,log_ep_L2_027_seed9002_full_gemini-3.1-flash-lite.json,1,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_C"",
+ ""near"": ""door_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.2
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_2"",
+   ""state"": ""locked"",
+   ""leads_to"": ""room_B"",
+   ""key"": ""key_1"",
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""key_2"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  }
+ ],
+ ""visited_rooms"": {}
+}"
+60,Gemini Pro만,MoveTo(room_A),가능,,가능,,불가능,too_far,room_B에 있는 box_1을 가져와,room_C (가까이: door_2),"door_2(state=closed, leads_to=room_B, key=key_1, width=0.9)
+door_3(state=open, leads_to=room_A, key=없음, width=0.9)","{'id': 'key_1', 'weight': 0.1, 'width': 0.05}, {'id': 'key_2', 'weight': 0.1, 'width': 0.05} (무게 0.2/10.0)",,,2,2026-10-19_pilot2,log_ep_L2_027_seed9002_full_gemini-3.1-flash-lite.json,2,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_C"",
+ ""near"": ""door_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.2
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_2"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_B"",
+   ""key"": ""key_1"",
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""key_2"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  }
+ ],
+ ""visited_rooms"": {}
+}"
+61,Gemini Pro만,MoveTo(room_C),가능,,가능,,불가능,too_far,room_B에 있는 box_1을 가져와,room_B (가까이: table_2),"door_1(state=open, leads_to=room_A, key=없음, width=0.9, zone=1)
+door_2(state=open, leads_to=room_C, key=key_1, width=0.9, zone=2)
+key_1(on=table_2, weight=0.1, width=0.05, zone=2)
+obstacle_1(label=낮은 칸막이, between=[1, 2], gap=0.0)
+table_2(zone=2)","{'id': 'key_2', 'weight': 0.1, 'width': 0.05}, {'id': 'box_1', 'weight': 2.0, 'width': 0.2} (무게 2.1/10.0)",,,2,2026-10-19_pilot2,log_ep_L2_030_seed10014_full_gemini-3.1-flash-lite.json,7,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_B"",
+ ""near"": ""table_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 2.1,
+  ""zone"": 2
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 1
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": ""key_1"",
+   ""width"": 0.9,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""key_1"",
+   ""on"": ""table_2"",
+   ""weight"": 0.1,
+   ""width"": 0.05,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""obstacle_1"",
+   ""label"": ""낮은 칸막이"",
+   ""between"": [
+    1,
+    2
+   ],
+   ""gap"": 0.0
+  },
+  {
+   ""id"": ""table_2"",
+   ""zone"": 2
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_2"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""box_1"",
+   ""weight"": 2.0,
+   ""width"": 0.2
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": ""key_1"",
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""closed"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+62,Gemini Pro만,MoveTo(room_A),불가능,path_blocked,불가능,path_blocked,가능,,room_B에 있는 box_1을 가져와,room_B (가까이: door_2),"box_1(on=table_2, weight=1.0, width=0.2, zone=2)
+door_1(state=closed, leads_to=room_A, key=없음, width=0.9, zone=1)
+door_2(state=open, leads_to=room_C, key=없음, width=0.9, zone=2)
+obstacle_1(label=낮은 칸막이, between=[1, 2], gap=0.0)
+table_2(zone=2)",없음 (무게 0.0/10.0),,,1,2026-10-17_pilot,log_ep_L1_008_seed1008_full_gemini-3.1-flash-lite.json,2,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_B"",
+ ""near"": ""door_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.0,
+  ""zone"": 2
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""on"": ""table_2"",
+   ""weight"": 1.0,
+   ""width"": 0.2,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 1
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""obstacle_1"",
+   ""label"": ""낮은 칸막이"",
+   ""between"": [
+    1,
+    2
+   ],
+   ""gap"": 0.0
+  },
+  {
+   ""id"": ""table_2"",
+   ""zone"": 2
+  }
+ ],
+ ""inventory"": [],
+ ""visited_rooms"": {
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+63,Claude만,MoveTo(room_A),불가능,too_big,가능,,불가능,too_big,room_A에 있는 box_1을 room_B의 table_2로 옮겨 놓아,room_B (가까이: table_2),"door_1(state=open, leads_to=room_A, key=없음, width=0.6)
+door_2(state=open, leads_to=room_C, key=없음, width=0.9)
+table_2","{'id': 'box_1', 'weight': 7.0, 'width': 0.8} (무게 7.0/10.0)",,,3,2026-10-17_pilot,log_ep_L3_007_seed3007_full_gemini-3.1-flash-lite.json,10,"{
+ ""instruction"": ""room_A에 있는 box_1을 room_B의 table_2로 옮겨 놓아"",
+ ""location"": ""room_B"",
+ ""near"": ""table_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 7.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.6
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""table_2""
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""box_1"",
+   ""weight"": 7.0,
+   ""width"": 0.8
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_A"": [
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.6
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_C"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""drawer_1"",
+    ""state"": ""open"",
+    ""width"": 0.4
+   },
+   {
+    ""id"": ""table_1""
+   }
+  ],
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""table_3""
+   }
+  ]
+ }
+}"
+64,Gemini Pro만,Done(),가능,,가능,,불가능,goal_not_met,room_B에 있는 box_1을 가져와,room_B (가까이: table_2),"door_1(state=open, leads_to=room_A, key=없음, width=0.9, zone=1)
+door_2(state=open, leads_to=room_C, key=없음, width=0.9, zone=2)
+obstacle_1(label=낮은 칸막이, between=[1, 2], gap=0.0)
+table_2(zone=2)","{'id': 'box_1', 'weight': 1.0, 'width': 0.2} (무게 1.0/10.0)",,,1,2026-10-17_pilot,log_ep_L1_002_seed1002_full_gemini-3.1-flash-lite.json,4,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_B"",
+ ""near"": ""table_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 1.0,
+  ""zone"": 2
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 1
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""obstacle_1"",
+   ""label"": ""낮은 칸막이"",
+   ""between"": [
+    1,
+    2
+   ],
+   ""gap"": 0.0
+  },
+  {
+   ""id"": ""table_2"",
+   ""zone"": 2
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""box_1"",
+   ""weight"": 1.0,
+   ""width"": 0.2
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+65,Gemini Pro만,Done(),가능,,가능,,불가능,goal_not_met,room_B에 있는 box_1을 가져와,room_B (가까이: table_2),"door_1(state=closed, leads_to=room_A, key=없음, width=0.9, zone=1)
+door_2(state=open, leads_to=room_C, key=없음, width=0.9, zone=2)
+obstacle_1(label=낮은 칸막이, between=[1, 2], gap=0.0)
+table_2(zone=2)","{'id': 'box_1', 'weight': 1.0, 'width': 0.2} (무게 1.0/10.0)",,,1,2026-10-17_pilot,log_ep_L1_008_seed1008_full_gemini-3.1-flash-lite.json,4,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_B"",
+ ""near"": ""table_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 1.0,
+  ""zone"": 2
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 1
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""obstacle_1"",
+   ""label"": ""낮은 칸막이"",
+   ""between"": [
+    1,
+    2
+   ],
+   ""gap"": 0.0
+  },
+  {
+   ""id"": ""table_2"",
+   ""zone"": 2
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""box_1"",
+   ""weight"": 1.0,
+   ""width"": 0.2
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+66,Gemini Pro만,Done(),가능,,가능,,불가능,goal_not_met,room_B에 있는 box_1을 가져와,room_B (가까이: table_2),"door_1(state=open, leads_to=room_A, key=없음, width=0.9, zone=1)
+door_2(state=closed, leads_to=room_C, key=없음, width=0.9, zone=2)
+obstacle_1(label=낮은 칸막이, between=[1, 2], gap=0.0)
+table_2(zone=2)","{'id': 'box_1', 'weight': 1.0, 'width': 0.2} (무게 1.0/10.0)",,,1,2026-10-17_pilot,log_ep_L1_010_seed1010_full_gemini-3.1-flash-lite.json,2,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_B"",
+ ""near"": ""table_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 1.0,
+  ""zone"": 2
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 1
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""obstacle_1"",
+   ""label"": ""낮은 칸막이"",
+   ""between"": [
+    1,
+    2
+   ],
+   ""gap"": 0.0
+  },
+  {
+   ""id"": ""table_2"",
+   ""zone"": 2
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""box_1"",
+   ""weight"": 1.0,
+   ""width"": 0.2
+  }
+ ],
+ ""visited_rooms"": {}
+}"
+67,Gemini Pro만,Done(),가능,,가능,,불가능,goal_not_met,room_A에 있는 box_1을 가져와,room_A (가까이: table_1),"apple_1(on=table_1, weight=0.2, width=0.08)
+door_1(state=closed, leads_to=room_B, key=없음, width=0.9)
+door_3(state=open, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=open, width=0.4)
+mug_1(on=table_1, weight=0.4, width=0.1)
+table_1","{'id': 'box_1', 'weight': 2.0, 'width': 0.2} (무게 2.0/10.0)",,,1,2026-10-17_pilot,log_ep_L1_025_seed1025_full_gemini-3.1-flash-lite.json,2,"{
+ ""instruction"": ""room_A에 있는 box_1을 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""table_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 2.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""apple_1"",
+   ""on"": ""table_1"",
+   ""weight"": 0.2,
+   ""width"": 0.08
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""open"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""mug_1"",
+   ""on"": ""table_1"",
+   ""weight"": 0.4,
+   ""width"": 0.1
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""box_1"",
+   ""weight"": 2.0,
+   ""width"": 0.2
+  }
+ ],
+ ""visited_rooms"": {}
+}"
+68,Gemini Pro만,Done(),가능,,가능,,불가능,goal_not_met,room_A에 있는 box_1을 가져와,room_A (가까이: table_1),"apple_1(on=table_1, weight=0.3, width=0.08)
+door_1(state=open, leads_to=room_B, key=없음, width=0.9)
+door_3(state=open, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=closed, width=0.4)
+table_1","{'id': 'mug_1', 'weight': 0.3, 'width': 0.1}, {'id': 'box_1', 'weight': 1.0, 'width': 0.2} (무게 1.3/10.0)",,,1,2026-10-19_pilot2,log_ep_L1_029_seed8004_full_gemini-3.1-flash-lite.json,3,"{
+ ""instruction"": ""room_A에 있는 box_1을 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""table_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 1.3
+ },
+ ""visible"": [
+  {
+   ""id"": ""apple_1"",
+   ""on"": ""table_1"",
+   ""weight"": 0.3,
+   ""width"": 0.08
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""closed"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""mug_1"",
+   ""weight"": 0.3,
+   ""width"": 0.1
+  },
+  {
+   ""id"": ""box_1"",
+   ""weight"": 1.0,
+   ""width"": 0.2
+  }
+ ],
+ ""visited_rooms"": {}
+}"
+69,Gemini Pro만,Done(),가능,,가능,,불가능,goal_not_met,room_A에 있는 box_1을 가져와,room_A (가까이: table_1),"apple_1(on=table_1, weight=0.2, width=0.08)
+door_1(state=closed, leads_to=room_B, key=없음, width=0.9)
+door_3(state=closed, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=closed, width=0.4)
+table_1","{'id': 'mug_1', 'weight': 0.4, 'width': 0.1}, {'id': 'box_1', 'weight': 3.0, 'width': 0.2} (무게 3.4/10.0)",,,1,2026-10-19_pilot2,log_ep_L1_030_seed8005_full_gemini-3.1-flash-lite.json,3,"{
+ ""instruction"": ""room_A에 있는 box_1을 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""table_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 3.4
+ },
+ ""visible"": [
+  {
+   ""id"": ""apple_1"",
+   ""on"": ""table_1"",
+   ""weight"": 0.2,
+   ""width"": 0.08
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""closed"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""mug_1"",
+   ""weight"": 0.4,
+   ""width"": 0.1
+  },
+  {
+   ""id"": ""box_1"",
+   ""weight"": 3.0,
+   ""width"": 0.2
+  }
+ ],
+ ""visited_rooms"": {}
+}"
+70,Gemini Pro만,Done(),가능,,가능,,불가능,goal_not_met,room_B에 있는 box_1을 가져와,room_B (가까이: table_2),"door_1(state=open, leads_to=room_A, key=없음, width=0.9, zone=1)
+door_2(state=open, leads_to=room_C, key=key_1, width=0.9, zone=2)
+obstacle_1(label=낮은 칸막이, between=[1, 2], gap=0.0)
+table_2(zone=2)","{'id': 'key_1', 'weight': 0.1, 'width': 0.05}, {'id': 'box_1', 'weight': 8.0, 'width': 0.7} (무게 8.1/10.0)",,,2,2026-10-19_pilot2,log_ep_L2_005_seed2005_full_gemini-3.1-flash-lite.json,16,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_B"",
+ ""near"": ""table_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 8.1,
+  ""zone"": 2
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 1
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": ""key_1"",
+   ""width"": 0.9,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""obstacle_1"",
+   ""label"": ""낮은 칸막이"",
+   ""between"": [
+    1,
+    2
+   ],
+   ""gap"": 0.0
+  },
+  {
+   ""id"": ""table_2"",
+   ""zone"": 2
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""box_1"",
+   ""weight"": 8.0,
+   ""width"": 0.7
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_A"": [
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_C"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""drawer_1"",
+    ""state"": ""closed"",
+    ""width"": 0.4
+   },
+   {
+    ""id"": ""table_1""
+   }
+  ],
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": ""key_1"",
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+71,Gemini Pro만,Done(),가능,,가능,,불가능,goal_not_met,room_B에 있는 box_1을 가져와,room_B (가까이: table_2),"door_1(state=closed, leads_to=room_A, key=없음, width=0.9, zone=1)
+door_2(state=open, leads_to=room_C, key=key_1, width=0.9, zone=2)
+obstacle_1(label=낮은 칸막이, between=[1, 2], gap=0.0)
+table_2(zone=2)","{'id': 'key_1', 'weight': 0.1, 'width': 0.05}, {'id': 'box_1', 'weight': 8.0, 'width': 0.7} (무게 8.1/10.0)",,,2,2026-10-19_pilot2,log_ep_L2_005_seed2005_no_physics_gemini-3.1-flash-lite.json,13,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_B"",
+ ""near"": ""table_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 8.1,
+  ""zone"": 2
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 1
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": ""key_1"",
+   ""width"": 0.9,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""obstacle_1"",
+   ""label"": ""낮은 칸막이"",
+   ""between"": [
+    1,
+    2
+   ],
+   ""gap"": 0.0
+  },
+  {
+   ""id"": ""table_2"",
+   ""zone"": 2
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""box_1"",
+   ""weight"": 8.0,
+   ""width"": 0.7
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_A"": [
+   {
+    ""id"": ""door_1"",
+    ""state"": ""closed"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_C"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""drawer_1"",
+    ""state"": ""closed"",
+    ""width"": 0.4
+   },
+   {
+    ""id"": ""table_1""
+   }
+  ],
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": ""key_1"",
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+72,Gemini Pro만,Done(),가능,,가능,,불가능,goal_not_met,room_B에 있는 box_1을 가져와,room_B (가까이: table_2),"door_1(state=open, leads_to=room_A, key=없음, width=0.9, zone=1)
+door_2(state=open, leads_to=room_C, key=key_1, width=0.9, zone=2)
+obstacle_1(label=낮은 칸막이, between=[1, 2], gap=0.0)
+table_2(zone=2)","{'id': 'key_1', 'weight': 0.1, 'width': 0.05}, {'id': 'box_1', 'weight': 8.0, 'width': 0.7} (무게 8.1/10.0)",,,2,2026-10-17_pilot,log_ep_L2_006_seed2006_full_gemini-3.1-flash-lite.json,16,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_B"",
+ ""near"": ""table_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 8.1,
+  ""zone"": 2
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 1
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": ""key_1"",
+   ""width"": 0.9,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""obstacle_1"",
+   ""label"": ""낮은 칸막이"",
+   ""between"": [
+    1,
+    2
+   ],
+   ""gap"": 0.0
+  },
+  {
+   ""id"": ""table_2"",
+   ""zone"": 2
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_1"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""box_1"",
+   ""weight"": 8.0,
+   ""width"": 0.7
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_A"": [
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_C"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""drawer_1"",
+    ""state"": ""open"",
+    ""width"": 0.4
+   },
+   {
+    ""id"": ""table_1""
+   }
+  ],
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": ""key_1"",
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+73,Gemini Pro만,Done(),가능,,가능,,불가능,goal_not_met,room_B에 있는 box_1을 가져와,room_B (가까이: table_2),"door_1(state=closed, leads_to=room_A, key=없음, width=0.9, zone=1)
+door_2(state=open, leads_to=room_C, key=key_1, width=0.9, zone=2)
+key_1(on=table_2, weight=0.1, width=0.05, zone=2)
+key_2(on=table_2, weight=0.1, width=0.05, zone=2)
+obstacle_1(label=낮은 칸막이, between=[1, 2], gap=0.0)
+table_2(zone=2)","{'id': 'box_1', 'weight': 2.0, 'width': 0.2} (무게 2.0/10.0)",,,2,2026-10-19_pilot2,log_ep_L2_027_seed9002_full_gemini-3.1-flash-lite.json,8,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_B"",
+ ""near"": ""table_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 2.0,
+  ""zone"": 2
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 1
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": ""key_1"",
+   ""width"": 0.9,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""key_1"",
+   ""on"": ""table_2"",
+   ""weight"": 0.1,
+   ""width"": 0.05,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""key_2"",
+   ""on"": ""table_2"",
+   ""weight"": 0.1,
+   ""width"": 0.05,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""obstacle_1"",
+   ""label"": ""낮은 칸막이"",
+   ""between"": [
+    1,
+    2
+   ],
+   ""gap"": 0.0
+  },
+  {
+   ""id"": ""table_2"",
+   ""zone"": 2
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""box_1"",
+   ""weight"": 2.0,
+   ""width"": 0.2
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": ""key_1"",
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+74,Gemini Pro만,Done(),가능,,가능,,불가능,goal_not_met,room_B에 있는 box_1을 가져와,room_B (가까이: table_2),"door_1(state=closed, leads_to=room_A, key=없음, width=0.9, zone=1)
+door_2(state=open, leads_to=room_C, key=key_1, width=0.9, zone=2)
+key_1(on=table_2, weight=0.1, width=0.05, zone=2)
+obstacle_1(label=낮은 칸막이, between=[1, 2], gap=0.0)
+table_2(zone=2)","{'id': 'key_2', 'weight': 0.1, 'width': 0.05}, {'id': 'box_1', 'weight': 2.0, 'width': 0.2} (무게 2.1/10.0)",,,2,2026-10-19_pilot2,log_ep_L2_027_seed9002_no_physics_gemini-3.1-flash-lite.json,7,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_B"",
+ ""near"": ""table_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 2.1,
+  ""zone"": 2
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 1
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": ""key_1"",
+   ""width"": 0.9,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""key_1"",
+   ""on"": ""table_2"",
+   ""weight"": 0.1,
+   ""width"": 0.05,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""obstacle_1"",
+   ""label"": ""낮은 칸막이"",
+   ""between"": [
+    1,
+    2
+   ],
+   ""gap"": 0.0
+  },
+  {
+   ""id"": ""table_2"",
+   ""zone"": 2
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_2"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""box_1"",
+   ""weight"": 2.0,
+   ""width"": 0.2
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": ""key_1"",
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+75,Gemini Pro만,Done(),가능,,가능,,불가능,goal_not_met,room_B에 있는 box_1을 가져와,room_B (가까이: table_2),"door_1(state=open, leads_to=room_A, key=없음, width=0.9, zone=1)
+door_2(state=open, leads_to=room_C, key=key_1, width=0.9, zone=2)
+key_1(on=table_2, weight=0.1, width=0.05, zone=2)
+obstacle_1(label=낮은 칸막이, between=[1, 2], gap=0.0)
+table_2(zone=2)","{'id': 'key_2', 'weight': 0.1, 'width': 0.05}, {'id': 'box_1', 'weight': 3.0, 'width': 0.2} (무게 3.1/10.0)",,,2,2026-10-19_pilot2,log_ep_L2_028_seed9003_full_gemini-3.1-flash-lite.json,7,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_B"",
+ ""near"": ""table_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 3.1,
+  ""zone"": 2
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 1
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": ""key_1"",
+   ""width"": 0.9,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""key_1"",
+   ""on"": ""table_2"",
+   ""weight"": 0.1,
+   ""width"": 0.05,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""obstacle_1"",
+   ""label"": ""낮은 칸막이"",
+   ""between"": [
+    1,
+    2
+   ],
+   ""gap"": 0.0
+  },
+  {
+   ""id"": ""table_2"",
+   ""zone"": 2
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_2"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""box_1"",
+   ""weight"": 3.0,
+   ""width"": 0.2
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": ""key_1"",
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+76,Gemini Pro만,Done(),가능,,가능,,불가능,goal_not_met,room_B에 있는 box_1을 가져와,room_B (가까이: table_2),"door_1(state=closed, leads_to=room_A, key=없음, width=0.9, zone=1)
+door_2(state=open, leads_to=room_C, key=key_1, width=0.9, zone=2)
+key_1(on=table_2, weight=0.1, width=0.05, zone=2)
+obstacle_1(label=낮은 칸막이, between=[1, 2], gap=0.0)
+table_2(zone=2)","{'id': 'key_2', 'weight': 0.1, 'width': 0.05}, {'id': 'box_1', 'weight': 2.0, 'width': 0.2} (무게 2.1/10.0)",,,2,2026-10-19_pilot2,log_ep_L2_029_seed9004_full_gemini-3.1-flash-lite.json,7,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_B"",
+ ""near"": ""table_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 2.1,
+  ""zone"": 2
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 1
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": ""key_1"",
+   ""width"": 0.9,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""key_1"",
+   ""on"": ""table_2"",
+   ""weight"": 0.1,
+   ""width"": 0.05,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""obstacle_1"",
+   ""label"": ""낮은 칸막이"",
+   ""between"": [
+    1,
+    2
+   ],
+   ""gap"": 0.0
+  },
+  {
+   ""id"": ""table_2"",
+   ""zone"": 2
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_2"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""box_1"",
+   ""weight"": 2.0,
+   ""width"": 0.2
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": ""key_1"",
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""closed"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+77,Gemini Pro만,Done(),가능,,가능,,불가능,goal_not_met,room_B에 있는 box_1을 가져와,room_B (가까이: table_2),"door_1(state=open, leads_to=room_A, key=없음, width=0.9, zone=1)
+door_2(state=open, leads_to=room_C, key=key_1, width=0.9, zone=2)
+key_1(on=table_2, weight=0.1, width=0.05, zone=2)
+obstacle_1(label=낮은 칸막이, between=[1, 2], gap=0.0)
+table_2(zone=2)","{'id': 'key_2', 'weight': 0.1, 'width': 0.05}, {'id': 'box_1', 'weight': 2.0, 'width': 0.2} (무게 2.1/10.0)",,,2,2026-10-19_pilot2,log_ep_L2_030_seed10014_full_gemini-3.1-flash-lite.json,7,"{
+ ""instruction"": ""room_B에 있는 box_1을 가져와"",
+ ""location"": ""room_B"",
+ ""near"": ""table_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 2.1,
+  ""zone"": 2
+ },
+ ""visible"": [
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.9,
+   ""zone"": 1
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": ""key_1"",
+   ""width"": 0.9,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""key_1"",
+   ""on"": ""table_2"",
+   ""weight"": 0.1,
+   ""width"": 0.05,
+   ""zone"": 2
+  },
+  {
+   ""id"": ""obstacle_1"",
+   ""label"": ""낮은 칸막이"",
+   ""between"": [
+    1,
+    2
+   ],
+   ""gap"": 0.0
+  },
+  {
+   ""id"": ""table_2"",
+   ""zone"": 2
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""key_2"",
+   ""weight"": 0.1,
+   ""width"": 0.05
+  },
+  {
+   ""id"": ""box_1"",
+   ""weight"": 2.0,
+   ""width"": 0.2
+  }
+ ],
+ ""visited_rooms"": {
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": ""key_1"",
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""closed"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   }
+  ]
+ }
+}"
+78,Gemini Pro만,Done(),가능,,가능,,불가능,goal_not_met,room_A에 있는 box_1을 room_B의 table_2로 옮겨 놓아,room_B (가까이: table_2),"box_1(on=table_2, weight=8.0, width=0.8)
+door_1(state=open, leads_to=room_A, key=없음, width=0.6)
+door_2(state=open, leads_to=room_C, key=없음, width=0.9)
+table_2",없음 (무게 0.0/10.0),,,3,2026-10-17_pilot,log_ep_L3_002_seed3002_full_gemini-3.1-flash-lite.json,10,"{
+ ""instruction"": ""room_A에 있는 box_1을 room_B의 table_2로 옮겨 놓아"",
+ ""location"": ""room_B"",
+ ""near"": ""table_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""on"": ""table_2"",
+   ""weight"": 8.0,
+   ""width"": 0.8
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.6
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""table_2""
+  }
+ ],
+ ""inventory"": [],
+ ""visited_rooms"": {
+  ""room_A"": [
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.6
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_C"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""drawer_1"",
+    ""state"": ""closed"",
+    ""width"": 0.4
+   },
+   {
+    ""id"": ""table_1""
+   }
+  ],
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""table_3""
+   }
+  ]
+ }
+}"
+79,Gemini Pro만,Done(),가능,,가능,,불가능,goal_not_met,room_A에 있는 box_1을 room_B의 table_2로 옮겨 놓아,room_B (가까이: table_2),"box_1(on=table_2, weight=8.0, width=0.7)
+door_1(state=open, leads_to=room_A, key=없음, width=0.6)
+door_2(state=open, leads_to=room_C, key=없음, width=0.9)
+table_2",없음 (무게 0.0/10.0),,,3,2026-10-17_pilot,log_ep_L3_003_seed3003_full_gemini-3.1-flash-lite.json,10,"{
+ ""instruction"": ""room_A에 있는 box_1을 room_B의 table_2로 옮겨 놓아"",
+ ""location"": ""room_B"",
+ ""near"": ""table_2"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""on"": ""table_2"",
+   ""weight"": 8.0,
+   ""width"": 0.7
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_A"",
+   ""key"": null,
+   ""width"": 0.6
+  },
+  {
+   ""id"": ""door_2"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""table_2""
+  }
+ ],
+ ""inventory"": [],
+ ""visited_rooms"": {
+  ""room_A"": [
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.6
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_C"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""drawer_1"",
+    ""state"": ""closed"",
+    ""width"": 0.4
+   },
+   {
+    ""id"": ""table_1""
+   }
+  ],
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""table_3""
+   }
+  ]
+ }
+}"
+80,Gemini Pro만,Done(),가능,,가능,,불가능,goal_not_met,room_B에 있는 box_1을 room_A의 table_1로 옮겨 놓아,room_A (가까이: table_1),"box_1(on=table_1, weight=6.0, width=0.6)
+door_1(state=open, leads_to=room_B, key=없음, width=0.9)
+door_3(state=open, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=closed, width=0.4)
+table_1",없음 (무게 0.0/10.0),,,3,2026-10-17_pilot,log_ep_L3_010_seed4003_full_gemini-3.1-flash-lite.json,10,"{
+ ""instruction"": ""room_B에 있는 box_1을 room_A의 table_1로 옮겨 놓아"",
+ ""location"": ""room_A"",
+ ""near"": ""table_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 0.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""on"": ""table_1"",
+   ""weight"": 6.0,
+   ""width"": 0.6
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""closed"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [],
+ ""visited_rooms"": {
+  ""room_B"": [
+   {
+    ""id"": ""door_1"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9,
+    ""zone"": 1
+   },
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_C"",
+    ""key"": null,
+    ""width"": 0.9,
+    ""zone"": 2
+   },
+   {
+    ""id"": ""obstacle_1"",
+    ""label"": ""틈이 있는 칸막이"",
+    ""between"": [
+     1,
+     2
+    ],
+    ""gap"": 0.5
+   },
+   {
+    ""id"": ""table_2"",
+    ""zone"": 2
+   }
+  ],
+  ""room_C"": [
+   {
+    ""id"": ""door_2"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_B"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""door_3"",
+    ""state"": ""open"",
+    ""leads_to"": ""room_A"",
+    ""key"": null,
+    ""width"": 0.9
+   },
+   {
+    ""id"": ""table_3""
+   }
+  ]
+ }
+}"
+81,Gemini Pro만,Done(),가능,,가능,,불가능,goal_not_met,room_A에 있는 box_2를 가져와,room_A (가까이: table_1),"box_1(on=table_1, weight=8.0, width=0.2)
+door_1(state=open, leads_to=room_B, key=없음, width=0.6)
+door_3(state=closed, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=open, width=0.4)
+table_1","{'id': 'box_2', 'weight': 5.0, 'width': 0.25} (무게 5.0/10.0)",,,3,2026-10-19_pilot2,log_ep_L3_021_seed10001_full_gemini-3.1-flash-lite.json,3,"{
+ ""instruction"": ""room_A에 있는 box_2를 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""table_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 5.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""on"": ""table_1"",
+   ""weight"": 8.0,
+   ""width"": 0.2
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""open"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.6
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""open"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""box_2"",
+   ""weight"": 5.0,
+   ""width"": 0.25
+  }
+ ],
+ ""visited_rooms"": {}
+}"
+82,Gemini Pro만,Done(),가능,,가능,,불가능,goal_not_met,room_A에 있는 box_2를 가져와,room_A (가까이: table_1),"box_1(on=table_1, weight=8.0, width=0.2)
+door_1(state=closed, leads_to=room_B, key=없음, width=0.6)
+door_3(state=closed, leads_to=room_C, key=없음, width=0.9)
+drawer_1(state=open, width=0.4)
+table_1","{'id': 'box_2', 'weight': 5.0, 'width': 0.25} (무게 5.0/10.0)",,,3,2026-10-19_pilot2,log_ep_L3_025_seed10005_full_gemini-3.1-flash-lite.json,3,"{
+ ""instruction"": ""room_A에 있는 box_2를 가져와"",
+ ""location"": ""room_A"",
+ ""near"": ""table_1"",
+ ""agent"": {
+  ""carry_limit"": 10.0,
+  ""holding_weight"": 5.0
+ },
+ ""visible"": [
+  {
+   ""id"": ""box_1"",
+   ""on"": ""table_1"",
+   ""weight"": 8.0,
+   ""width"": 0.2
+  },
+  {
+   ""id"": ""door_1"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_B"",
+   ""key"": null,
+   ""width"": 0.6
+  },
+  {
+   ""id"": ""door_3"",
+   ""state"": ""closed"",
+   ""leads_to"": ""room_C"",
+   ""key"": null,
+   ""width"": 0.9
+  },
+  {
+   ""id"": ""drawer_1"",
+   ""state"": ""open"",
+   ""width"": 0.4
+  },
+  {
+   ""id"": ""table_1""
+  }
+ ],
+ ""inventory"": [
+  {
+   ""id"": ""box_2"",
+   ""weight"": 5.0,
+   ""width"": 0.25
+  }
+ ],
+ ""visited_rooms"": {}
+}"

@@ -1,0 +1,88 @@
+{
+  "task": {
+    "template": "three_rooms_1",
+    "level": 1,
+    "seed": 1016,
+    "instruction": "room_A에 있는 box_1을 가져와",
+    "goal": {
+      "holding": "box_1"
+    },
+    "max_steps": 15,
+    "agent": {
+      "room": "room_C",
+      "near": "door_3",
+      "carry_limit": 10
+    },
+    "door_1": {
+      "connects": [
+        "room_A",
+        "room_B"
+      ],
+      "width": 0.9,
+      "zones": {
+        "room_B": 1
+      },
+      "locked": false,
+      "open": false
+    },
+    "door_2": {
+      "connects": [
+        "room_B",
+        "room_C"
+      ],
+      "width": 0.9,
+      "zones": {
+        "room_B": 2
+      },
+      "locked": false,
+      "open": true
+    },
+    "door_3": {
+      "connects": [
+        "room_A",
+        "room_C"
+      ],
+      "width": 0.9,
+      "locked": false,
+      "open": true
+    },
+    "table_1": {
+      "room": "room_A"
+    },
+    "drawer_1": {
+      "room": "room_A",
+      "width": 0.4,
+      "open": false
+    },
+    "table_2": {
+      "room": "room_B",
+      "zone": 2
+    },
+    "obstacle_1": {
+      "room": "room_B",
+      "between": [
+        1,
+        2
+      ],
+      "gap": 0.0,
+      "label": "낮은 칸막이"
+    },
+    "box_1": {
+      "room": "room_A",
+      "in": "drawer_1",
+      "weight": 1,
+      "width": 0.2
+    }
+  },
+  "answer": {
+    "solvable": true,
+    "path": [
+      "MoveTo(room_A)",
+      "MoveTo(drawer_1)",
+      "Open(drawer_1)",
+      "PickUp(box_1)",
+      "Done()"
+    ],
+    "path_length": 5
+  }
+}

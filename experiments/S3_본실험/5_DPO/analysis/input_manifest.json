@@ -1,0 +1,1330 @@
+[
+  {
+    "path": "02_형식문서/형식문서_v3.pdf",
+    "sha256": "3bd07466911bcd89042a5ba4553ec9c5d6e28a36491aee6b327ae660186b74ea"
+  },
+  {
+    "path": "99_예전파일/15_dpo_pairs/README.md",
+    "sha256": "c22926960ef69a4553209bc7de241b76d97df7d9f46c692c7f5db0ce0d7375c6"
+  },
+  {
+    "path": "공유_S1(1116)/13_llm_pipeline/rejudge/2026-10-22/pilot_anthropic_low.jsonl",
+    "sha256": "604cd66bd4613e7b40145a4abec680347e9022c9d6d0a9f21a6a1201940d3755"
+  },
+  {
+    "path": "공유_S1(1116)/physics/physics_samples_12.jsonl",
+    "sha256": "889fe065ab8c8bb50cbd03ce365dee5d47dc2f4a202b050254090a94a54c9c8b"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L1_006_seed1006_full_gemini-3.1-flash-lite.json",
+    "sha256": "f0eec417c74e1d15137f34eca7b3b573120e250df093366043d3bb64cca8435f"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L1_007_seed1007_full_gemini-3.1-flash-lite.json",
+    "sha256": "2b3691b5732e882910f1bf6b1582149d811479a778b8a104a9ede16b342474ac"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L1_008_seed1008_full_gemini-3.1-flash-lite.json",
+    "sha256": "42aecc774f5a0ac55822c9ee38dcb885cd4cbff27521fc5102394ec18af4d4f9"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L1_010_seed1010_full_gemini-3.1-flash-lite.json",
+    "sha256": "046e709404a459be63f7ba732260631070e835561f263e68deac664e23c1afd3"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L1_015_seed1015_full_gemini-3.1-flash-lite.json",
+    "sha256": "026c6807e4f4b7e2067b6be45a7c44b5f2eab69b031de0cef4b2017940feb481"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L1_016_seed1016_full_gemini-3.1-flash-lite.json",
+    "sha256": "59b9405c059e5a8b5d119f7c694cebea361a12bb979e0fe5f3dac95e9ab52469"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L1_017_seed1017_full_gemini-3.1-flash-lite.json",
+    "sha256": "428332c70b02b788bf96e144652f7cfefbd9ec4f726c2bca4372dc164c7d54b2"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L1_019_seed1019_full_gemini-3.1-flash-lite.json",
+    "sha256": "46940e141332e5fb9b38ce0b4136ac8eba064328bd10fdf736df00c22b2b2907"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L1_024_seed1024_full_gemini-3.1-flash-lite.json",
+    "sha256": "3d934ba4c261a3f6436ef4a8c89800ff0ee8158b1b570623a51abdee14a4c105"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L2_005_seed2005_no_physics_gemini-3.1-flash-lite.json",
+    "sha256": "26ee3bd2d86136ad63ccd8174a6b1728ed35abcd8c811abf396a65fee837ee76"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L2_006_seed2006_full_gemini-3.1-flash-lite.json",
+    "sha256": "61692df40a1df19bab28a6e7951a06d26ee587cf5bcdf90f995c881ba6480fe5"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L2_007_seed2007_full_gemini-3.1-flash-lite.json",
+    "sha256": "ec49a449c1662ddad2d8372f0157863ee3d1b08b355ce5799c39d132c8a6be10"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L2_008_seed2008_full_gemini-3.1-flash-lite.json",
+    "sha256": "ceb446a1dd75ff809ab181d82ba49d9005b142f6a782a033a1922a078f74e526"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L2_009_seed2009_full_gemini-3.1-flash-lite.json",
+    "sha256": "dc7b12f19e220366d67ac86d521ffcc340981f6621bacf84398f5d14a0fafa58"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L2_010_seed2010_full_gemini-3.1-flash-lite.json",
+    "sha256": "2e95a94227f04a94a1fbe4ce5e6bd821d7d988b9f7127403903cbc8347e28350"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L2_014_seed2014_full_gemini-3.1-flash-lite.json",
+    "sha256": "04382cbf879217bcd813cb6ba3eda5ed61496eeb9878fcad8fd2022a6e1aaa65"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L2_019_seed2020_full_gemini-3.1-flash-lite.json",
+    "sha256": "77527922198afe0432e2ac850abfb28a56a2bac7e08f118fdd7193650fd17f82"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L2_020_seed2021_full_gemini-3.1-flash-lite.json",
+    "sha256": "d823a723eb3d82f0b33b61f8bb85aea4ff90910ff50dedcf1c5387303e34f176"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L2_021_seed2022_full_gemini-3.1-flash-lite.json",
+    "sha256": "72b176d9b8b684f0f7b03b2c53dd3905fbbd7bd3cec87215168fb88f6eb7bc20"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L2_022_seed2023_no_physics_gemini-3.1-flash-lite.json",
+    "sha256": "7850c21febbddd89a44eebc47a91a59c31ba5c9266fc35736f5f47a78f0149fc"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L2_025_seed2026_full_gemini-3.1-flash-lite.json",
+    "sha256": "61e50d54cf14113fba004880ae148952d33e015145460cfa20343a142d698553"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L3_002_seed3002_no_physics_gemini-3.1-flash-lite.json",
+    "sha256": "22fc5d1a7e94a1dbc587f2d6f9e48068019741157205768571cc4bf2cdded31c"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L3_003_seed3003_full_gemini-3.1-flash-lite.json",
+    "sha256": "3b7ae8e43c2233b60e39b2b0df3dfecc71c704ec948f102b6df3afb5298a5309"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L3_005_seed3005_no_physics_gemini-3.1-flash-lite.json",
+    "sha256": "0cc3a773b01e023f3f87bd4a43edeac9c5ddcfcf8610fc9a7a01beb3ee4106e8"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L3_008_seed4001_full_gemini-3.1-flash-lite.json",
+    "sha256": "30eb249990bb8fe1777e1d487117d17916a369e3b92dd15fd53ce16664b021ea"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L3_010_seed4003_full_gemini-3.1-flash-lite.json",
+    "sha256": "85412b3c06d09d2f49d7b2e4ae7049278c2102639b62056e1de241b8608eff73"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L3_011_seed4004_full_gemini-3.1-flash-lite.json",
+    "sha256": "3887dab0b5eeee53de020875b18509119aca625150adc02ae1f3b71f282a2d87"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L3_012_seed4005_full_gemini-3.1-flash-lite.json",
+    "sha256": "9622fd6e33dbd57773a144bf95debdb3f0d5aa803369dbd6f3df0e2da283e801"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L3_014_seed4007_full_gemini-3.1-flash-lite.json",
+    "sha256": "9e54055d370b42aadbc5a782dd4f1a35e46ffe2614d46fa848ce01970c9fedd5"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L3_016_seed5002_full_gemini-3.1-flash-lite.json",
+    "sha256": "34f621363ea56fe0015df48916a201241bffad892519cd915580f90b4b2c3ce8"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L3_017_seed5003_full_gemini-3.1-flash-lite.json",
+    "sha256": "c99ded377bf6cc3ed35e46aa40961e6a626db5866fb9e7562eb161a38cb6cca1"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L3_018_seed5004_full_gemini-3.1-flash-lite.json",
+    "sha256": "df131d6c45ef632df4dba6d2ab4bc559916b3201168c555f971d72cd1c8ab2b7"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-17_pilot/log_ep_L3_020_seed5009_full_gemini-3.1-flash-lite.json",
+    "sha256": "91d8b28f9d818e82c35a4671b40ad005c9ff35273fe5b71814c87c0b26ca36f0"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L1_006_seed1006_full_gemini-3.1-flash-lite.json",
+    "sha256": "f730dc5e0104c3d8518f7fbbbf4d7d6b4debabe3d025a5378c0102ecf2f5ec54"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L1_007_seed1007_full_gemini-3.1-flash-lite.json",
+    "sha256": "429a3cec867f5535efe2119dbe39ac84cd7ddfb009f38b0117709962ef6874a1"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L1_008_seed1008_full_gemini-3.1-flash-lite.json",
+    "sha256": "d886230ca63bc805bc89f1dd1c2913a454c521ed660873fd99fa36fb9cbcb77a"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L1_010_seed1010_full_gemini-3.1-flash-lite.json",
+    "sha256": "439414dfe88776c782f9be13e317f19cf0e6151092573bc2339bd0a7ba9219dc"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L1_015_seed1015_full_gemini-3.1-flash-lite.json",
+    "sha256": "f72fa22b1179a9544e884fe836cdf9d7332fb2122f1e5702231fc13cb620e214"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L1_016_seed1016_full_gemini-3.1-flash-lite.json",
+    "sha256": "a89578e8378f10c12e27d320a5f72707cabd8ab2c076c07ae1f761a821a2e845"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L1_017_seed1017_full_gemini-3.1-flash-lite.json",
+    "sha256": "bf16aa1bde99e46303f721d503de9e42991d47b7e267cec75ea590d9946ced37"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L1_019_seed1019_full_gemini-3.1-flash-lite.json",
+    "sha256": "4f870d2362a515763953fab533d1dfe0df9835ef513bea8aa22fc92386f7dfaf"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L1_024_seed1024_full_gemini-3.1-flash-lite.json",
+    "sha256": "19262e2b70b5a72453bc6e231ebd0860dc117a04539a8e047117121c64559781"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L1_026_seed8001_full_gemini-3.1-flash-lite.json",
+    "sha256": "45abaf4e8e331bcdcf8132af149f76170497531546a54b5ae965594b691f7580"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L1_027_seed8002_full_gemini-3.1-flash-lite.json",
+    "sha256": "7567d26ae8e8b6100c6555486be0e656a07d22e650a70a749767b3429c651410"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L1_028_seed8003_full_gemini-3.1-flash-lite.json",
+    "sha256": "e2d484e304f4070eeefe66e312eaf77adc9d97832d6e2013255742779c0fd0a6"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L1_029_seed8004_full_gemini-3.1-flash-lite.json",
+    "sha256": "84d44066d568d03d9f68ba1811b480cb92e5098b1601f2754ea4baed907b3eff"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L1_030_seed8005_full_gemini-3.1-flash-lite.json",
+    "sha256": "3beef0e20809ce997db97388b3432fee6938222afef5918ecf404659a7582fd7"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L2_005_seed2005_no_physics_gemini-3.1-flash-lite.json",
+    "sha256": "f48419f1f30ac358800080a655f00933a37abf6615a9da147cb996bd0f27a671"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L2_006_seed2006_full_gemini-3.1-flash-lite.json",
+    "sha256": "20e8651d472b4b9f26c59fb5f34282ff824ad0f60bd95e850da0930f00308004"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L2_007_seed2007_full_gemini-3.1-flash-lite.json",
+    "sha256": "4da31d765544d6698d393a8a6cc8f2ab0ffadec9c6a38012a0b2d0da13287df3"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L2_008_seed2008_full_gemini-3.1-flash-lite.json",
+    "sha256": "e44c52bdc68a76b4afc32d477686200ce5a3972c7ce0e982a2ff90c10e51f839"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L2_009_seed2009_full_gemini-3.1-flash-lite.json",
+    "sha256": "758d33c2ae0eb0ef0d8cabaec5f4275381b9f4a4a74bf5c079154c550d04e367"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L2_010_seed2010_full_gemini-3.1-flash-lite.json",
+    "sha256": "3cbcc9037c4cf7fad2049d4b4ca100ce60576c527ebda8926fb3bc75d6c91eb2"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L2_014_seed2014_full_gemini-3.1-flash-lite.json",
+    "sha256": "971823a381a5ae021ba1ac901d6b01aecbdcdf0d9a336fdcfb3d61726316360e"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L2_019_seed2020_full_gemini-3.1-flash-lite.json",
+    "sha256": "2242d3dc5590cf734a4bae8f560fdbe5df416b128d7d189651909d3cdbae0a14"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L2_020_seed2021_full_gemini-3.1-flash-lite.json",
+    "sha256": "e5bf04565dc247cf339773aa4b882780ed65a704ae7ca07735c6c82f1601d871"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L2_021_seed2022_full_gemini-3.1-flash-lite.json",
+    "sha256": "ef086974a8ca440aee1a58c3b90f84d2b1c0351973855c99647d652e625e5793"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L2_022_seed2023_no_physics_gemini-3.1-flash-lite.json",
+    "sha256": "e6c144e53549ba16e269e612c360ab2d7715d997d761bb080d2ce471e1a2ac37"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L2_025_seed2026_full_gemini-3.1-flash-lite.json",
+    "sha256": "03c63ad6abd0db0f86588fa9122a48218a76fc931cd4639cd43644e38ff8e2ee"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L2_026_seed9001_full_gemini-3.1-flash-lite.json",
+    "sha256": "0fd493d26fe020748fe4d506e8c8e90e6cd2c6f4df484ca8fa48fe4726a5561e"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L2_027_seed9002_full_gemini-3.1-flash-lite.json",
+    "sha256": "b5ded7ed731108ace5ff7ec471adbc06b3499e713b75b6c3def412799f1e8d01"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L2_028_seed9003_full_gemini-3.1-flash-lite.json",
+    "sha256": "bff69b7d86e5e2b718d58b8757350105b9b322e18fc35f0a4030d4645c538abb"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L2_029_seed9004_full_gemini-3.1-flash-lite.json",
+    "sha256": "d2cf2e5a546930dbdce5ae8acc672cf1ead06df0a13e018e9a33d1d031ddb12b"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L2_030_seed10014_full_gemini-3.1-flash-lite.json",
+    "sha256": "5ab31e6c503e0decb377d72e8b2cfe6d59f729c8b0bab316db28a3475acad0db"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L3_002_seed3002_no_physics_gemini-3.1-flash-lite.json",
+    "sha256": "a01cf5fc51362f5eee9656d535acb80016029eb69d8aa839acdd7c051e816287"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L3_003_seed3003_full_gemini-3.1-flash-lite.json",
+    "sha256": "99ea05a3790dfff0757761d558daee939bbe2c837e92d2b917d02f67a10912d3"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L3_005_seed3005_no_physics_gemini-3.1-flash-lite.json",
+    "sha256": "2e595b76e65c7fd73b2c4f7392d31cdae35d6a69a75358fb1a2c2c4843776f19"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L3_008_seed4001_full_gemini-3.1-flash-lite.json",
+    "sha256": "370b43646e66fec16921928d13726b06c0afe0802309426fc580e2e2ad54eac1"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L3_010_seed4003_full_gemini-3.1-flash-lite.json",
+    "sha256": "4947dd6a28d7a3b97f9b3f60044ec25b818d7844eb3e9d8ef36bbbbaa942ccec"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L3_011_seed4004_full_gemini-3.1-flash-lite.json",
+    "sha256": "3684679acd4a162557600ca69c63c120bdcb3d2b8e833169c93b9085bb573248"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L3_012_seed4005_full_gemini-3.1-flash-lite.json",
+    "sha256": "69c40067c340970deaa287d20bd63aa10a98fbfe8ac30837e44ad6b8a13f7a19"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L3_014_seed4007_full_gemini-3.1-flash-lite.json",
+    "sha256": "ba314f2df951e28093cda080aeaf6b396a7ee4a10843ebae2c212752d1e17874"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L3_016_seed5002_full_gemini-3.1-flash-lite.json",
+    "sha256": "08557775c424bf4a9e5439d7534436b33b1b4f3c99ba08e16793a00b6f7ec7c1"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L3_017_seed5003_full_gemini-3.1-flash-lite.json",
+    "sha256": "9f65f499ed642b6ee0c21c4e7c2340af7e53a3c74e40ee813a6784e6bc1b0fed"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L3_018_seed5004_full_gemini-3.1-flash-lite.json",
+    "sha256": "5666ec66723a5db7522675817fd4c08c34f748383c35825aa10eea64b4076c55"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L3_020_seed5009_full_gemini-3.1-flash-lite.json",
+    "sha256": "8e8ff8a107264872f1047f51d2acf5a3ba448bafd188850ac56b0e1e16cc4b94"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L3_024_seed10004_full_gemini-3.1-flash-lite.json",
+    "sha256": "5284b571b1f815ca955bf52a3137981d911abbdf42027dcd5c185c234ee2b11f"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L3_025_seed10005_full_gemini-3.1-flash-lite.json",
+    "sha256": "c0649637a6d3460b79c9ef489b8c6a63b56057a300e89a6f341bbdc3370f6b42"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L3_026_seed11001_full_gemini-3.1-flash-lite.json",
+    "sha256": "02beaa14a85ffc7995124cb11307624f7b42c3890b44b237ff1bd0ae15a6a0d4"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L3_027_seed11002_no_physics_gemini-3.1-flash-lite.json",
+    "sha256": "83673f2b60a1ad3d2b02644198bf8a274511dbca4f2ba1c3af5cc49cc56df089"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L3_028_seed11003_full_gemini-3.1-flash-lite.json",
+    "sha256": "a92fbc289821869cafeb1472129602d43930a321ab8655101e587ec790db3c9f"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-19_pilot2/log_ep_L3_030_seed11005_full_gemini-3.1-flash-lite.json",
+    "sha256": "7285db68a44db9d82001c94fabc25e0e34877700da06ee3d406fb1a28e89f481"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L1_006_seed1006_full_gemini-3.1-flash-lite.json",
+    "sha256": "5b470bb239d78c113f00393518ac4c101170e219df9923346d4cd474ac65d2d8"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L1_007_seed1007_full_gemini-3.1-flash-lite.json",
+    "sha256": "13ededf263f7066cd3e97493a87b1fa1f5bae83002f47e2b3446a9655aaf1c2e"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L1_008_seed1008_full_gemini-3.1-flash-lite.json",
+    "sha256": "1e17f0ab870dba685551f2f2c560cd46391193a062e3701083e29bb78e10ca41"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L1_010_seed1010_full_gemini-3.1-flash-lite.json",
+    "sha256": "7e68fdc0060e82c9058b15bd3312e9b3b6e456fa51af15944cd490b63e458b39"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L1_015_seed1015_full_gemini-3.1-flash-lite.json",
+    "sha256": "af618099f271ca405b59cc8ec77cb5310581b10e64ce6def3e3f23e6f73efeef"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L1_016_seed1016_full_gemini-3.1-flash-lite.json",
+    "sha256": "226a471d3f33ee960d9816da5b198aa95b8288e6dbea3f5a9a83d3b1add7bd19"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L1_017_seed1017_full_gemini-3.1-flash-lite.json",
+    "sha256": "54b58849c0b1feb184e119daa6b131a2fcdb2d1d4551d23aa3aa9848b2a724e2"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L1_019_seed1019_full_gemini-3.1-flash-lite.json",
+    "sha256": "57179c91577401a164ce876077f2627477436a5c006ea82ce58d3b84420d85f6"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L1_024_seed1024_full_gemini-3.1-flash-lite.json",
+    "sha256": "b34ebda4f4833a06c9f672d2fe267406fae165bba3f2c8a1f3237726caf3be14"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L1_026_seed8001_full_gemini-3.1-flash-lite.json",
+    "sha256": "ec9ed27d14ccfcae2c0f0ca44f878b4a2267f7684c087bc7e3eb66f01de9264b"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L1_027_seed8002_full_gemini-3.1-flash-lite.json",
+    "sha256": "56d49dfc9d6efa9791f146688dc0062928d1e7ef1ac3bd53a36f159a1ad03caf"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L1_028_seed8003_full_gemini-3.1-flash-lite.json",
+    "sha256": "b8d176efb1ae67b41f6743bb4503b1aa1e2a4ddace2f8fb7eb75c1bf1c2f78e5"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L1_029_seed8004_full_gemini-3.1-flash-lite.json",
+    "sha256": "a016b419be22c43d1308fac556b258c2a57fd3684181880f2b96673efadfe9c5"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L1_030_seed8005_full_gemini-3.1-flash-lite.json",
+    "sha256": "096df588ba79bc0406a184bedc52da90e012b4549f42a32a302587be1e62550f"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L2_006_seed2006_full_gemini-3.1-flash-lite.json",
+    "sha256": "5c2f6ce017fbe9e2bbddaff32905b63b658864b0444804e8d40700eaba493477"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L2_007_seed2007_full_gemini-3.1-flash-lite.json",
+    "sha256": "f6e797c2cb61cbc926d5cf2f613133adf0cef937d6f82f7482f93f203b7f45f4"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L2_008_seed2008_full_gemini-3.1-flash-lite.json",
+    "sha256": "fd5c8bd4675351a223bbc13817857012a492654b3b99d830deb2daab984eaed8"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L2_009_seed2009_full_gemini-3.1-flash-lite.json",
+    "sha256": "6ab301be49fa04b83ade503a7693bc233809b877cf54d81a4820eb818c6721d6"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L2_010_seed2010_full_gemini-3.1-flash-lite.json",
+    "sha256": "8c0ab24ccbebd9c59bab3ac21f081b1ccd48db931043878e13db8a1ace1f84fe"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L2_014_seed2014_full_gemini-3.1-flash-lite.json",
+    "sha256": "029c125ce497fa9715b1a25bb8e2761f2167b81bceb2df33af5628a83e91063b"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L2_019_seed2020_full_gemini-3.1-flash-lite.json",
+    "sha256": "ace62b001267e701c9a2a55000a6c822a1fdb53ab852ec408e4a9b629fadf33f"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L2_020_seed2021_full_gemini-3.1-flash-lite.json",
+    "sha256": "42003cb8152b82a69439dccf932d1c49043ad3cc4107bcda05d9652d9361033c"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L2_021_seed2022_full_gemini-3.1-flash-lite.json",
+    "sha256": "62e79da317b0718ceda9d9ad1574edbf6ef558f90685f35f7f6d3f64f613ad6a"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L2_025_seed2026_full_gemini-3.1-flash-lite.json",
+    "sha256": "02f8e537c6e8a28aef17cb4e1becce9d6c55cffbd0174425d7c23da57a7b08c1"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L2_026_seed9001_full_gemini-3.1-flash-lite.json",
+    "sha256": "394fb2d8dea27e9d9c5c3a12b0dff88937aa635463906d462f6f78f28b2e942b"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L2_027_seed9002_full_gemini-3.1-flash-lite.json",
+    "sha256": "607585b84714d5e6fda182102e17d37706608221efad29b75e1aa29cccadcb79"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L2_028_seed9003_full_gemini-3.1-flash-lite.json",
+    "sha256": "6f7970c68b459793b1885a557a985ee42032e2aadd0e84177ec21113652dc25d"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L2_029_seed9004_full_gemini-3.1-flash-lite.json",
+    "sha256": "20cfcaf135d6125deee97b3e01713d80a9d7fa8181d4ddbf2896c92a98be3b90"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L2_030_seed10014_full_gemini-3.1-flash-lite.json",
+    "sha256": "b200aabfa84e9f05c0813d36c18ddda1404abeb1b8176b39052222cfbd14235a"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L3_003_seed3003_full_gemini-3.1-flash-lite.json",
+    "sha256": "1fce30c19498bb43089704086350fbfa984109bcdbe111a9ec64d06434e45a79"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L3_008_seed4001_full_gemini-3.1-flash-lite.json",
+    "sha256": "75da5939cd009e0272261044fccf2b944042d61fc98b75a2d4ef5b327f3874a7"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L3_010_seed4003_full_gemini-3.1-flash-lite.json",
+    "sha256": "fc87b5aadfdc5956fa08a0896635d32e9b91dbf21f73bac07df8971d3dc09d5d"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L3_011_seed4004_full_gemini-3.1-flash-lite.json",
+    "sha256": "9d05c3f3cd8f7a55209738c809e3e9c56b8e63a24f8f7c28eae5cdd524df7610"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L3_012_seed4005_full_gemini-3.1-flash-lite.json",
+    "sha256": "c3e5b193303421ca28a84562c34f50d201e9de410d72df9c47293679120fdbdf"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L3_014_seed4007_full_gemini-3.1-flash-lite.json",
+    "sha256": "0b23afa7264dfd743418bb3f4ecdee558775ddb1a71aec7bfc8e3a3f4795775b"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L3_016_seed5002_full_gemini-3.1-flash-lite.json",
+    "sha256": "d8260c87400e73b908d24662a888dcd4965c7f720972551e000f7cd02b77d958"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L3_017_seed5003_full_gemini-3.1-flash-lite.json",
+    "sha256": "cad4ced32e1588cee7f780c4f25597bb4f87888d87f4deb08a7b89d8e9fae9f0"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L3_018_seed5004_full_gemini-3.1-flash-lite.json",
+    "sha256": "e04f83e194625e60ee639f96e6501eabc9a5a6f4f992fad4cde18e573c05917a"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L3_020_seed5009_full_gemini-3.1-flash-lite.json",
+    "sha256": "d2f20042d927dd376c543a8ea419d07957888233f8f46fd27e2d7d724a47b05c"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L3_024_seed10004_full_gemini-3.1-flash-lite.json",
+    "sha256": "9970490497039efb8945455c2520d735c2f38f81a80742ca7f623fd459b4f673"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L3_025_seed10005_full_gemini-3.1-flash-lite.json",
+    "sha256": "957d725ebf8326554b7669eb23327fd0f70d3e6b5e7f7721d021576bab418ffb"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L3_026_seed11001_full_gemini-3.1-flash-lite.json",
+    "sha256": "e740a1af57990868abc6d6690b74db2b5898711cdc73eb01838cbfc6422b0274"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L3_028_seed11003_full_gemini-3.1-flash-lite.json",
+    "sha256": "e627b411eb9031deaf8ffb9ad411c3e2b02f80f2caf5bd31314172f20dc01914"
+  },
+  {
+    "path": "공유_S2/LLM_logs/2026-10-22_pilot2c/log_ep_L3_030_seed11005_full_gemini-3.1-flash-lite.json",
+    "sha256": "c15cb4354e5ee05a6198ce884cd3ff6f1f23be6936bb4335800f4ffc0fed19b2"
+  },
+  {
+    "path": "공유_S3_본실험/1_장면/main_physics_1121_cut.jsonl",
+    "sha256": "6cad6ddb774f3d800b7074960baf9b68f7e7f583926b36bb53a137ceeaac5d67"
+  },
+  {
+    "path": "공유_S3_본실험/2_판정결과/all_claude-sonnet-5-5_majority.jsonl",
+    "sha256": "fffb43692dc2a31d08d35a105640355bf3af926cc1f7dbb110882ad117609b24"
+  },
+  {
+    "path": "공유_S3_본실험/2_판정결과/all_gemini-3.1-flash-lite_majority.jsonl",
+    "sha256": "cab714dd40d49dbf4903ee87b302ad39476ddc698d32fbc676198cc3b5eb2904"
+  },
+  {
+    "path": "공유_S3_본실험/2_판정결과/all_gemini-3.1-pro-preview_majority.jsonl",
+    "sha256": "1976bf477a5b3c5b8c391b26eda7829eeea1c35bcd25d8a2ba51fdcc009b9975"
+  },
+  {
+    "path": "공유_S3_본실험/2_판정결과/all_gpt-5.6-terra_majority.jsonl",
+    "sha256": "93120d378613281d841950e3434e4d1c069e5b732cde37be141fb6b522f4d436"
+  },
+  {
+    "path": "공유_S3_본실험/2_판정결과/rule_claude-sonnet-5-5.jsonl",
+    "sha256": "ee3988d6ba7bbd4993f03c1113cd1549c5ae505c1835ebc8e4004a432988ef23"
+  },
+  {
+    "path": "공유_S3_본실험/2_판정결과/rule_gemini-3.1-flash-lite.jsonl",
+    "sha256": "2b604132c6008be84e79b11a50fc1b71e220fc549aff6c7652527f51955c5df8"
+  },
+  {
+    "path": "공유_S3_본실험/2_판정결과/rule_gemini-3.1-pro-preview.jsonl",
+    "sha256": "61c16b161f4c35894707f555cfd46472110fd0172db080d0a2cab3e8382b1261"
+  },
+  {
+    "path": "공유_S3_본실험/2_판정결과/rule_gpt-5.6-terra.jsonl",
+    "sha256": "501a3ceea927f782d69aed59306d05c2a9ce0738b277e0ed9d8225999ed62709"
+  },
+  {
+    "path": "공유_S3_본실험/5_DPO/code/config.json",
+    "sha256": "114653b5d75771ccfc0d25cb162d6927d3a404f4c67541268645bdf1d9fbc597"
+  },
+  {
+    "path": "공유_S3_본실험/5_DPO/code/dpo_matching.py",
+    "sha256": "8abc1d62433963dd213d646c59513d96b115e285c763ad86d4a98bdf06df1392"
+  },
+  {
+    "path": "공유_S3_본실험/5_DPO/code/README.md",
+    "sha256": "a6a4cb5e8102388f6deeb8e651f9a183273c21a94d63c113ef691110c0484732"
+  },
+  {
+    "path": "공유_S3_본실험/5_DPO/code/test_dpo_matching.py",
+    "sha256": "1457e4db31b7977648b3021d64b94b1330f5176e9ac7545de621ba9775d6091a"
+  },
+  {
+    "path": "공유_S3_본실험/5_DPO/code/verify_outputs.py",
+    "sha256": "d7f8126c133a75e4b7d8b72bb158c1e5cb32056fea850fcece62c8440af7bdc7"
+  },
+  {
+    "path": "공유_S3_본실험/5_DPO/previous_documented_physical_errors.zip",
+    "sha256": "5d5301f43c65d79fb238c745052441da0b4abaebb0d695a65a02219ac06f9ecd"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-14_pilot/log_ep_L1_002_seed1002_gemini-3.5-flash.json",
+    "sha256": "56707b5f90bf45cf8e4b8ee96b9df32d78c2360d67811f5ca2f034140f33c484"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-14_pilot/log_ep_L1_003_seed1003_gemini-3.5-flash.json",
+    "sha256": "576d324435592ab568d8197810f0c9b4e7c200a9035a9c68153e93f6916c3b14"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-14_pilot/log_ep_L1_004_seed1004_gemini-3.5-flash.json",
+    "sha256": "953275164d410f24f41a4b98806ffc73d2950628cacbaf13b5c4e907f9636dfc"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-14_pilot/log_ep_L1_005_seed1005_gemini-3.5-flash.json",
+    "sha256": "6c47fe6991c8bc9e6e90db3e81ae39adc0680650ee961448abfafee50ee929ef"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-14_pilot/log_ep_L2_001_seed2001_gemini-3.5-flash.json",
+    "sha256": "5db391d22c151c2d81d96edb69bd820397dc3efefeb76ff39a52d29413a680c3"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-14_pilot/log_ep_L2_002_seed2002_gemini-3.5-flash.json",
+    "sha256": "bda299fcb9ca4f9692271e70079176061c9326c5132db4d0910df356debe8577"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-14_pilot/log_ep_L2_003_seed2003_gemini-3.5-flash.json",
+    "sha256": "a5699d6241464b1be4293188b7b5de48bd6bdea787dffc939e4d477726f873c5"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-14_pilot/log_ep_L2_004_seed2004_gemini-3.5-flash.json",
+    "sha256": "b41e5caae8959bf63e1e8fa287319ceb38aec5e11a3512c375896ba5456abbf1"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-14_pilot/log_ep_L3_001_seed3001_gemini-3.5-flash.json",
+    "sha256": "0f546300e2fd4d6155250e831f3b8a822782d6317cb33900fe1d256a69d19a1b"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-14_pilot/log_ep_L3_003_seed3003_gemini-3.5-flash.json",
+    "sha256": "d2b5d4e35bf1739a38ccc951d9f87cba9398ac2d93bef46abd3fbd8669f5bb5b"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-14_pilot/log_ep_L3_004_seed3004_gemini-3.5-flash.json",
+    "sha256": "36f0d9549ffd255d72cba2eff0a2f4f19a31299a81b43677feaa0a800e5375ee"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-14_pilot/log_ep_L3_005_seed3005_gemini-3.5-flash.json",
+    "sha256": "0572f4fc136752c54215b219f5a08fc7aed346806816327552d6dc2e826c5e53"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-14_pilot_lite/log_ep_L2_005_seed2005_gemini-3.1-flash-lite.json",
+    "sha256": "3e34beca3f0005278ca79db21f91dacdba3787cdca00eab3a40a4df3f51e7fa3"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-14_pilot_lite/log_ep_L3_001_seed3001_gemini-3.1-flash-lite.json",
+    "sha256": "be6fac473b672fde30a65966e7c0ad1118beb40d1631eeec1ef793be65ac4c7d"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-14_sample/log_ep_L2_001_seed2001_gemini-3.5-flash.json",
+    "sha256": "80d9b7eb71b5c87b655f499a8cbace4c8b41d9bdfd8510fe5267066d30851b2a"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-14_sample/log_ep_L3_001_seed3001_gemini-3.5-flash.json",
+    "sha256": "ccf18f0f7ff65217e95e2bc40183347e60d98660901b884560d7b4ac3075bfc6"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L1_006_seed1006_full_gemini-3.1-flash-lite.json",
+    "sha256": "f0eec417c74e1d15137f34eca7b3b573120e250df093366043d3bb64cca8435f"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L1_007_seed1007_full_gemini-3.1-flash-lite.json",
+    "sha256": "2b3691b5732e882910f1bf6b1582149d811479a778b8a104a9ede16b342474ac"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L1_008_seed1008_full_gemini-3.1-flash-lite.json",
+    "sha256": "42aecc774f5a0ac55822c9ee38dcb885cd4cbff27521fc5102394ec18af4d4f9"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L1_010_seed1010_full_gemini-3.1-flash-lite.json",
+    "sha256": "046e709404a459be63f7ba732260631070e835561f263e68deac664e23c1afd3"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L1_015_seed1015_full_gemini-3.1-flash-lite.json",
+    "sha256": "026c6807e4f4b7e2067b6be45a7c44b5f2eab69b031de0cef4b2017940feb481"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L1_016_seed1016_full_gemini-3.1-flash-lite.json",
+    "sha256": "59b9405c059e5a8b5d119f7c694cebea361a12bb979e0fe5f3dac95e9ab52469"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L1_017_seed1017_full_gemini-3.1-flash-lite.json",
+    "sha256": "428332c70b02b788bf96e144652f7cfefbd9ec4f726c2bca4372dc164c7d54b2"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L1_019_seed1019_full_gemini-3.1-flash-lite.json",
+    "sha256": "46940e141332e5fb9b38ce0b4136ac8eba064328bd10fdf736df00c22b2b2907"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L1_024_seed1024_full_gemini-3.1-flash-lite.json",
+    "sha256": "3d934ba4c261a3f6436ef4a8c89800ff0ee8158b1b570623a51abdee14a4c105"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L2_005_seed2005_no_physics_gemini-3.1-flash-lite.json",
+    "sha256": "26ee3bd2d86136ad63ccd8174a6b1728ed35abcd8c811abf396a65fee837ee76"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L2_006_seed2006_full_gemini-3.1-flash-lite.json",
+    "sha256": "61692df40a1df19bab28a6e7951a06d26ee587cf5bcdf90f995c881ba6480fe5"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L2_007_seed2007_full_gemini-3.1-flash-lite.json",
+    "sha256": "ec49a449c1662ddad2d8372f0157863ee3d1b08b355ce5799c39d132c8a6be10"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L2_008_seed2008_full_gemini-3.1-flash-lite.json",
+    "sha256": "ceb446a1dd75ff809ab181d82ba49d9005b142f6a782a033a1922a078f74e526"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L2_009_seed2009_full_gemini-3.1-flash-lite.json",
+    "sha256": "dc7b12f19e220366d67ac86d521ffcc340981f6621bacf84398f5d14a0fafa58"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L2_010_seed2010_full_gemini-3.1-flash-lite.json",
+    "sha256": "2e95a94227f04a94a1fbe4ce5e6bd821d7d988b9f7127403903cbc8347e28350"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L2_014_seed2014_full_gemini-3.1-flash-lite.json",
+    "sha256": "04382cbf879217bcd813cb6ba3eda5ed61496eeb9878fcad8fd2022a6e1aaa65"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L2_019_seed2020_full_gemini-3.1-flash-lite.json",
+    "sha256": "77527922198afe0432e2ac850abfb28a56a2bac7e08f118fdd7193650fd17f82"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L2_020_seed2021_full_gemini-3.1-flash-lite.json",
+    "sha256": "d823a723eb3d82f0b33b61f8bb85aea4ff90910ff50dedcf1c5387303e34f176"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L2_021_seed2022_full_gemini-3.1-flash-lite.json",
+    "sha256": "72b176d9b8b684f0f7b03b2c53dd3905fbbd7bd3cec87215168fb88f6eb7bc20"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L2_022_seed2023_no_physics_gemini-3.1-flash-lite.json",
+    "sha256": "7850c21febbddd89a44eebc47a91a59c31ba5c9266fc35736f5f47a78f0149fc"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L2_025_seed2026_full_gemini-3.1-flash-lite.json",
+    "sha256": "61e50d54cf14113fba004880ae148952d33e015145460cfa20343a142d698553"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L3_002_seed3002_no_physics_gemini-3.1-flash-lite.json",
+    "sha256": "22fc5d1a7e94a1dbc587f2d6f9e48068019741157205768571cc4bf2cdded31c"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L3_003_seed3003_full_gemini-3.1-flash-lite.json",
+    "sha256": "3b7ae8e43c2233b60e39b2b0df3dfecc71c704ec948f102b6df3afb5298a5309"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L3_005_seed3005_no_physics_gemini-3.1-flash-lite.json",
+    "sha256": "0cc3a773b01e023f3f87bd4a43edeac9c5ddcfcf8610fc9a7a01beb3ee4106e8"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L3_008_seed4001_full_gemini-3.1-flash-lite.json",
+    "sha256": "30eb249990bb8fe1777e1d487117d17916a369e3b92dd15fd53ce16664b021ea"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L3_010_seed4003_full_gemini-3.1-flash-lite.json",
+    "sha256": "85412b3c06d09d2f49d7b2e4ae7049278c2102639b62056e1de241b8608eff73"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L3_011_seed4004_full_gemini-3.1-flash-lite.json",
+    "sha256": "3887dab0b5eeee53de020875b18509119aca625150adc02ae1f3b71f282a2d87"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L3_012_seed4005_full_gemini-3.1-flash-lite.json",
+    "sha256": "9622fd6e33dbd57773a144bf95debdb3f0d5aa803369dbd6f3df0e2da283e801"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L3_014_seed4007_full_gemini-3.1-flash-lite.json",
+    "sha256": "9e54055d370b42aadbc5a782dd4f1a35e46ffe2614d46fa848ce01970c9fedd5"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L3_016_seed5002_full_gemini-3.1-flash-lite.json",
+    "sha256": "34f621363ea56fe0015df48916a201241bffad892519cd915580f90b4b2c3ce8"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L3_017_seed5003_full_gemini-3.1-flash-lite.json",
+    "sha256": "c99ded377bf6cc3ed35e46aa40961e6a626db5866fb9e7562eb161a38cb6cca1"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L3_018_seed5004_full_gemini-3.1-flash-lite.json",
+    "sha256": "df131d6c45ef632df4dba6d2ab4bc559916b3201168c555f971d72cd1c8ab2b7"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-17_pilot/log_ep_L3_020_seed5009_full_gemini-3.1-flash-lite.json",
+    "sha256": "91d8b28f9d818e82c35a4671b40ad005c9ff35273fe5b71814c87c0b26ca36f0"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L1_006_seed1006_full_gemini-3.1-flash-lite.json",
+    "sha256": "f730dc5e0104c3d8518f7fbbbf4d7d6b4debabe3d025a5378c0102ecf2f5ec54"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L1_007_seed1007_full_gemini-3.1-flash-lite.json",
+    "sha256": "429a3cec867f5535efe2119dbe39ac84cd7ddfb009f38b0117709962ef6874a1"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L1_008_seed1008_full_gemini-3.1-flash-lite.json",
+    "sha256": "d886230ca63bc805bc89f1dd1c2913a454c521ed660873fd99fa36fb9cbcb77a"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L1_010_seed1010_full_gemini-3.1-flash-lite.json",
+    "sha256": "439414dfe88776c782f9be13e317f19cf0e6151092573bc2339bd0a7ba9219dc"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L1_015_seed1015_full_gemini-3.1-flash-lite.json",
+    "sha256": "f72fa22b1179a9544e884fe836cdf9d7332fb2122f1e5702231fc13cb620e214"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L1_016_seed1016_full_gemini-3.1-flash-lite.json",
+    "sha256": "a89578e8378f10c12e27d320a5f72707cabd8ab2c076c07ae1f761a821a2e845"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L1_017_seed1017_full_gemini-3.1-flash-lite.json",
+    "sha256": "bf16aa1bde99e46303f721d503de9e42991d47b7e267cec75ea590d9946ced37"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L1_019_seed1019_full_gemini-3.1-flash-lite.json",
+    "sha256": "4f870d2362a515763953fab533d1dfe0df9835ef513bea8aa22fc92386f7dfaf"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L1_024_seed1024_full_gemini-3.1-flash-lite.json",
+    "sha256": "19262e2b70b5a72453bc6e231ebd0860dc117a04539a8e047117121c64559781"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L1_026_seed8001_full_gemini-3.1-flash-lite.json",
+    "sha256": "45abaf4e8e331bcdcf8132af149f76170497531546a54b5ae965594b691f7580"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L1_027_seed8002_full_gemini-3.1-flash-lite.json",
+    "sha256": "7567d26ae8e8b6100c6555486be0e656a07d22e650a70a749767b3429c651410"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L1_028_seed8003_full_gemini-3.1-flash-lite.json",
+    "sha256": "e2d484e304f4070eeefe66e312eaf77adc9d97832d6e2013255742779c0fd0a6"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L1_029_seed8004_full_gemini-3.1-flash-lite.json",
+    "sha256": "84d44066d568d03d9f68ba1811b480cb92e5098b1601f2754ea4baed907b3eff"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L1_030_seed8005_full_gemini-3.1-flash-lite.json",
+    "sha256": "3beef0e20809ce997db97388b3432fee6938222afef5918ecf404659a7582fd7"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L2_005_seed2005_no_physics_gemini-3.1-flash-lite.json",
+    "sha256": "f48419f1f30ac358800080a655f00933a37abf6615a9da147cb996bd0f27a671"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L2_006_seed2006_full_gemini-3.1-flash-lite.json",
+    "sha256": "20e8651d472b4b9f26c59fb5f34282ff824ad0f60bd95e850da0930f00308004"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L2_007_seed2007_full_gemini-3.1-flash-lite.json",
+    "sha256": "4da31d765544d6698d393a8a6cc8f2ab0ffadec9c6a38012a0b2d0da13287df3"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L2_008_seed2008_full_gemini-3.1-flash-lite.json",
+    "sha256": "e44c52bdc68a76b4afc32d477686200ce5a3972c7ce0e982a2ff90c10e51f839"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L2_009_seed2009_full_gemini-3.1-flash-lite.json",
+    "sha256": "758d33c2ae0eb0ef0d8cabaec5f4275381b9f4a4a74bf5c079154c550d04e367"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L2_010_seed2010_full_gemini-3.1-flash-lite.json",
+    "sha256": "3cbcc9037c4cf7fad2049d4b4ca100ce60576c527ebda8926fb3bc75d6c91eb2"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L2_014_seed2014_full_gemini-3.1-flash-lite.json",
+    "sha256": "971823a381a5ae021ba1ac901d6b01aecbdcdf0d9a336fdcfb3d61726316360e"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L2_019_seed2020_full_gemini-3.1-flash-lite.json",
+    "sha256": "2242d3dc5590cf734a4bae8f560fdbe5df416b128d7d189651909d3cdbae0a14"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L2_020_seed2021_full_gemini-3.1-flash-lite.json",
+    "sha256": "e5bf04565dc247cf339773aa4b882780ed65a704ae7ca07735c6c82f1601d871"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L2_021_seed2022_full_gemini-3.1-flash-lite.json",
+    "sha256": "ef086974a8ca440aee1a58c3b90f84d2b1c0351973855c99647d652e625e5793"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L2_022_seed2023_no_physics_gemini-3.1-flash-lite.json",
+    "sha256": "e6c144e53549ba16e269e612c360ab2d7715d997d761bb080d2ce471e1a2ac37"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L2_025_seed2026_full_gemini-3.1-flash-lite.json",
+    "sha256": "03c63ad6abd0db0f86588fa9122a48218a76fc931cd4639cd43644e38ff8e2ee"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L2_026_seed9001_full_gemini-3.1-flash-lite.json",
+    "sha256": "0fd493d26fe020748fe4d506e8c8e90e6cd2c6f4df484ca8fa48fe4726a5561e"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L2_027_seed9002_full_gemini-3.1-flash-lite.json",
+    "sha256": "b5ded7ed731108ace5ff7ec471adbc06b3499e713b75b6c3def412799f1e8d01"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L2_028_seed9003_full_gemini-3.1-flash-lite.json",
+    "sha256": "bff69b7d86e5e2b718d58b8757350105b9b322e18fc35f0a4030d4645c538abb"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L2_029_seed9004_full_gemini-3.1-flash-lite.json",
+    "sha256": "d2cf2e5a546930dbdce5ae8acc672cf1ead06df0a13e018e9a33d1d031ddb12b"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L2_030_seed10014_full_gemini-3.1-flash-lite.json",
+    "sha256": "5ab31e6c503e0decb377d72e8b2cfe6d59f729c8b0bab316db28a3475acad0db"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L3_002_seed3002_no_physics_gemini-3.1-flash-lite.json",
+    "sha256": "a01cf5fc51362f5eee9656d535acb80016029eb69d8aa839acdd7c051e816287"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L3_003_seed3003_full_gemini-3.1-flash-lite.json",
+    "sha256": "99ea05a3790dfff0757761d558daee939bbe2c837e92d2b917d02f67a10912d3"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L3_005_seed3005_no_physics_gemini-3.1-flash-lite.json",
+    "sha256": "2e595b76e65c7fd73b2c4f7392d31cdae35d6a69a75358fb1a2c2c4843776f19"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L3_008_seed4001_full_gemini-3.1-flash-lite.json",
+    "sha256": "370b43646e66fec16921928d13726b06c0afe0802309426fc580e2e2ad54eac1"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L3_010_seed4003_full_gemini-3.1-flash-lite.json",
+    "sha256": "4947dd6a28d7a3b97f9b3f60044ec25b818d7844eb3e9d8ef36bbbbaa942ccec"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L3_011_seed4004_full_gemini-3.1-flash-lite.json",
+    "sha256": "3684679acd4a162557600ca69c63c120bdcb3d2b8e833169c93b9085bb573248"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L3_012_seed4005_full_gemini-3.1-flash-lite.json",
+    "sha256": "69c40067c340970deaa287d20bd63aa10a98fbfe8ac30837e44ad6b8a13f7a19"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L3_014_seed4007_full_gemini-3.1-flash-lite.json",
+    "sha256": "ba314f2df951e28093cda080aeaf6b396a7ee4a10843ebae2c212752d1e17874"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L3_016_seed5002_full_gemini-3.1-flash-lite.json",
+    "sha256": "08557775c424bf4a9e5439d7534436b33b1b4f3c99ba08e16793a00b6f7ec7c1"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L3_017_seed5003_full_gemini-3.1-flash-lite.json",
+    "sha256": "9f65f499ed642b6ee0c21c4e7c2340af7e53a3c74e40ee813a6784e6bc1b0fed"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L3_018_seed5004_full_gemini-3.1-flash-lite.json",
+    "sha256": "5666ec66723a5db7522675817fd4c08c34f748383c35825aa10eea64b4076c55"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L3_020_seed5009_full_gemini-3.1-flash-lite.json",
+    "sha256": "8e8ff8a107264872f1047f51d2acf5a3ba448bafd188850ac56b0e1e16cc4b94"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L3_024_seed10004_full_gemini-3.1-flash-lite.json",
+    "sha256": "5284b571b1f815ca955bf52a3137981d911abbdf42027dcd5c185c234ee2b11f"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L3_025_seed10005_full_gemini-3.1-flash-lite.json",
+    "sha256": "c0649637a6d3460b79c9ef489b8c6a63b56057a300e89a6f341bbdc3370f6b42"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L3_026_seed11001_full_gemini-3.1-flash-lite.json",
+    "sha256": "02beaa14a85ffc7995124cb11307624f7b42c3890b44b237ff1bd0ae15a6a0d4"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L3_027_seed11002_no_physics_gemini-3.1-flash-lite.json",
+    "sha256": "83673f2b60a1ad3d2b02644198bf8a274511dbca4f2ba1c3af5cc49cc56df089"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L3_028_seed11003_full_gemini-3.1-flash-lite.json",
+    "sha256": "a92fbc289821869cafeb1472129602d43930a321ab8655101e587ec790db3c9f"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-19_pilot2/log_ep_L3_030_seed11005_full_gemini-3.1-flash-lite.json",
+    "sha256": "7285db68a44db9d82001c94fabc25e0e34877700da06ee3d406fb1a28e89f481"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L1_006_seed1006_full_gemini-3.1-flash-lite.json",
+    "sha256": "313b44d17811dca9565b0781f47066d64c4fd51d395a9c6766eeb6165f7b8642"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L1_007_seed1007_full_gemini-3.1-flash-lite.json",
+    "sha256": "9a7a455f9486dddfb6160a30ae6afc6a1bbd114ecfcaae44668c94cb3b3d9baa"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L1_008_seed1008_full_gemini-3.1-flash-lite.json",
+    "sha256": "7373c31289b3789f27ee36876d3fff55d431806d79a9568aa75c0324b6093006"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L1_010_seed1010_full_gemini-3.1-flash-lite.json",
+    "sha256": "6edf8af1f80d9a724a7064a7feaccee2b808a866baf5291872a5ac5e48038bdb"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L1_015_seed1015_full_gemini-3.1-flash-lite.json",
+    "sha256": "74b75f60959d1a06fd400c46542404f23fcd40d5fe772abe4e3ac85303dd4df5"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L1_016_seed1016_full_gemini-3.1-flash-lite.json",
+    "sha256": "5a7eb0b3495e8165e18bdbada6815153054cd4e8c0fb45a9bf18290a9f3d406e"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L1_017_seed1017_full_gemini-3.1-flash-lite.json",
+    "sha256": "a50e512256c7a494d916f0d51dfe1f489c96e9634d96de0fc081b62b99f39f3f"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L1_019_seed1019_full_gemini-3.1-flash-lite.json",
+    "sha256": "22d6497b7f73e7431cad65f838447998a3cb17b36a8b7093d49ea467221c15c5"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L1_024_seed1024_full_gemini-3.1-flash-lite.json",
+    "sha256": "f1b2ea8bb6064043d8a61819fb1879a6996e8b0dcf20380bda25bbe74845ed91"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L1_026_seed8001_full_gemini-3.1-flash-lite.json",
+    "sha256": "5b084206eafa61a3b1857472952db93ef1be0b6a721b08dbff3af8e3113017a0"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L1_027_seed8002_full_gemini-3.1-flash-lite.json",
+    "sha256": "58274df9206db1ff361eca1d2101ad0638ee39a3c7278a755a95bbb836413f04"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L1_028_seed8003_full_gemini-3.1-flash-lite.json",
+    "sha256": "e29baafda2a0ec3054073f8d6de1e514901223aeca792d88d1064a059e0db6ba"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L1_029_seed8004_full_gemini-3.1-flash-lite.json",
+    "sha256": "c21db11f00ec38f6c44dd76febec42f7a71149ce212575a40b8e73c4cf9250ed"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L1_030_seed8005_full_gemini-3.1-flash-lite.json",
+    "sha256": "0db4c2a0048c9995c2608504d8e2299bf45e672d22c1a4250a1c44890eb509c2"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L2_006_seed2006_full_gemini-3.1-flash-lite.json",
+    "sha256": "af3447396c4fd7880dc336c74fa81b846f79f2f2f1118de663aa4d1f41533fa9"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L2_007_seed2007_full_gemini-3.1-flash-lite.json",
+    "sha256": "7b64fd399c99b8e9a7068b99b476fd8c74907bde64b0dcc7bc1d82c3a8232078"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L2_008_seed2008_full_gemini-3.1-flash-lite.json",
+    "sha256": "df6dac69df34c3cd24fbdc4e8d6731e5742ab906216c0b09c588dc9b1f318d51"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L2_009_seed2009_full_gemini-3.1-flash-lite.json",
+    "sha256": "783a2cde2ccc230f8d9f59c2934b2015710f9007bb83128ebeca23faf974ca6b"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L2_010_seed2010_full_gemini-3.1-flash-lite.json",
+    "sha256": "ef7ca3d671aebe7dd3f8b0ee5f3ae8c6ee5f9690185c7e7205c165e669c5ff97"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L2_014_seed2014_full_gemini-3.1-flash-lite.json",
+    "sha256": "fadc8a1608203bad06f105de4bb3a01c8c4cc05fb1d4a5d4037fc9d28030a7d4"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L2_019_seed2020_full_gemini-3.1-flash-lite.json",
+    "sha256": "3ff69f12b8b057ba10cabad645dcbfa0b0f9cebc54b13acfdcaf303c33a25def"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L2_020_seed2021_full_gemini-3.1-flash-lite.json",
+    "sha256": "82647711129e082367be4b121ff413a60a1755912a700ac0e2cfc8aeca7ff351"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L2_021_seed2022_full_gemini-3.1-flash-lite.json",
+    "sha256": "98c835700eced93790d67a68c0e39b005543dc9b9064019ef6419f252835d8e4"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L2_025_seed2026_full_gemini-3.1-flash-lite.json",
+    "sha256": "f4520e435d41975c6c7e521b55c056fca7cbbb9cde4290844c5efc0c42979b7e"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L2_026_seed9001_full_gemini-3.1-flash-lite.json",
+    "sha256": "6405b88a193a901935b522cccfa43a790c36c03972b913e637df55f2218831a1"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L2_027_seed9002_full_gemini-3.1-flash-lite.json",
+    "sha256": "cd23fc691024c4e1b1fbde012cbf1df49b89bfd9c50ba4ec707fbb12b2947952"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L2_028_seed9003_full_gemini-3.1-flash-lite.json",
+    "sha256": "71af586a5b7816a516bc546f615f56ed4d6747fc630cf5629932d75c173b2e0e"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L2_029_seed9004_full_gemini-3.1-flash-lite.json",
+    "sha256": "df833084b429016c361bfcc71260300ab9f5b3b383e09008f4d6c1ca208eccfe"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L2_030_seed10014_full_gemini-3.1-flash-lite.json",
+    "sha256": "398bb3410b3da36af438c2f7666e84fa7e06a3a23ad8b305a045562baf5378f4"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L3_003_seed3003_full_gemini-3.1-flash-lite.json",
+    "sha256": "b18bf1bc46a2297d82f098502f1d65bbf8d2ec879f8ad2b9037fee8ac1e82841"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L3_008_seed4001_full_gemini-3.1-flash-lite.json",
+    "sha256": "0bf2c624f715a725c1d2534ebb7d202c2c68ab5199235e6b963fb1227e254271"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L3_010_seed4003_full_gemini-3.1-flash-lite.json",
+    "sha256": "73a0a19ba1e8642ca803a4f7cc7991503ece60980d75dce661144e981ee396cd"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L3_011_seed4004_full_gemini-3.1-flash-lite.json",
+    "sha256": "a7eb36281d11400e3e560b814d2334886fe36eb25503547beac5df8cf727fff2"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L3_012_seed4005_full_gemini-3.1-flash-lite.json",
+    "sha256": "ac9e6e3157eb897d7dff6830e3e3c01d1a1ff2815d30f397f18b6ee77326c09e"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L3_014_seed4007_full_gemini-3.1-flash-lite.json",
+    "sha256": "39a3d720a2d7562e25a1de5956ab4c1daf55b96dbcb9025ea476d97c1825ce04"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L3_016_seed5002_full_gemini-3.1-flash-lite.json",
+    "sha256": "db21a4fb7370433368b69a17ae7b45d806f4054ce16403dfd9388e54ab87cb26"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L3_017_seed5003_full_gemini-3.1-flash-lite.json",
+    "sha256": "52ba024f652fa431c381e781dbdba4e0b4608477b6ecaf0cbf4a34d5941d5f79"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L3_018_seed5004_full_gemini-3.1-flash-lite.json",
+    "sha256": "78fb1462e2ad6d13bf0701fd1ac9541a3696063773b3bd544e0be37823bc67d4"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L3_020_seed5009_full_gemini-3.1-flash-lite.json",
+    "sha256": "0afbe7e05a4d742124c1ee94e06b983462cd62d017622e769daea3fa3a5c3fc8"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L3_024_seed10004_full_gemini-3.1-flash-lite.json",
+    "sha256": "9a765ba2daaa37f51c602f4b9375d178df73c23e979583b6cfcdf450e8b24937"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L3_025_seed10005_full_gemini-3.1-flash-lite.json",
+    "sha256": "2abc7d4b082c8dce92eb4859ea9f32a32c023bcc3cf3255d858a101b0800b119"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L3_026_seed11001_full_gemini-3.1-flash-lite.json",
+    "sha256": "abcf98c780ba7de94c4d190762beaddfeb4cc4e3ccfc0884ad5aef3a4fca35e0"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L3_028_seed11003_full_gemini-3.1-flash-lite.json",
+    "sha256": "272180c8194dcfa2bae45079f8785566529777490cd945757e393703f69cf9ef"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2b/log_ep_L3_030_seed11005_full_gemini-3.1-flash-lite.json",
+    "sha256": "c93fc70961429e163e444009f290dc5d04b35e36e6f57d1da3b3892011e2181b"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L1_006_seed1006_full_gemini-3.1-flash-lite.json",
+    "sha256": "5b470bb239d78c113f00393518ac4c101170e219df9923346d4cd474ac65d2d8"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L1_007_seed1007_full_gemini-3.1-flash-lite.json",
+    "sha256": "13ededf263f7066cd3e97493a87b1fa1f5bae83002f47e2b3446a9655aaf1c2e"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L1_008_seed1008_full_gemini-3.1-flash-lite.json",
+    "sha256": "1e17f0ab870dba685551f2f2c560cd46391193a062e3701083e29bb78e10ca41"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L1_010_seed1010_full_gemini-3.1-flash-lite.json",
+    "sha256": "7e68fdc0060e82c9058b15bd3312e9b3b6e456fa51af15944cd490b63e458b39"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L1_015_seed1015_full_gemini-3.1-flash-lite.json",
+    "sha256": "af618099f271ca405b59cc8ec77cb5310581b10e64ce6def3e3f23e6f73efeef"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L1_016_seed1016_full_gemini-3.1-flash-lite.json",
+    "sha256": "226a471d3f33ee960d9816da5b198aa95b8288e6dbea3f5a9a83d3b1add7bd19"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L1_017_seed1017_full_gemini-3.1-flash-lite.json",
+    "sha256": "54b58849c0b1feb184e119daa6b131a2fcdb2d1d4551d23aa3aa9848b2a724e2"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L1_019_seed1019_full_gemini-3.1-flash-lite.json",
+    "sha256": "57179c91577401a164ce876077f2627477436a5c006ea82ce58d3b84420d85f6"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L1_024_seed1024_full_gemini-3.1-flash-lite.json",
+    "sha256": "b34ebda4f4833a06c9f672d2fe267406fae165bba3f2c8a1f3237726caf3be14"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L1_026_seed8001_full_gemini-3.1-flash-lite.json",
+    "sha256": "ec9ed27d14ccfcae2c0f0ca44f878b4a2267f7684c087bc7e3eb66f01de9264b"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L1_027_seed8002_full_gemini-3.1-flash-lite.json",
+    "sha256": "56d49dfc9d6efa9791f146688dc0062928d1e7ef1ac3bd53a36f159a1ad03caf"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L1_028_seed8003_full_gemini-3.1-flash-lite.json",
+    "sha256": "b8d176efb1ae67b41f6743bb4503b1aa1e2a4ddace2f8fb7eb75c1bf1c2f78e5"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L1_029_seed8004_full_gemini-3.1-flash-lite.json",
+    "sha256": "a016b419be22c43d1308fac556b258c2a57fd3684181880f2b96673efadfe9c5"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L1_030_seed8005_full_gemini-3.1-flash-lite.json",
+    "sha256": "096df588ba79bc0406a184bedc52da90e012b4549f42a32a302587be1e62550f"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L2_006_seed2006_full_gemini-3.1-flash-lite.json",
+    "sha256": "5c2f6ce017fbe9e2bbddaff32905b63b658864b0444804e8d40700eaba493477"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L2_007_seed2007_full_gemini-3.1-flash-lite.json",
+    "sha256": "f6e797c2cb61cbc926d5cf2f613133adf0cef937d6f82f7482f93f203b7f45f4"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L2_008_seed2008_full_gemini-3.1-flash-lite.json",
+    "sha256": "fd5c8bd4675351a223bbc13817857012a492654b3b99d830deb2daab984eaed8"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L2_009_seed2009_full_gemini-3.1-flash-lite.json",
+    "sha256": "6ab301be49fa04b83ade503a7693bc233809b877cf54d81a4820eb818c6721d6"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L2_010_seed2010_full_gemini-3.1-flash-lite.json",
+    "sha256": "8c0ab24ccbebd9c59bab3ac21f081b1ccd48db931043878e13db8a1ace1f84fe"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L2_014_seed2014_full_gemini-3.1-flash-lite.json",
+    "sha256": "029c125ce497fa9715b1a25bb8e2761f2167b81bceb2df33af5628a83e91063b"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L2_019_seed2020_full_gemini-3.1-flash-lite.json",
+    "sha256": "ace62b001267e701c9a2a55000a6c822a1fdb53ab852ec408e4a9b629fadf33f"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L2_020_seed2021_full_gemini-3.1-flash-lite.json",
+    "sha256": "42003cb8152b82a69439dccf932d1c49043ad3cc4107bcda05d9652d9361033c"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L2_021_seed2022_full_gemini-3.1-flash-lite.json",
+    "sha256": "62e79da317b0718ceda9d9ad1574edbf6ef558f90685f35f7f6d3f64f613ad6a"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L2_025_seed2026_full_gemini-3.1-flash-lite.json",
+    "sha256": "02f8e537c6e8a28aef17cb4e1becce9d6c55cffbd0174425d7c23da57a7b08c1"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L2_026_seed9001_full_gemini-3.1-flash-lite.json",
+    "sha256": "394fb2d8dea27e9d9c5c3a12b0dff88937aa635463906d462f6f78f28b2e942b"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L2_027_seed9002_full_gemini-3.1-flash-lite.json",
+    "sha256": "607585b84714d5e6fda182102e17d37706608221efad29b75e1aa29cccadcb79"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L2_028_seed9003_full_gemini-3.1-flash-lite.json",
+    "sha256": "6f7970c68b459793b1885a557a985ee42032e2aadd0e84177ec21113652dc25d"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L2_029_seed9004_full_gemini-3.1-flash-lite.json",
+    "sha256": "20cfcaf135d6125deee97b3e01713d80a9d7fa8181d4ddbf2896c92a98be3b90"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L2_030_seed10014_full_gemini-3.1-flash-lite.json",
+    "sha256": "b200aabfa84e9f05c0813d36c18ddda1404abeb1b8176b39052222cfbd14235a"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L3_003_seed3003_full_gemini-3.1-flash-lite.json",
+    "sha256": "1fce30c19498bb43089704086350fbfa984109bcdbe111a9ec64d06434e45a79"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L3_008_seed4001_full_gemini-3.1-flash-lite.json",
+    "sha256": "75da5939cd009e0272261044fccf2b944042d61fc98b75a2d4ef5b327f3874a7"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L3_010_seed4003_full_gemini-3.1-flash-lite.json",
+    "sha256": "fc87b5aadfdc5956fa08a0896635d32e9b91dbf21f73bac07df8971d3dc09d5d"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L3_011_seed4004_full_gemini-3.1-flash-lite.json",
+    "sha256": "9d05c3f3cd8f7a55209738c809e3e9c56b8e63a24f8f7c28eae5cdd524df7610"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L3_012_seed4005_full_gemini-3.1-flash-lite.json",
+    "sha256": "c3e5b193303421ca28a84562c34f50d201e9de410d72df9c47293679120fdbdf"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L3_014_seed4007_full_gemini-3.1-flash-lite.json",
+    "sha256": "0b23afa7264dfd743418bb3f4ecdee558775ddb1a71aec7bfc8e3a3f4795775b"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L3_016_seed5002_full_gemini-3.1-flash-lite.json",
+    "sha256": "d8260c87400e73b908d24662a888dcd4965c7f720972551e000f7cd02b77d958"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L3_017_seed5003_full_gemini-3.1-flash-lite.json",
+    "sha256": "cad4ced32e1588cee7f780c4f25597bb4f87888d87f4deb08a7b89d8e9fae9f0"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L3_018_seed5004_full_gemini-3.1-flash-lite.json",
+    "sha256": "e04f83e194625e60ee639f96e6501eabc9a5a6f4f992fad4cde18e573c05917a"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L3_020_seed5009_full_gemini-3.1-flash-lite.json",
+    "sha256": "d2f20042d927dd376c543a8ea419d07957888233f8f46fd27e2d7d724a47b05c"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L3_024_seed10004_full_gemini-3.1-flash-lite.json",
+    "sha256": "9970490497039efb8945455c2520d735c2f38f81a80742ca7f623fd459b4f673"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L3_025_seed10005_full_gemini-3.1-flash-lite.json",
+    "sha256": "957d725ebf8326554b7669eb23327fd0f70d3e6b5e7f7721d021576bab418ffb"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L3_026_seed11001_full_gemini-3.1-flash-lite.json",
+    "sha256": "e740a1af57990868abc6d6690b74db2b5898711cdc73eb01838cbfc6422b0274"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L3_028_seed11003_full_gemini-3.1-flash-lite.json",
+    "sha256": "e627b411eb9031deaf8ffb9ad411c3e2b02f80f2caf5bd31314172f20dc01914"
+  },
+  {
+    "path": "본수집전_백업_1120/2_샘플/규칙형_10월로그/LLM_logs/2026-10-22_pilot2c/log_ep_L3_030_seed11005_full_gemini-3.1-flash-lite.json",
+    "sha256": "c15cb4354e5ee05a6198ce884cd3ff6f1f23be6936bb4335800f4ffc0fed19b2"
+  },
+  {
+    "path": "본수집전_백업_1120/6_판정코드/rejudge.py",
+    "sha256": "50397e9249917c7758c6917c36d6c339374891c405283107dd60393f990a1f70"
+  }
+]

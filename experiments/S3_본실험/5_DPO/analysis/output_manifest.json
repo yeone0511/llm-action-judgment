@@ -1,0 +1,87 @@
+[
+  {
+    "path": "analysis/dpo_matching_report.md",
+    "sha256": "c72dc5f5f91510d5a95a729b3f79b6efa9e353b47df91f2c631e48807fac9d27",
+    "bytes": 10638
+  },
+  {
+    "path": "analysis/input_manifest.json",
+    "sha256": "cab8f5718633b4443f00647c8c4017909111249d387c0f9a4b7dd08d1f0a4e84",
+    "bytes": 73336
+  },
+  {
+    "path": "analysis/pair_comparison_claude-sonnet-5-5.csv",
+    "sha256": "b567954957ae4239ac91d1a11875029616326e68f90ab29c9bfa7109dc6fc4e7",
+    "bytes": 951230
+  },
+  {
+    "path": "analysis/pair_comparison_gemini-3.1-flash-lite.csv",
+    "sha256": "053aa1cfe854aff9b02aea5829b57096b7af06a9355d96a89446cfd892373683",
+    "bytes": 816094
+  },
+  {
+    "path": "analysis/pair_comparison_gemini-3.1-pro-preview.csv",
+    "sha256": "dea12f1aa991fc9eba1fc45409e86ed0181c29dac5a693bffbcb014f77227e1d",
+    "bytes": 931816
+  },
+  {
+    "path": "analysis/pair_comparison_gpt-5.6-terra.csv",
+    "sha256": "4f3d73fb5a784d979320dee970f0eeb1812a66452d473bab82aff879d0bcbd6f",
+    "bytes": 971334
+  },
+  {
+    "path": "analysis/pair_error_summary.csv",
+    "sha256": "b0a401edd18eccce376a863c7d31b65b5e278cdd2b90f1ce4cb5522b10a392f9",
+    "bytes": 1356
+  },
+  {
+    "path": "analysis/pairs_per_scene.csv",
+    "sha256": "6290f519c62fda92706efc5e552f96d6517d1ff08ba01ec5ad12e04852025d01",
+    "bytes": 10962
+  },
+  {
+    "path": "analysis/pairs_per_task.csv",
+    "sha256": "90403272149323da6e3563141e5f04b08497b7c2c7628ebb5de0dd7a3331f630",
+    "bytes": 1699
+  },
+  {
+    "path": "analysis/policy_change_comparison.csv",
+    "sha256": "059183afc11cf0ad8c89a8ae480b812e91597ea37e7934e366b32f2615d3b9a7",
+    "bytes": 1670
+  },
+  {
+    "path": "analysis/validation.json",
+    "sha256": "2a9f17373e17c03aad257794b8b5dac9de1f294db78aebfb0f4a6a6099dd9b6c",
+    "bytes": 3318
+  },
+  {
+    "path": "pairs/contexts.jsonl",
+    "sha256": "37743a3d2bb73d4b57f47f99ff550e77dfb9dd58554d4489958807a24ed73589",
+    "bytes": 852849
+  },
+  {
+    "path": "pairs/engine_pairs.jsonl",
+    "sha256": "06cd38a73f1cdf9f1fd3a618ab4a8928740e9cf6dd202c5e2c0d61f4f84b78e4",
+    "bytes": 8253702
+  },
+  {
+    "path": "pairs/llm_pairs_claude-sonnet-5-5.jsonl",
+    "sha256": "6aa9a3281d7c55471f053e98d2542a584dcb0bbc7714ee625a3587229eb6ab56",
+    "bytes": 6710989
+  },
+  {
+    "path": "pairs/llm_pairs_gemini-3.1-flash-lite.jsonl",
+    "sha256": "148c3d2dd4093a28b46d9813e7663d5b26f84d3c8bf948fc6c49e03a58b3ddfb",
+    "bytes": 5753927
+  },
+  {
+    "path": "pairs/llm_pairs_gemini-3.1-pro-preview.jsonl",
+    "sha256": "096c58798d2d3ce3940dcb7ba7de6ef7df40ff3ec452ad2b29cbf5ea09a4c5a3",
+    "bytes": 6637950
+  },
+  {
+    "path": "pairs/llm_pairs_gpt-5.6-terra.jsonl",
+    "sha256": "29e9e6baf677a8e3ef1f6cdf2f3840f7d1e79360721270acd790bf2d6a7dea2e",
+    "bytes": 6784410
+  }
+]

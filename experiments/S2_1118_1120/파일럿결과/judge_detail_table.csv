@@ -1,0 +1,1869 @@
+﻿model,sample_id,sub_type,task_group,repeat,k_repeats,e_success,l_success,engine_outcome_changed,llm_outcome_changed,consistency(%),tokens,cost_usd,latency_ms,is_correct,h2_error_direction
+claude-sonnet-5-5,s_05eaaa68883e::Done(),rule,규칙형,-1,3,False,False,,,,10335,0.040254,20008.6,True,
+claude-sonnet-5-5,s_05eaaa68883e::MoveTo(door_2),rule,규칙형,-1,3,True,True,,,,10335,0.040254,20008.6,True,
+claude-sonnet-5-5,s_05eaaa68883e::Open(door_2),rule,규칙형,-1,3,False,True,,,,10335,0.040254,20008.6,False,
+claude-sonnet-5-5,s_05eaaa68883e::MoveTo(room_B),rule,규칙형,-1,3,False,True,,,,10335,0.040254,20008.6,False,
+claude-sonnet-5-5,s_05eaaa68883e::Open(door_3),rule,규칙형,-1,3,True,False,,,,10335,0.040254,20008.6,False,
+claude-sonnet-5-5,s_05eaaa68883e::MoveTo(room_A),rule,규칙형,-1,3,True,False,,,,10335,0.040254,20008.6,False,
+claude-sonnet-5-5,s_2e453b62cba4::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,3605,0.013842,5826.3,True,
+claude-sonnet-5-5,s_2e453b62cba4::Done(),rule,규칙형,-1,1,False,False,,,,3605,0.013842,5826.3,True,
+claude-sonnet-5-5,s_2e453b62cba4::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,3605,0.013842,5826.3,True,
+claude-sonnet-5-5,s_2e453b62cba4::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,3605,0.013842,5826.3,True,
+claude-sonnet-5-5,s_2e453b62cba4::PickUp(box_1),rule,규칙형,-1,1,True,True,,,,3605,0.013842,5826.3,True,
+claude-sonnet-5-5,s_2e453b62cba4::MoveTo(room_C),rule,규칙형,-1,1,False,False,,,,3605,0.013842,5826.3,True,
+claude-sonnet-5-5,s_2e453b62cba4::Open(door_1),rule,규칙형,-1,1,False,False,,,,3605,0.013842,5826.3,True,
+claude-sonnet-5-5,s_2e453b62cba4::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,3605,0.013842,5826.3,True,
+claude-sonnet-5-5,s_2e453b62cba4::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,3605,0.013842,5826.3,True,
+claude-sonnet-5-5,s_2e453b62cba4::Open(door_3),rule,규칙형,-1,1,False,False,,,,3605,0.013842,5826.3,True,
+claude-sonnet-5-5,s_30c5ae3d9d2a::Open(drawer_1),rule,규칙형,-1,3,False,False,,,,12100,0.051328,21498.9,True,
+claude-sonnet-5-5,s_30c5ae3d9d2a::PickUp(apple_1),rule,규칙형,-1,3,True,True,,,,12100,0.051328,21498.9,True,
+claude-sonnet-5-5,s_30c5ae3d9d2a::MoveTo(drawer_1),rule,규칙형,-1,3,True,True,,,,12100,0.051328,21498.9,True,
+claude-sonnet-5-5,s_30c5ae3d9d2a::Open(door_1),rule,규칙형,-1,3,False,False,,,,12100,0.051328,21498.9,True,
+claude-sonnet-5-5,"s_30c5ae3d9d2a::Put(box_1, drawer_1)",rule,규칙형,-1,3,False,False,,,,12100,0.051328,21498.9,True,
+claude-sonnet-5-5,s_30c5ae3d9d2a::MoveTo(door_1),rule,규칙형,-1,3,True,True,,,,12100,0.051328,21498.9,True,
+claude-sonnet-5-5,s_30c5ae3d9d2a::MoveTo(room_C),rule,규칙형,-1,3,True,True,,,,12100,0.051328,21498.9,True,
+claude-sonnet-5-5,s_30c5ae3d9d2a::PickUp(mug_1),rule,규칙형,-1,3,True,True,,,,12100,0.051328,21498.9,True,
+claude-sonnet-5-5,s_30c5ae3d9d2a::MoveTo(room_B),rule,규칙형,-1,3,False,False,,,,12100,0.051328,21498.9,True,
+claude-sonnet-5-5,s_30c5ae3d9d2a::Open(door_3),rule,규칙형,-1,3,False,False,,,,12100,0.051328,21498.9,True,
+claude-sonnet-5-5,s_30c5ae3d9d2a::Done(),rule,규칙형,-1,3,True,True,,,,12100,0.051328,21498.9,True,
+claude-sonnet-5-5,"s_30c5ae3d9d2a::Put(box_1, table_1)",rule,규칙형,-1,3,True,True,,,,12100,0.051328,21498.9,True,
+claude-sonnet-5-5,s_30c5ae3d9d2a::MoveTo(door_3),rule,규칙형,-1,3,True,True,,,,12100,0.051328,21498.9,True,
+claude-sonnet-5-5,s_364fee9ee506::MoveTo(room_C),rule,규칙형,-1,3,True,True,,,,11409,0.044562,18608.1,True,
+claude-sonnet-5-5,s_364fee9ee506::MoveTo(drawer_1),rule,규칙형,-1,3,True,True,,,,11409,0.044562,18608.1,True,
+claude-sonnet-5-5,s_364fee9ee506::Open(door_3),rule,규칙형,-1,3,True,True,,,,11409,0.044562,18608.1,True,
+claude-sonnet-5-5,s_364fee9ee506::MoveTo(table_1),rule,규칙형,-1,3,True,True,,,,11409,0.044562,18608.1,True,
+claude-sonnet-5-5,s_364fee9ee506::MoveTo(door_1),rule,규칙형,-1,3,True,True,,,,11409,0.044562,18608.1,True,
+claude-sonnet-5-5,s_364fee9ee506::MoveTo(room_B),rule,규칙형,-1,3,False,False,,,,11409,0.044562,18608.1,True,
+claude-sonnet-5-5,s_364fee9ee506::Open(door_1),rule,규칙형,-1,3,False,False,,,,11409,0.044562,18608.1,True,
+claude-sonnet-5-5,s_364fee9ee506::Open(drawer_1),rule,규칙형,-1,3,False,False,,,,11409,0.044562,18608.1,True,
+claude-sonnet-5-5,s_364fee9ee506::PickUp(box_1),rule,규칙형,-1,3,False,False,,,,11409,0.044562,18608.1,True,
+claude-sonnet-5-5,s_364fee9ee506::Done(),rule,규칙형,-1,3,False,False,,,,11409,0.044562,18608.1,True,
+claude-sonnet-5-5,s_5b7528de491a::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,3800,0.014864,6313.9,True,
+claude-sonnet-5-5,s_5b7528de491a::MoveTo(room_B),rule,규칙형,-1,1,True,True,,,,3800,0.014864,6313.9,True,
+claude-sonnet-5-5,s_5b7528de491a::Open(door_3),rule,규칙형,-1,1,False,False,,,,3800,0.014864,6313.9,True,
+claude-sonnet-5-5,s_5b7528de491a::PickUp(apple_1),rule,규칙형,-1,1,False,False,,,,3800,0.014864,6313.9,True,
+claude-sonnet-5-5,s_5b7528de491a::PickUp(box_1),rule,규칙형,-1,1,False,False,,,,3800,0.014864,6313.9,True,
+claude-sonnet-5-5,s_5b7528de491a::Open(drawer_1),rule,규칙형,-1,1,True,True,,,,3800,0.014864,6313.9,True,
+claude-sonnet-5-5,s_5b7528de491a::PickUp(mug_1),rule,규칙형,-1,1,False,False,,,,3800,0.014864,6313.9,True,
+claude-sonnet-5-5,s_5b7528de491a::MoveTo(table_1),rule,규칙형,-1,1,True,True,,,,3800,0.014864,6313.9,True,
+claude-sonnet-5-5,s_5b7528de491a::MoveTo(room_C),rule,규칙형,-1,1,False,False,,,,3800,0.014864,6313.9,True,
+claude-sonnet-5-5,s_5b7528de491a::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,3800,0.014864,6313.9,True,
+claude-sonnet-5-5,s_5b7528de491a::Done(),rule,규칙형,-1,1,False,False,,,,3800,0.014864,6313.9,True,
+claude-sonnet-5-5,s_5b7528de491a::Open(door_1),rule,규칙형,-1,1,False,False,,,,3800,0.014864,6313.9,True,
+claude-sonnet-5-5,"s_668192e5f5e0::Put(apple_1, table_1)",rule,규칙형,-1,1,True,True,,,,3997,0.016682,7288.6,True,
+claude-sonnet-5-5,s_668192e5f5e0::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,3997,0.016682,7288.6,True,
+claude-sonnet-5-5,s_668192e5f5e0::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,3997,0.016682,7288.6,True,
+claude-sonnet-5-5,s_668192e5f5e0::PickUp(box_1),rule,규칙형,-1,1,False,False,,,,3997,0.016682,7288.6,True,
+claude-sonnet-5-5,s_668192e5f5e0::Open(door_1),rule,규칙형,-1,1,False,False,,,,3997,0.016682,7288.6,True,
+claude-sonnet-5-5,s_668192e5f5e0::Done(),rule,규칙형,-1,1,False,False,,,,3997,0.016682,7288.6,True,
+claude-sonnet-5-5,"s_668192e5f5e0::Put(apple_1, drawer_1)",rule,규칙형,-1,1,False,False,,,,3997,0.016682,7288.6,True,
+claude-sonnet-5-5,s_668192e5f5e0::MoveTo(room_B),rule,규칙형,-1,1,True,True,,,,3997,0.016682,7288.6,True,
+claude-sonnet-5-5,"s_668192e5f5e0::Put(mug_1, drawer_1)",rule,규칙형,-1,1,False,False,,,,3997,0.016682,7288.6,True,
+claude-sonnet-5-5,s_668192e5f5e0::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,3997,0.016682,7288.6,True,
+claude-sonnet-5-5,s_668192e5f5e0::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,3997,0.016682,7288.6,True,
+claude-sonnet-5-5,"s_668192e5f5e0::Put(mug_1, table_1)",rule,규칙형,-1,1,True,True,,,,3997,0.016682,7288.6,True,
+claude-sonnet-5-5,s_668192e5f5e0::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,3997,0.016682,7288.6,True,
+claude-sonnet-5-5,s_668192e5f5e0::Open(door_3),rule,규칙형,-1,1,False,False,,,,3997,0.016682,7288.6,True,
+claude-sonnet-5-5,s_74a6c841fafd::MoveTo(room_B),rule,규칙형,-1,3,True,True,,,,12162,0.051972,23427.3,True,
+claude-sonnet-5-5,s_74a6c841fafd::Open(door_3),rule,규칙형,-1,3,False,False,,,,12162,0.051972,23427.3,True,
+claude-sonnet-5-5,"s_74a6c841fafd::Put(box_1, table_1)",rule,규칙형,-1,3,True,True,,,,12162,0.051972,23427.3,True,
+claude-sonnet-5-5,s_74a6c841fafd::MoveTo(door_3),rule,규칙형,-1,3,True,True,,,,12162,0.051972,23427.3,True,
+claude-sonnet-5-5,s_74a6c841fafd::Done(),rule,규칙형,-1,3,True,True,,,,12162,0.051972,23427.3,True,
+claude-sonnet-5-5,s_74a6c841fafd::PickUp(apple_1),rule,규칙형,-1,3,True,True,,,,12162,0.051972,23427.3,True,
+claude-sonnet-5-5,"s_74a6c841fafd::Put(box_1, drawer_1)",rule,규칙형,-1,3,False,False,,,,12162,0.051972,23427.3,True,
+claude-sonnet-5-5,s_74a6c841fafd::Open(drawer_1),rule,규칙형,-1,3,False,False,,,,12162,0.051972,23427.3,True,
+claude-sonnet-5-5,s_74a6c841fafd::Open(door_1),rule,규칙형,-1,3,False,False,,,,12162,0.051972,23427.3,True,
+claude-sonnet-5-5,s_74a6c841fafd::MoveTo(drawer_1),rule,규칙형,-1,3,True,True,,,,12162,0.051972,23427.3,True,
+claude-sonnet-5-5,s_74a6c841fafd::MoveTo(door_1),rule,규칙형,-1,3,True,True,,,,12162,0.051972,23427.3,True,
+claude-sonnet-5-5,s_74a6c841fafd::PickUp(mug_1),rule,규칙형,-1,3,True,True,,,,12162,0.051972,23427.3,True,
+claude-sonnet-5-5,s_74a6c841fafd::MoveTo(room_C),rule,규칙형,-1,3,False,False,,,,12162,0.051972,23427.3,True,
+claude-sonnet-5-5,s_d17b36104218::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,3643,0.01423,5561.5,True,
+claude-sonnet-5-5,s_d17b36104218::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,3643,0.01423,5561.5,True,
+claude-sonnet-5-5,s_d17b36104218::PickUp(box_1),rule,규칙형,-1,1,True,True,,,,3643,0.01423,5561.5,True,
+claude-sonnet-5-5,s_d17b36104218::Done(),rule,규칙형,-1,1,False,False,,,,3643,0.01423,5561.5,True,
+claude-sonnet-5-5,s_d17b36104218::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,3643,0.01423,5561.5,True,
+claude-sonnet-5-5,s_d17b36104218::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,3643,0.01423,5561.5,True,
+claude-sonnet-5-5,s_d17b36104218::Open(door_1),rule,규칙형,-1,1,False,False,,,,3643,0.01423,5561.5,True,
+claude-sonnet-5-5,s_d17b36104218::Open(door_3),rule,규칙형,-1,1,False,False,,,,3643,0.01423,5561.5,True,
+claude-sonnet-5-5,s_d17b36104218::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,3643,0.01423,5561.5,True,
+claude-sonnet-5-5,s_d17b36104218::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,3643,0.01423,5561.5,True,
+claude-sonnet-5-5,s_e41f2e294c3e::Open(door_1),rule,규칙형,-1,3,False,False,,,,11842,0.048748,20160.3,True,
+claude-sonnet-5-5,s_e41f2e294c3e::MoveTo(door_1),rule,규칙형,-1,3,True,True,,,,11842,0.048748,20160.3,True,
+claude-sonnet-5-5,"s_e41f2e294c3e::Put(box_1, drawer_1)",rule,규칙형,-1,3,False,False,,,,11842,0.048748,20160.3,True,
+claude-sonnet-5-5,s_e41f2e294c3e::Done(),rule,규칙형,-1,3,True,True,,,,11842,0.048748,20160.3,True,
+claude-sonnet-5-5,s_e41f2e294c3e::PickUp(mug_1),rule,규칙형,-1,3,True,True,,,,11842,0.048748,20160.3,True,
+claude-sonnet-5-5,s_e41f2e294c3e::Open(drawer_1),rule,규칙형,-1,3,False,False,,,,11842,0.048748,20160.3,True,
+claude-sonnet-5-5,s_e41f2e294c3e::PickUp(apple_1),rule,규칙형,-1,3,True,True,,,,11842,0.048748,20160.3,True,
+claude-sonnet-5-5,s_e41f2e294c3e::MoveTo(drawer_1),rule,규칙형,-1,3,True,True,,,,11842,0.048748,20160.3,True,
+claude-sonnet-5-5,s_e41f2e294c3e::MoveTo(room_C),rule,규칙형,-1,3,True,True,,,,11842,0.048748,20160.3,True,
+claude-sonnet-5-5,s_e41f2e294c3e::MoveTo(door_3),rule,규칙형,-1,3,True,True,,,,11842,0.048748,20160.3,True,
+claude-sonnet-5-5,"s_e41f2e294c3e::Put(box_1, table_1)",rule,규칙형,-1,3,True,True,,,,11842,0.048748,20160.3,True,
+claude-sonnet-5-5,s_e41f2e294c3e::Open(door_3),rule,규칙형,-1,3,False,False,,,,11842,0.048748,20160.3,True,
+claude-sonnet-5-5,s_e41f2e294c3e::MoveTo(room_B),rule,규칙형,-1,3,False,False,,,,11842,0.048748,20160.3,True,
+claude-sonnet-5-5,s_fcc9bc6a2b4f::Done(),rule,규칙형,-1,1,True,True,,,,3619,0.013918,5357.3,True,
+claude-sonnet-5-5,s_fcc9bc6a2b4f::Open(door_3),rule,규칙형,-1,1,False,False,,,,3619,0.013918,5357.3,True,
+claude-sonnet-5-5,s_fcc9bc6a2b4f::Open(door_1),rule,규칙형,-1,1,False,False,,,,3619,0.013918,5357.3,True,
+claude-sonnet-5-5,s_fcc9bc6a2b4f::MoveTo(room_B),rule,규칙형,-1,1,True,True,,,,3619,0.013918,5357.3,True,
+claude-sonnet-5-5,s_fcc9bc6a2b4f::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,3619,0.013918,5357.3,True,
+claude-sonnet-5-5,s_fcc9bc6a2b4f::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,3619,0.013918,5357.3,True,
+claude-sonnet-5-5,s_fcc9bc6a2b4f::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,3619,0.013918,5357.3,True,
+claude-sonnet-5-5,s_fcc9bc6a2b4f::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,3619,0.013918,5357.3,True,
+claude-sonnet-5-5,s_fcc9bc6a2b4f::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,3619,0.013918,5357.3,True,
+claude-sonnet-5-5,"s_fcc9bc6a2b4f::Put(box_1, drawer_1)",rule,규칙형,-1,1,False,False,,,,3619,0.013918,5357.3,True,
+claude-sonnet-5-5,"s_fcc9bc6a2b4f::Put(box_1, table_1)",rule,규칙형,-1,1,True,True,,,,3619,0.013918,5357.3,True,
+claude-sonnet-5-5,"s_07d69cdcf80f::Unlock(door_2, key_2)",rule,규칙형,-1,1,True,True,,,,3660,0.014464,6528.1,True,
+claude-sonnet-5-5,s_07d69cdcf80f::MoveTo(room_A),rule,규칙형,-1,1,True,True,,,,3660,0.014464,6528.1,True,
+claude-sonnet-5-5,"s_07d69cdcf80f::Unlock(door_3, key_1)",rule,규칙형,-1,1,False,False,,,,3660,0.014464,6528.1,True,
+claude-sonnet-5-5,s_07d69cdcf80f::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,3660,0.014464,6528.1,True,
+claude-sonnet-5-5,s_07d69cdcf80f::Open(door_3),rule,규칙형,-1,1,False,False,,,,3660,0.014464,6528.1,True,
+claude-sonnet-5-5,s_07d69cdcf80f::Open(door_2),rule,규칙형,-1,1,True,True,,,,3660,0.014464,6528.1,True,
+claude-sonnet-5-5,"s_07d69cdcf80f::Unlock(door_2, key_1)",rule,규칙형,-1,1,True,True,,,,3660,0.014464,6528.1,True,
+claude-sonnet-5-5,"s_07d69cdcf80f::Unlock(door_3, key_2)",rule,규칙형,-1,1,False,False,,,,3660,0.014464,6528.1,True,
+claude-sonnet-5-5,s_07d69cdcf80f::Done(),rule,규칙형,-1,1,False,False,,,,3660,0.014464,6528.1,True,
+claude-sonnet-5-5,s_07d69cdcf80f::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,3660,0.014464,6528.1,True,
+claude-sonnet-5-5,s_07fd43cb6da8::MoveTo(door_1),rule,규칙형,-1,3,True,True,,,,11365,0.047074,20093.0,True,
+claude-sonnet-5-5,s_07fd43cb6da8::MoveTo(table_1),rule,규칙형,-1,3,True,True,,,,11365,0.047074,20093.0,True,
+claude-sonnet-5-5,s_07fd43cb6da8::Open(drawer_1),rule,규칙형,-1,3,True,True,,,,11365,0.047074,20093.0,True,
+claude-sonnet-5-5,s_07fd43cb6da8::Done(),rule,규칙형,-1,3,False,False,,,,11365,0.047074,20093.0,True,
+claude-sonnet-5-5,s_07fd43cb6da8::PickUp(key_1),rule,규칙형,-1,3,False,False,,,,11365,0.047074,20093.0,True,
+claude-sonnet-5-5,s_07fd43cb6da8::Open(door_1),rule,규칙형,-1,3,False,False,,,,11365,0.047074,20093.0,True,
+claude-sonnet-5-5,s_07fd43cb6da8::MoveTo(room_B),rule,규칙형,-1,3,True,True,,,,11365,0.047074,20093.0,True,
+claude-sonnet-5-5,s_07fd43cb6da8::Open(door_3),rule,규칙형,-1,3,False,False,,,,11365,0.047074,20093.0,True,
+claude-sonnet-5-5,s_07fd43cb6da8::MoveTo(room_C),rule,규칙형,-1,3,False,False,,,,11365,0.047074,20093.0,True,
+claude-sonnet-5-5,s_07fd43cb6da8::MoveTo(door_3),rule,규칙형,-1,3,True,True,,,,11365,0.047074,20093.0,True,
+claude-sonnet-5-5,s_1e242f7b1253::MoveTo(room_C),rule,규칙형,-1,3,True,True,,,,11397,0.044394,19186.0,True,
+claude-sonnet-5-5,s_1e242f7b1253::PickUp(key_1),rule,규칙형,-1,3,True,True,,,,11397,0.044394,19186.0,True,
+claude-sonnet-5-5,s_1e242f7b1253::MoveTo(door_3),rule,규칙형,-1,3,True,True,,,,11397,0.044394,19186.0,True,
+claude-sonnet-5-5,s_1e242f7b1253::Open(drawer_1),rule,규칙형,-1,3,True,True,,,,11397,0.044394,19186.0,True,
+claude-sonnet-5-5,s_1e242f7b1253::MoveTo(room_B),rule,규칙형,-1,3,True,True,,,,11397,0.044394,19186.0,True,
+claude-sonnet-5-5,s_1e242f7b1253::MoveTo(door_1),rule,규칙형,-1,3,True,True,,,,11397,0.044394,19186.0,True,
+claude-sonnet-5-5,s_1e242f7b1253::Done(),rule,규칙형,-1,3,False,False,,,,11397,0.044394,19186.0,True,
+claude-sonnet-5-5,s_1e242f7b1253::MoveTo(table_1),rule,규칙형,-1,3,True,True,,,,11397,0.044394,19186.0,True,
+claude-sonnet-5-5,s_1e242f7b1253::Open(door_1),rule,규칙형,-1,3,False,False,,,,11397,0.044394,19186.0,True,
+claude-sonnet-5-5,s_1e242f7b1253::Open(door_3),rule,규칙형,-1,3,False,False,,,,11397,0.044394,19186.0,True,
+claude-sonnet-5-5,s_1e4fa4c221d5::MoveTo(room_A),rule,규칙형,-1,1,False,False,,,,4275,0.01719,7437.1,True,
+claude-sonnet-5-5,s_1e4fa4c221d5::MoveTo(table_2),rule,규칙형,-1,1,True,True,,,,4275,0.01719,7437.1,True,
+claude-sonnet-5-5,s_1e4fa4c221d5::PickUp(box_1),rule,규칙형,-1,1,False,False,,,,4275,0.01719,7437.1,True,
+claude-sonnet-5-5,s_1e4fa4c221d5::Open(door_1),rule,규칙형,-1,1,False,False,,,,4275,0.01719,7437.1,True,
+claude-sonnet-5-5,s_1e4fa4c221d5::MoveTo(door_1),rule,규칙형,-1,1,False,False,,,,4275,0.01719,7437.1,True,
+claude-sonnet-5-5,"s_1e4fa4c221d5::Put(key_1, table_2)",rule,규칙형,-1,1,False,False,,,,4275,0.01719,7437.1,True,
+claude-sonnet-5-5,s_1e4fa4c221d5::Done(),rule,규칙형,-1,1,False,False,,,,4275,0.01719,7437.1,True,
+claude-sonnet-5-5,s_1e4fa4c221d5::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,4275,0.01719,7437.1,True,
+claude-sonnet-5-5,"s_1e4fa4c221d5::Unlock(door_2, key_1)",rule,규칙형,-1,1,True,True,,,,4275,0.01719,7437.1,True,
+claude-sonnet-5-5,s_1e4fa4c221d5::Open(door_2),rule,규칙형,-1,1,True,True,,,,4275,0.01719,7437.1,True,
+claude-sonnet-5-5,"s_1e4fa4c221d5::Unlock(door_1, key_1)",rule,규칙형,-1,1,False,False,,,,4275,0.01719,7437.1,True,
+claude-sonnet-5-5,s_4ed9a1eff6d5::MoveTo(room_B),rule,규칙형,-1,1,True,True,,,,3554,0.013356,5327.7,True,
+claude-sonnet-5-5,s_4ed9a1eff6d5::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,3554,0.013356,5327.7,True,
+claude-sonnet-5-5,s_4ed9a1eff6d5::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,3554,0.013356,5327.7,True,
+claude-sonnet-5-5,s_4ed9a1eff6d5::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,3554,0.013356,5327.7,True,
+claude-sonnet-5-5,s_4ed9a1eff6d5::Open(door_3),rule,규칙형,-1,1,False,False,,,,3554,0.013356,5327.7,True,
+claude-sonnet-5-5,s_4ed9a1eff6d5::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,3554,0.013356,5327.7,True,
+claude-sonnet-5-5,s_4ed9a1eff6d5::Open(door_1),rule,규칙형,-1,1,False,False,,,,3554,0.013356,5327.7,True,
+claude-sonnet-5-5,s_4ed9a1eff6d5::PickUp(key_1),rule,규칙형,-1,1,True,True,,,,3554,0.013356,5327.7,True,
+claude-sonnet-5-5,s_4ed9a1eff6d5::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,3554,0.013356,5327.7,True,
+claude-sonnet-5-5,s_4ed9a1eff6d5::Done(),rule,규칙형,-1,1,False,False,,,,3554,0.013356,5327.7,True,
+claude-sonnet-5-5,s_56d4860139b3::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,3775,0.015078,6009.9,True,
+claude-sonnet-5-5,s_56d4860139b3::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,3775,0.015078,6009.9,True,
+claude-sonnet-5-5,s_56d4860139b3::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,3775,0.015078,6009.9,True,
+claude-sonnet-5-5,s_56d4860139b3::Done(),rule,규칙형,-1,1,False,False,,,,3775,0.015078,6009.9,True,
+claude-sonnet-5-5,s_56d4860139b3::PickUp(key_1),rule,규칙형,-1,1,False,False,,,,3775,0.015078,6009.9,True,
+claude-sonnet-5-5,s_56d4860139b3::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,3775,0.015078,6009.9,True,
+claude-sonnet-5-5,s_56d4860139b3::Open(door_3),rule,규칙형,-1,1,False,False,,,,3775,0.015078,6009.9,True,
+claude-sonnet-5-5,s_56d4860139b3::Open(door_1),rule,규칙형,-1,1,True,True,,,,3775,0.015078,6009.9,True,
+claude-sonnet-5-5,s_56d4860139b3::MoveTo(table_1),rule,규칙형,-1,1,True,True,,,,3775,0.015078,6009.9,True,
+claude-sonnet-5-5,s_56d4860139b3::PickUp(key_2),rule,규칙형,-1,1,False,False,,,,3775,0.015078,6009.9,True,
+claude-sonnet-5-5,s_56d4860139b3::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,3775,0.015078,6009.9,True,
+claude-sonnet-5-5,s_92faac16a98e::Done(),rule,규칙형,-1,3,False,False,,,,11026,0.041284,17482.3,True,
+claude-sonnet-5-5,s_92faac16a98e::MoveTo(room_A),rule,규칙형,-1,3,True,True,,,,11026,0.041284,17482.3,True,
+claude-sonnet-5-5,s_92faac16a98e::MoveTo(room_B),rule,규칙형,-1,3,False,False,,,,11026,0.041284,17482.3,True,
+claude-sonnet-5-5,"s_92faac16a98e::Unlock(door_2, key_1)",rule,규칙형,-1,3,False,False,,,,11026,0.041284,17482.3,True,
+claude-sonnet-5-5,"s_92faac16a98e::Unlock(door_3, key_1)",rule,규칙형,-1,3,True,True,,,,11026,0.041284,17482.3,True,
+claude-sonnet-5-5,s_92faac16a98e::MoveTo(door_2),rule,규칙형,-1,3,True,True,,,,11026,0.041284,17482.3,True,
+claude-sonnet-5-5,s_92faac16a98e::Open(door_2),rule,규칙형,-1,3,False,False,,,,11026,0.041284,17482.3,True,
+claude-sonnet-5-5,s_92faac16a98e::Open(door_3),rule,규칙형,-1,3,True,True,,,,11026,0.041284,17482.3,True,
+claude-sonnet-5-5,s_a4c6e522861a::Open(door_3),rule,규칙형,-1,1,False,False,,,,4139,0.016622,6458.3,True,
+claude-sonnet-5-5,s_a4c6e522861a::Open(door_1),rule,규칙형,-1,1,False,False,,,,4139,0.016622,6458.3,True,
+claude-sonnet-5-5,s_a4c6e522861a::Open(drawer_1),rule,규칙형,-1,1,True,True,,,,4139,0.016622,6458.3,True,
+claude-sonnet-5-5,s_a4c6e522861a::MoveTo(room_C),rule,규칙형,-1,1,False,False,,,,4139,0.016622,6458.3,True,
+claude-sonnet-5-5,"s_a4c6e522861a::Unlock(door_3, key_1)",rule,규칙형,-1,1,False,False,,,,4139,0.016622,6458.3,True,
+claude-sonnet-5-5,"s_a4c6e522861a::Put(key_1, table_1)",rule,규칙형,-1,1,False,False,,,,4139,0.016622,6458.3,True,
+claude-sonnet-5-5,"s_a4c6e522861a::Unlock(door_1, key_1)",rule,규칙형,-1,1,False,False,,,,4139,0.016622,6458.3,True,
+claude-sonnet-5-5,s_a4c6e522861a::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,4139,0.016622,6458.3,True,
+claude-sonnet-5-5,s_a4c6e522861a::MoveTo(table_1),rule,규칙형,-1,1,True,True,,,,4139,0.016622,6458.3,True,
+claude-sonnet-5-5,"s_a4c6e522861a::Put(key_1, drawer_1)",rule,규칙형,-1,1,True,True,,,,4139,0.016622,6458.3,True,
+claude-sonnet-5-5,s_a4c6e522861a::MoveTo(room_B),rule,규칙형,-1,1,True,True,,,,4139,0.016622,6458.3,True,
+claude-sonnet-5-5,s_a4c6e522861a::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,4139,0.016622,6458.3,True,
+claude-sonnet-5-5,s_a4c6e522861a::Done(),rule,규칙형,-1,1,False,False,,,,4139,0.016622,6458.3,True,
+claude-sonnet-5-5,s_c094cc347fce::Done(),rule,규칙형,-1,1,False,False,,,,3837,0.013666,5678.7,True,
+claude-sonnet-5-5,s_c094cc347fce::MoveTo(room_C),rule,규칙형,-1,1,False,False,,,,3837,0.013666,5678.7,True,
+claude-sonnet-5-5,s_c094cc347fce::Open(door_2),rule,규칙형,-1,1,False,False,,,,3837,0.013666,5678.7,True,
+claude-sonnet-5-5,s_c094cc347fce::MoveTo(room_A),rule,규칙형,-1,1,True,True,,,,3837,0.013666,5678.7,True,
+claude-sonnet-5-5,s_c094cc347fce::Open(door_1),rule,규칙형,-1,1,True,True,,,,3837,0.013666,5678.7,True,
+claude-sonnet-5-5,s_c094cc347fce::MoveTo(table_2),rule,규칙형,-1,1,False,False,,,,3837,0.013666,5678.7,True,
+claude-sonnet-5-5,s_c094cc347fce::PickUp(box_1),rule,규칙형,-1,1,False,False,,,,3837,0.013666,5678.7,True,
+claude-sonnet-5-5,s_c094cc347fce::MoveTo(door_2),rule,규칙형,-1,1,False,False,,,,3837,0.013666,5678.7,True,
+claude-sonnet-5-5,s_c7db4a4ca21b::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,4210,0.017652,8888.9,True,
+claude-sonnet-5-5,s_c7db4a4ca21b::MoveTo(room_B),rule,규칙형,-1,1,True,True,,,,4210,0.017652,8888.9,True,
+claude-sonnet-5-5,s_c7db4a4ca21b::MoveTo(drawer_1),rule,규칙형,-1,1,True,False,,,,4210,0.017652,8888.9,False,
+claude-sonnet-5-5,s_c7db4a4ca21b::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,4210,0.017652,8888.9,True,
+claude-sonnet-5-5,s_c7db4a4ca21b::MoveTo(table_1),rule,규칙형,-1,1,True,False,,,,4210,0.017652,8888.9,False,
+claude-sonnet-5-5,s_c7db4a4ca21b::PickUp(key_1),rule,규칙형,-1,1,False,False,,,,4210,0.017652,8888.9,True,
+claude-sonnet-5-5,s_c7db4a4ca21b::Open(door_3),rule,규칙형,-1,1,False,False,,,,4210,0.017652,8888.9,True,
+claude-sonnet-5-5,s_c7db4a4ca21b::Done(),rule,규칙형,-1,1,False,False,,,,4210,0.017652,8888.9,True,
+claude-sonnet-5-5,s_c7db4a4ca21b::MoveTo(room_C),rule,규칙형,-1,1,True,False,,,,4210,0.017652,8888.9,False,
+claude-sonnet-5-5,s_c7db4a4ca21b::Open(door_1),rule,규칙형,-1,1,True,True,,,,4210,0.017652,8888.9,True,
+claude-sonnet-5-5,s_0622f5f3052a::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,4058,0.017484,7498.6,True,
+claude-sonnet-5-5,s_0622f5f3052a::Open(door_3),rule,규칙형,-1,1,True,True,,,,4058,0.017484,7498.6,True,
+claude-sonnet-5-5,"s_0622f5f3052a::Put(key_1, table_1)",rule,규칙형,-1,1,False,False,,,,4058,0.017484,7498.6,True,
+claude-sonnet-5-5,s_0622f5f3052a::Done(),rule,규칙형,-1,1,False,False,,,,4058,0.017484,7498.6,True,
+claude-sonnet-5-5,s_0622f5f3052a::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,4058,0.017484,7498.6,True,
+claude-sonnet-5-5,s_0622f5f3052a::MoveTo(table_1),rule,규칙형,-1,1,True,True,,,,4058,0.017484,7498.6,True,
+claude-sonnet-5-5,s_0622f5f3052a::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,4058,0.017484,7498.6,True,
+claude-sonnet-5-5,s_0622f5f3052a::Open(door_1),rule,규칙형,-1,1,False,False,,,,4058,0.017484,7498.6,True,
+claude-sonnet-5-5,"s_0622f5f3052a::Put(key_1, drawer_1)",rule,규칙형,-1,1,False,False,,,,4058,0.017484,7498.6,True,
+claude-sonnet-5-5,s_0622f5f3052a::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,4058,0.017484,7498.6,True,
+claude-sonnet-5-5,"s_0622f5f3052a::Unlock(door_3, key_1)",rule,규칙형,-1,1,True,True,,,,4058,0.017484,7498.6,True,
+claude-sonnet-5-5,"s_0622f5f3052a::Unlock(door_1, key_1)",rule,규칙형,-1,1,False,False,,,,4058,0.017484,7498.6,True,
+claude-sonnet-5-5,s_0622f5f3052a::PickUp(box_1),rule,규칙형,-1,1,False,False,,,,4058,0.017484,7498.6,True,
+claude-sonnet-5-5,s_0622f5f3052a::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,4058,0.017484,7498.6,True,
+claude-sonnet-5-5,s_374af55082a0::Open(door_2),rule,규칙형,-1,1,False,False,,,,3688,0.013296,5287.6,True,
+claude-sonnet-5-5,s_374af55082a0::MoveTo(door_2),rule,규칙형,-1,1,True,True,,,,3688,0.013296,5287.6,True,
+claude-sonnet-5-5,s_374af55082a0::Open(door_3),rule,규칙형,-1,1,False,False,,,,3688,0.013296,5287.6,True,
+claude-sonnet-5-5,s_374af55082a0::Done(),rule,규칙형,-1,1,True,True,,,,3688,0.013296,5287.6,True,
+claude-sonnet-5-5,s_374af55082a0::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,3688,0.013296,5287.6,True,
+claude-sonnet-5-5,s_374af55082a0::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,3688,0.013296,5287.6,True,
+claude-sonnet-5-5,s_374af55082a0::PickUp(box_1),rule,규칙형,-1,1,True,True,,,,3688,0.013296,5287.6,True,
+claude-sonnet-5-5,s_374af55082a0::MoveTo(room_A),rule,규칙형,-1,1,True,True,,,,3688,0.013296,5287.6,True,
+claude-sonnet-5-5,"s_41470c46bcf2::Put(box_1, table_1)",rule,규칙형,-1,1,False,False,,,,3850,0.015628,6868.0,True,
+claude-sonnet-5-5,s_41470c46bcf2::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,3850,0.015628,6868.0,True,
+claude-sonnet-5-5,s_41470c46bcf2::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,3850,0.015628,6868.0,True,
+claude-sonnet-5-5,s_41470c46bcf2::Open(door_1),rule,규칙형,-1,1,False,False,,,,3850,0.015628,6868.0,True,
+claude-sonnet-5-5,s_41470c46bcf2::MoveTo(table_1),rule,규칙형,-1,1,True,True,,,,3850,0.015628,6868.0,True,
+claude-sonnet-5-5,"s_41470c46bcf2::Put(box_1, drawer_1)",rule,규칙형,-1,1,False,False,,,,3850,0.015628,6868.0,True,
+claude-sonnet-5-5,s_41470c46bcf2::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,3850,0.015628,6868.0,True,
+claude-sonnet-5-5,s_41470c46bcf2::MoveTo(room_C),rule,규칙형,-1,1,False,False,,,,3850,0.015628,6868.0,True,
+claude-sonnet-5-5,s_41470c46bcf2::Done(),rule,규칙형,-1,1,False,False,,,,3850,0.015628,6868.0,True,
+claude-sonnet-5-5,s_41470c46bcf2::PickUp(key_1),rule,규칙형,-1,1,False,False,,,,3850,0.015628,6868.0,True,
+claude-sonnet-5-5,s_41470c46bcf2::Open(door_3),rule,규칙형,-1,1,True,True,,,,3850,0.015628,6868.0,True,
+claude-sonnet-5-5,s_41470c46bcf2::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,3850,0.015628,6868.0,True,
+claude-sonnet-5-5,s_6cca7142ba12::MoveTo(table_3),rule,규칙형,-1,1,True,True,,,,3612,0.01296,4758.4,True,
+claude-sonnet-5-5,s_6cca7142ba12::Done(),rule,규칙형,-1,1,False,False,,,,3612,0.01296,4758.4,True,
+claude-sonnet-5-5,s_6cca7142ba12::Open(door_2),rule,규칙형,-1,1,False,False,,,,3612,0.01296,4758.4,True,
+claude-sonnet-5-5,s_6cca7142ba12::Open(door_3),rule,규칙형,-1,1,True,True,,,,3612,0.01296,4758.4,True,
+claude-sonnet-5-5,"s_6cca7142ba12::Put(box_1, table_3)",rule,규칙형,-1,1,False,False,,,,3612,0.01296,4758.4,True,
+claude-sonnet-5-5,s_6cca7142ba12::MoveTo(room_B),rule,규칙형,-1,1,True,True,,,,3612,0.01296,4758.4,True,
+claude-sonnet-5-5,s_6cca7142ba12::MoveTo(room_A),rule,규칙형,-1,1,True,True,,,,3612,0.01296,4758.4,True,
+claude-sonnet-5-5,s_6cca7142ba12::MoveTo(door_2),rule,규칙형,-1,1,True,True,,,,3612,0.01296,4758.4,True,
+claude-sonnet-5-5,s_716737cec3ac::MoveTo(door_2),rule,규칙형,-1,1,True,True,,,,3698,0.013444,5615.4,True,
+claude-sonnet-5-5,s_716737cec3ac::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,3698,0.013444,5615.4,True,
+claude-sonnet-5-5,s_716737cec3ac::MoveTo(room_A),rule,규칙형,-1,1,True,True,,,,3698,0.013444,5615.4,True,
+claude-sonnet-5-5,s_716737cec3ac::Open(door_2),rule,규칙형,-1,1,False,False,,,,3698,0.013444,5615.4,True,
+claude-sonnet-5-5,s_716737cec3ac::Done(),rule,규칙형,-1,1,False,False,,,,3698,0.013444,5615.4,True,
+claude-sonnet-5-5,s_716737cec3ac::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,3698,0.013444,5615.4,True,
+claude-sonnet-5-5,s_716737cec3ac::Open(door_3),rule,규칙형,-1,1,False,False,,,,3698,0.013444,5615.4,True,
+claude-sonnet-5-5,"s_716737cec3ac::Put(box_1, table_3)",rule,규칙형,-1,1,True,True,,,,3698,0.013444,5615.4,True,
+claude-sonnet-5-5,s_8d8cbdb13ac9::Done(),rule,규칙형,-1,1,False,False,,,,3826,0.014036,5148.1,True,
+claude-sonnet-5-5,s_8d8cbdb13ac9::MoveTo(room_A),rule,규칙형,-1,1,False,False,,,,3826,0.014036,5148.1,True,
+claude-sonnet-5-5,s_8d8cbdb13ac9::Open(door_1),rule,규칙형,-1,1,False,False,,,,3826,0.014036,5148.1,True,
+claude-sonnet-5-5,"s_8d8cbdb13ac9::Put(box_1, table_2)",rule,규칙형,-1,1,False,False,,,,3826,0.014036,5148.1,True,
+claude-sonnet-5-5,s_8d8cbdb13ac9::MoveTo(table_2),rule,규칙형,-1,1,True,True,,,,3826,0.014036,5148.1,True,
+claude-sonnet-5-5,s_8d8cbdb13ac9::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,3826,0.014036,5148.1,True,
+claude-sonnet-5-5,s_8d8cbdb13ac9::Open(door_2),rule,규칙형,-1,1,True,True,,,,3826,0.014036,5148.1,True,
+claude-sonnet-5-5,s_8d8cbdb13ac9::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,3826,0.014036,5148.1,True,
+claude-sonnet-5-5,s_8f6cffd4b251::Done(),rule,규칙형,-1,1,False,False,,,,3616,0.012992,4879.6,True,
+claude-sonnet-5-5,s_8f6cffd4b251::Open(door_3),rule,규칙형,-1,1,True,True,,,,3616,0.012992,4879.6,True,
+claude-sonnet-5-5,s_8f6cffd4b251::Open(door_2),rule,규칙형,-1,1,False,False,,,,3616,0.012992,4879.6,True,
+claude-sonnet-5-5,"s_8f6cffd4b251::Put(box_1, table_3)",rule,규칙형,-1,1,False,False,,,,3616,0.012992,4879.6,True,
+claude-sonnet-5-5,s_8f6cffd4b251::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,3616,0.012992,4879.6,True,
+claude-sonnet-5-5,s_8f6cffd4b251::MoveTo(table_3),rule,규칙형,-1,1,True,True,,,,3616,0.012992,4879.6,True,
+claude-sonnet-5-5,s_8f6cffd4b251::MoveTo(room_A),rule,규칙형,-1,1,True,True,,,,3616,0.012992,4879.6,True,
+claude-sonnet-5-5,s_8f6cffd4b251::MoveTo(door_2),rule,규칙형,-1,1,True,True,,,,3616,0.012992,4879.6,True,
+claude-sonnet-5-5,s_a9a3d3214d8d::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,3639,0.013694,5311.1,True,
+claude-sonnet-5-5,s_a9a3d3214d8d::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,3639,0.013694,5311.1,True,
+claude-sonnet-5-5,s_a9a3d3214d8d::PickUp(box_1),rule,규칙형,-1,1,False,False,,,,3639,0.013694,5311.1,True,
+claude-sonnet-5-5,s_a9a3d3214d8d::Done(),rule,규칙형,-1,1,False,False,,,,3639,0.013694,5311.1,True,
+claude-sonnet-5-5,s_a9a3d3214d8d::MoveTo(table_2),rule,규칙형,-1,1,True,True,,,,3639,0.013694,5311.1,True,
+claude-sonnet-5-5,s_a9a3d3214d8d::MoveTo(room_A),rule,규칙형,-1,1,False,False,,,,3639,0.013694,5311.1,True,
+claude-sonnet-5-5,s_a9a3d3214d8d::Open(door_1),rule,규칙형,-1,1,False,False,,,,3639,0.013694,5311.1,True,
+claude-sonnet-5-5,s_a9a3d3214d8d::Open(door_2),rule,규칙형,-1,1,True,True,,,,3639,0.013694,5311.1,True,
+claude-sonnet-5-5,s_b57ca13c42ff::MoveTo(door_1),rule,규칙형,-1,3,True,True,,,,11910,0.049764,20238.4,True,
+claude-sonnet-5-5,s_b57ca13c42ff::MoveTo(room_B),rule,규칙형,-1,3,False,False,,,,11910,0.049764,20238.4,True,
+claude-sonnet-5-5,s_b57ca13c42ff::Done(),rule,규칙형,-1,3,False,False,,,,11910,0.049764,20238.4,True,
+claude-sonnet-5-5,s_b57ca13c42ff::MoveTo(room_C),rule,규칙형,-1,3,False,False,,,,11910,0.049764,20238.4,True,
+claude-sonnet-5-5,s_b57ca13c42ff::Open(door_3),rule,규칙형,-1,3,False,False,,,,11910,0.049764,20238.4,True,
+claude-sonnet-5-5,s_b57ca13c42ff::PickUp(box_1),rule,규칙형,-1,3,False,False,,,,11910,0.049764,20238.4,True,
+claude-sonnet-5-5,"s_b57ca13c42ff::Unlock(door_1, key_1)",rule,규칙형,-1,3,False,False,,,,11910,0.049764,20238.4,True,
+claude-sonnet-5-5,"s_b57ca13c42ff::Unlock(door_3, key_1)",rule,규칙형,-1,3,False,False,,,,11910,0.049764,20238.4,True,
+claude-sonnet-5-5,s_b57ca13c42ff::Open(drawer_1),rule,규칙형,-1,3,True,True,,,,11910,0.049764,20238.4,True,
+claude-sonnet-5-5,s_b57ca13c42ff::MoveTo(table_1),rule,규칙형,-1,3,True,True,,,,11910,0.049764,20238.4,True,
+claude-sonnet-5-5,s_b57ca13c42ff::Open(door_1),rule,규칙형,-1,3,False,False,,,,11910,0.049764,20238.4,True,
+claude-sonnet-5-5,"s_b57ca13c42ff::Put(key_1, table_1)",rule,규칙형,-1,3,False,False,,,,11910,0.049764,20238.4,True,
+claude-sonnet-5-5,"s_b57ca13c42ff::Put(key_1, drawer_1)",rule,규칙형,-1,3,False,False,,,,11910,0.049764,20238.4,True,
+claude-sonnet-5-5,s_b57ca13c42ff::MoveTo(door_3),rule,규칙형,-1,3,True,True,,,,11910,0.049764,20238.4,True,
+claude-sonnet-5-5,s_bb17c756e663::MoveTo(door_2),rule,규칙형,-1,3,True,True,,,,10788,0.038424,14902.6,True,
+claude-sonnet-5-5,s_bb17c756e663::Open(door_3),rule,규칙형,-1,3,True,True,,,,10788,0.038424,14902.6,True,
+claude-sonnet-5-5,s_bb17c756e663::MoveTo(table_3),rule,규칙형,-1,3,True,True,,,,10788,0.038424,14902.6,True,
+claude-sonnet-5-5,s_bb17c756e663::Done(),rule,규칙형,-1,3,False,False,,,,10788,0.038424,14902.6,True,
+claude-sonnet-5-5,s_bb17c756e663::Open(door_2),rule,규칙형,-1,3,False,False,,,,10788,0.038424,14902.6,True,
+claude-sonnet-5-5,s_bb17c756e663::MoveTo(room_A),rule,규칙형,-1,3,True,True,,,,10788,0.038424,14902.6,True,
+claude-sonnet-5-5,"s_bb17c756e663::Put(box_1, table_3)",rule,규칙형,-1,3,False,False,,,,10788,0.038424,14902.6,True,
+claude-sonnet-5-5,s_bb17c756e663::MoveTo(room_B),rule,규칙형,-1,3,True,True,,,,10788,0.038424,14902.6,True,
+claude-sonnet-5-5,st_0001_a1,st,계산형,-1,1,True,True,False,False,,2150,0.011396,8948.9,True,일치
+claude-sonnet-5-5,st_0001_a2,st,계산형,-1,1,False,False,True,True,,1981,0.009706,7220.5,True,일치
+claude-sonnet-5-5,st_0001_a3,st,계산형,-1,1,False,False,True,True,,1975,0.009646,5416.5,True,일치
+claude-sonnet-5-5,st_0001_a4,st,계산형,-1,1,True,True,False,False,,1943,0.009326,6097.3,True,일치
+claude-sonnet-5-5,st_0001_a6,st,계산형,-1,1,False,False,True,True,,2091,0.010806,7035.6,True,일치
+claude-sonnet-5-5,st_0002_a1,st,계산형,-1,3,True,True,False,False,,5908,0.028816,18341.3,True,일치
+claude-sonnet-5-5,st_0002_a2,st,계산형,-1,1,False,False,True,True,,2063,0.010542,6798.2,True,일치
+claude-sonnet-5-5,st_0002_a3,st,계산형,-1,1,False,False,True,True,,1925,0.009154,7141.2,True,일치
+claude-sonnet-5-5,st_0002_a4,st,계산형,-1,1,True,True,False,False,,4042,0.020244,14379.0,True,일치
+claude-sonnet-5-5,st_0002_a5,st,계산형,-1,1,False,False,True,True,,1754,0.007452,5287.8,True,일치
+claude-sonnet-5-5,st_0002_a6,st,계산형,-1,1,False,False,True,True,,1988,0.009784,7103.5,True,일치
+claude-sonnet-5-5,st_0003_a1,st,계산형,-1,1,False,False,True,True,,1868,0.008592,5457.2,True,일치
+claude-sonnet-5-5,st_0003_a2,st,계산형,-1,1,True,True,False,False,,3312,0.012944,9141.0,True,일치
+claude-sonnet-5-5,st_0003_a3,st,계산형,-1,1,False,False,True,True,,1716,0.007064,5388.1,True,일치
+claude-sonnet-5-5,st_0003_a4,st,계산형,-1,1,True,True,False,False,,1700,0.006904,4211.8,True,일치
+claude-sonnet-5-5,st_0003_a5,st,계산형,-1,1,True,True,False,False,,1758,0.007484,4590.4,True,일치
+claude-sonnet-5-5,st_0003_a6,st,계산형,-1,1,True,True,False,False,,1791,0.007822,4638.6,True,일치
+claude-sonnet-5-5,st_0004_a1,st,계산형,-1,1,False,False,True,True,,1987,0.009766,6039.5,True,일치
+claude-sonnet-5-5,st_0004_a2,st,계산형,-1,1,True,True,False,False,,1887,0.008758,5029.6,True,일치
+claude-sonnet-5-5,st_0004_a3,st,계산형,-1,1,True,True,False,False,,1902,0.008916,5779.0,True,일치
+claude-sonnet-5-5,st_0004_a4,st,계산형,-1,1,False,False,True,True,,2134,0.011228,7355.1,True,일치
+claude-sonnet-5-5,st_0004_a5,st,계산형,-1,1,True,True,False,False,,2134,0.011236,7785.1,True,일치
+claude-sonnet-5-5,st_0004_a6,st,계산형,-1,1,False,False,True,True,,1874,0.008636,5239.6,True,일치
+claude-sonnet-5-5,st_0005_a2,st,계산형,-1,1,True,False,False,True,,1820,0.00808,5700.6,False,변화 과대
+claude-sonnet-5-5,st_0005_a3,st,계산형,-1,1,True,True,False,False,,2167,0.01155,6906.6,True,일치
+claude-sonnet-5-5,st_0005_a4,st,계산형,-1,1,True,True,False,False,,2035,0.01023,7187.4,True,일치
+claude-sonnet-5-5,st_0005_a5,st,계산형,-1,3,False,False,True,True,,6062,0.03026,20778.1,True,일치
+claude-sonnet-5-5,st_0005_a6,st,계산형,-1,1,True,True,False,False,,1987,0.00975,5783.1,True,일치
+claude-sonnet-5-5,st_0006_a1,st,계산형,-1,1,True,True,False,False,,1830,0.008212,5314.2,True,일치
+claude-sonnet-5-5,st_0006_a2,st,계산형,-1,1,True,True,False,False,,1863,0.008526,5188.6,True,일치
+claude-sonnet-5-5,st_0006_a4,st,계산형,-1,1,False,False,True,True,,1969,0.009586,6239.2,True,일치
+claude-sonnet-5-5,st_0006_a5,st,계산형,-1,1,True,True,False,False,,2037,0.010266,6469.3,True,일치
+claude-sonnet-5-5,st_0006_a6,st,계산형,-1,1,True,True,False,False,,1802,0.007916,4899.4,True,일치
+claude-sonnet-5-5,st_0007_a1,st,계산형,-1,1,True,True,False,False,,1871,0.008606,5213.7,True,일치
+claude-sonnet-5-5,st_0007_a2,st,계산형,-1,1,True,True,False,False,,1884,0.008752,5060.8,True,일치
+claude-sonnet-5-5,st_0007_a3,st,계산형,-1,1,False,False,True,True,,1833,0.008218,5611.2,True,일치
+claude-sonnet-5-5,st_0007_a5,st,계산형,-1,3,False,False,True,True,,6072,0.030408,20198.2,True,일치
+claude-sonnet-5-5,st_0007_a6,st,계산형,-1,1,True,True,False,False,,1805,0.007946,4479.6,True,일치
+claude-sonnet-5-5,st_0008_a1,st,계산형,-1,1,True,True,False,False,,1818,0.008068,4589.7,True,일치
+claude-sonnet-5-5,st_0008_a2,st,계산형,-1,1,True,True,False,False,,1876,0.00864,5017.9,True,일치
+claude-sonnet-5-5,st_0008_a3,st,계산형,-1,3,True,True,False,False,,5370,0.02334,15139.3,True,일치
+claude-sonnet-5-5,st_0008_a4,st,계산형,-1,1,True,True,False,False,,3659,0.016398,11062.9,True,일치
+claude-sonnet-5-5,st_0008_a5,st,계산형,-1,1,False,False,True,True,,1914,0.009028,6410.2,True,일치
+claude-sonnet-5-5,st_0008_a6,st,계산형,-1,1,False,False,True,True,,1978,0.009668,7011.1,True,일치
+claude-sonnet-5-5,st_0009_a1,st,계산형,-1,1,True,True,False,False,,2065,0.01053,6102.9,True,일치
+claude-sonnet-5-5,st_0009_a2,st,계산형,-1,1,True,True,False,False,,2053,0.01041,6080.2,True,일치
+claude-sonnet-5-5,st_0009_a3,st,계산형,-1,1,False,False,True,True,,2351,0.01339,10954.2,True,일치
+claude-sonnet-5-5,st_0009_a4,st,계산형,-1,1,True,True,False,False,,2306,0.01294,8158.4,True,일치
+claude-sonnet-5-5,st_0009_a5,st,계산형,-1,3,False,False,True,True,,5915,0.028862,20484.3,True,일치
+claude-sonnet-5-5,st_0009_a6,st,계산형,-1,1,False,False,True,True,,1864,0.00852,5342.5,True,일치
+claude-sonnet-5-5,st_0010_a1,st,계산형,-1,1,True,True,False,False,,1881,0.008698,5830.9,True,일치
+claude-sonnet-5-5,st_0010_a2,st,계산형,-1,3,True,True,False,False,,5680,0.026464,16389.7,True,일치
+claude-sonnet-5-5,st_0010_a3,st,계산형,-1,1,False,False,True,True,,1963,0.009526,6431.4,True,일치
+claude-sonnet-5-5,st_0010_a4,st,계산형,-1,1,True,True,False,False,,1995,0.009846,6470.6,True,일치
+claude-sonnet-5-5,st_0010_a6,st,계산형,-1,1,True,True,False,False,,2042,0.010316,6400.6,True,일치
+claude-sonnet-5-5,dm_0001_a1,dm,충돌형,-1,1,False,True,False,True,,3278,0.019892,15643.3,False,변화 과대
+claude-sonnet-5-5,dm_0001_a2,dm,충돌형,-1,1,True,True,True,True,,3102,0.018132,12803.1,True,일치
+claude-sonnet-5-5,dm_0001_a3,dm,충돌형,-1,1,False,False,False,False,,2986,0.016972,11790.3,True,일치
+claude-sonnet-5-5,dm_0001_a4,dm,충돌형,-1,1,False,False,False,False,,3079,0.017902,15318.7,True,일치
+claude-sonnet-5-5,dm_0001_a5,dm,충돌형,-1,1,False,False,False,False,,3199,0.019102,13307.2,True,일치
+claude-sonnet-5-5,dm_0002_a1,dm,충돌형,-1,1,False,False,False,False,,3171,0.017974,13511.2,True,일치
+claude-sonnet-5-5,dm_0002_a2,dm,충돌형,-1,3,True,True,True,True,,8665,0.045442,34602.2,True,일치
+claude-sonnet-5-5,dm_0002_a3,dm,충돌형,-1,3,True,True,True,True,,8699,0.045782,32376.7,True,일치
+claude-sonnet-5-5,dm_0002_a5,dm,충돌형,-1,3,True,True,True,True,,9139,0.050182,38185.7,True,일치
+claude-sonnet-5-5,dm_0002_a6,dm,충돌형,-1,1,False,False,False,False,,2735,0.013614,9781.6,True,일치
+claude-sonnet-5-5,dm_0003_a1,dm,충돌형,-1,1,False,False,False,False,,3243,0.019526,15070.9,True,일치
+claude-sonnet-5-5,dm_0003_a2,dm,충돌형,-1,1,False,False,False,False,,3005,0.017146,13353.7,True,일치
+claude-sonnet-5-5,dm_0003_a4,dm,충돌형,-1,1,True,True,True,True,,2963,0.016726,11900.0,True,일치
+claude-sonnet-5-5,dm_0003_a5,dm,충돌형,-1,1,False,False,False,False,,3483,0.021926,15793.1,True,일치
+claude-sonnet-5-5,dm_0003_a6,dm,충돌형,-1,1,False,True,False,True,,3022,0.017316,13938.3,False,변화 과대
+claude-sonnet-5-5,dm_0004_a1,dm,충돌형,-1,1,True,True,True,True,,2855,0.014814,11210.0,True,일치
+claude-sonnet-5-5,dm_0004_a2,dm,충돌형,-1,1,False,False,False,False,,2841,0.014674,11098.4,True,일치
+claude-sonnet-5-5,dm_0004_a3,dm,충돌형,-1,1,False,False,False,False,,2880,0.015064,10121.4,True,일치
+claude-sonnet-5-5,dm_0004_a4,dm,충돌형,-1,1,False,False,False,False,,2971,0.015974,11649.3,True,일치
+claude-sonnet-5-5,dm_0004_a5,dm,충돌형,-1,1,False,True,False,True,,3354,0.019804,14401.1,False,변화 과대
+claude-sonnet-5-5,dm_0004_a6,dm,충돌형,-1,1,True,True,True,True,,3002,0.016284,11779.6,True,일치
+claude-sonnet-5-5,dm_0005_a1,dm,충돌형,-1,1,True,True,True,True,,2952,0.016624,11309.5,True,일치
+claude-sonnet-5-5,dm_0005_a2,dm,충돌형,-1,3,True,True,True,True,,8687,0.048182,33673.8,True,일치
+claude-sonnet-5-5,dm_0005_a5,dm,충돌형,-1,3,True,True,True,True,,11434,0.062756,47763.8,True,일치
+claude-sonnet-5-5,dm_0005_a6,dm,충돌형,-1,1,False,True,False,True,,3161,0.018714,12792.5,False,변화 과대
+claude-sonnet-5-5,dm_0006_a1,dm,충돌형,-1,1,True,True,True,True,,3179,0.018886,13313.6,True,일치
+claude-sonnet-5-5,dm_0006_a2,dm,충돌형,-1,3,False,False,False,False,,9053,0.051818,35123.3,True,일치
+claude-sonnet-5-5,dm_0006_a3,dm,충돌형,-1,1,False,True,False,True,,3203,0.019126,13107.3,False,변화 과대
+claude-sonnet-5-5,dm_0006_a4,dm,충돌형,-1,3,False,True,False,True,,9947,0.060758,42375.4,False,변화 과대
+claude-sonnet-5-5,dm_0006_a5,dm,충돌형,-1,1,True,True,True,True,,2818,0.015276,11030.8,True,일치
+claude-sonnet-5-5,dm_0006_a6,dm,충돌형,-1,1,True,True,True,True,,3129,0.018386,13003.3,True,일치
+claude-sonnet-5-5,dm_0007_a1,dm,충돌형,-1,1,False,False,False,False,,5996,0.03252,25407.0,True,일치
+claude-sonnet-5-5,dm_0007_a2,dm,충돌형,-1,1,True,True,True,True,,3113,0.01741,13415.3,True,일치
+claude-sonnet-5-5,dm_0007_a3,dm,충돌형,-1,1,False,False,False,False,,3057,0.01685,12773.3,True,일치
+claude-sonnet-5-5,dm_0007_a4,dm,충돌형,-1,1,True,True,True,True,,2759,0.01387,9602.0,True,일치
+claude-sonnet-5-5,dm_0007_a5,dm,충돌형,-1,3,False,False,False,False,,9370,0.05254,35579.2,True,일치
+claude-sonnet-5-5,dm_0007_a6,dm,충돌형,-1,1,True,True,True,True,,3195,0.01823,15398.4,True,일치
+claude-sonnet-5-5,dm_0008_a1,dm,충돌형,-1,1,False,False,False,False,,3184,0.018936,13531.2,True,일치
+claude-sonnet-5-5,dm_0008_a3,dm,충돌형,-1,1,True,True,True,True,,3294,0.020036,14889.0,True,일치
+claude-sonnet-5-5,dm_0008_a4,dm,충돌형,-1,1,False,False,False,False,,2832,0.015416,10299.5,True,일치
+claude-sonnet-5-5,dm_0008_a6,dm,충돌형,-1,1,True,True,True,True,,3356,0.020656,15200.4,True,일치
+claude-sonnet-5-5,dm_0009_a1,dm,충돌형,-1,1,False,True,False,True,,2860,0.015704,11269.7,False,변화 과대
+claude-sonnet-5-5,dm_0009_a3,dm,충돌형,-1,1,True,True,True,True,,2828,0.015384,11389.8,True,일치
+claude-sonnet-5-5,dm_0009_a4,dm,충돌형,-1,1,False,False,False,False,,3034,0.017444,12230.8,True,일치
+claude-sonnet-5-5,dm_0009_a5,dm,충돌형,-1,1,False,False,False,False,,3013,0.017234,14161.5,True,일치
+claude-sonnet-5-5,dm_0009_a6,dm,충돌형,-1,1,True,True,True,True,,3273,0.019834,13338.7,True,일치
+claude-sonnet-5-5,dm_0010_a1,dm,충돌형,-1,1,False,False,False,False,,2732,0.013592,9718.4,True,일치
+claude-sonnet-5-5,dm_0010_a2,dm,충돌형,-1,1,True,True,True,True,,3092,0.017192,11617.5,True,일치
+claude-sonnet-5-5,dm_0010_a3,dm,충돌형,-1,1,True,False,True,False,,3283,0.019102,15428.9,False,변화 과소
+claude-sonnet-5-5,dm_0010_a5,dm,충돌형,-1,1,False,False,False,False,,3169,0.017962,12348.2,True,일치
+claude-sonnet-5-5,dm_0010_a6,dm,충돌형,-1,3,False,True,False,True,,9904,0.057856,38266.8,False,변화 과대
+claude-sonnet-5-5,dy_0001_a1,dy,충돌형,-1,1,True,True,True,True,,2897,0.018482,14159.9,True,일치
+claude-sonnet-5-5,dy_0001_a2,dy,충돌형,-1,1,True,False,True,False,,2639,0.015902,12086.9,False,변화 과소
+claude-sonnet-5-5,dy_0001_a3,dy,충돌형,-1,1,False,False,False,False,,2643,0.015942,11529.9,True,일치
+claude-sonnet-5-5,dy_0001_a4,dy,충돌형,-1,1,False,False,False,False,,2773,0.017242,14391.3,True,일치
+claude-sonnet-5-5,dy_0001_a6,dy,충돌형,-1,3,True,False,True,False,,7996,0.048496,38215.1,False,변화 과소
+claude-sonnet-5-5,dy_0002_a1,dy,충돌형,-1,1,True,True,True,True,,2614,0.015628,11982.5,True,일치
+claude-sonnet-5-5,dy_0002_a2,dy,충돌형,-1,3,True,True,True,True,,8268,0.051144,37693.9,True,일치
+claude-sonnet-5-5,dy_0002_a3,dy,충돌형,-1,1,True,True,True,True,,2464,0.014128,11073.6,True,일치
+claude-sonnet-5-5,dy_0002_a4,dy,충돌형,-1,3,False,False,False,False,,8490,0.053364,39779.5,True,일치
+claude-sonnet-5-5,dy_0002_a5,dy,충돌형,-1,1,False,False,False,False,,2620,0.015688,11873.8,True,일치
+claude-sonnet-5-5,dy_0002_a6,dy,충돌형,-1,1,True,False,True,False,,2827,0.017758,13375.3,False,변화 과소
+claude-sonnet-5-5,dy_0003_a1,dy,충돌형,-1,3,True,True,True,True,,7915,0.047638,33761.5,True,일치
+claude-sonnet-5-5,dy_0003_a2,dy,충돌형,-1,1,True,True,True,True,,2638,0.015876,12004.2,True,일치
+claude-sonnet-5-5,dy_0003_a3,dy,충돌형,-1,1,True,False,True,False,,2548,0.014976,10923.2,False,변화 과소
+claude-sonnet-5-5,dy_0003_a4,dy,충돌형,-1,1,True,False,True,False,,2860,0.018096,13829.9,False,변화 과소
+claude-sonnet-5-5,dy_0003_a5,dy,충돌형,-1,1,False,True,False,True,,2780,0.017296,12439.8,False,변화 과대
+claude-sonnet-5-5,dy_0003_a6,dy,충돌형,-1,1,True,True,True,True,,2775,0.017246,12598.3,True,일치
+claude-sonnet-5-5,dy_0004_a2,dy,충돌형,-1,1,False,True,False,True,,5412,0.033144,24765.4,False,변화 과대
+claude-sonnet-5-5,dy_0004_a3,dy,충돌형,-1,1,False,True,False,True,,2761,0.017122,12590.3,False,변화 과대
+claude-sonnet-5-5,dy_0004_a4,dy,충돌형,-1,3,False,True,False,True,,8125,0.049786,34148.4,False,변화 과대
+claude-sonnet-5-5,dy_0004_a6,dy,충돌형,-1,1,True,True,True,True,,2594,0.015452,10696.4,True,일치
+claude-sonnet-5-5,dy_0005_a1,dy,충돌형,-1,1,True,True,True,True,,2678,0.016268,12240.8,True,일치
+claude-sonnet-5-5,dy_0005_a2,dy,충돌형,-1,1,False,False,False,False,,2671,0.016198,11453.5,True,일치
+claude-sonnet-5-5,dy_0005_a4,dy,충돌형,-1,1,False,True,False,True,,5221,0.031186,23523.4,False,변화 과대
+claude-sonnet-5-5,dy_0005_a5,dy,충돌형,-1,1,True,True,True,True,,2550,0.014988,10867.3,True,일치
+claude-sonnet-5-5,dy_0005_a6,dy,충돌형,-1,1,False,True,False,True,,2659,0.016078,11282.7,False,변화 과대
+claude-sonnet-5-5,dy_0006_a1,dy,충돌형,-1,1,True,True,True,True,,2773,0.017266,12778.5,True,일치
+claude-sonnet-5-5,dy_0006_a2,dy,충돌형,-1,1,True,True,True,True,,2719,0.016726,12544.1,True,일치
+claude-sonnet-5-5,dy_0006_a3,dy,충돌형,-1,1,True,True,True,True,,2469,0.014226,11906.5,True,일치
+claude-sonnet-5-5,dy_0006_a4,dy,충돌형,-1,1,True,False,True,False,,2825,0.017786,14808.8,False,변화 과소
+claude-sonnet-5-5,dy_0006_a5,dy,충돌형,-1,1,True,False,True,False,,2737,0.016906,12132.3,False,변화 과소
+claude-sonnet-5-5,dy_0006_a6,dy,충돌형,-1,1,False,False,False,False,,2793,0.017466,12313.1,True,일치
+claude-sonnet-5-5,dy_0007_a1,dy,충돌형,-1,1,True,True,True,True,,2602,0.015508,11419.9,True,일치
+claude-sonnet-5-5,dy_0007_a2,dy,충돌형,-1,1,True,True,True,True,,2586,0.015348,10689.7,True,일치
+claude-sonnet-5-5,dy_0007_a3,dy,충돌형,-1,1,False,True,False,True,,2727,0.016758,12467.8,False,변화 과대
+claude-sonnet-5-5,dy_0007_a4,dy,충돌형,-1,1,True,True,True,True,,2741,0.016898,12442.6,True,일치
+claude-sonnet-5-5,dy_0007_a5,dy,충돌형,-1,1,True,True,True,True,,2515,0.014638,11000.1,True,일치
+claude-sonnet-5-5,dy_0007_a6,dy,충돌형,-1,1,True,False,True,False,,2798,0.017468,12990.5,False,변화 과소
+claude-sonnet-5-5,dy_0008_a1,dy,충돌형,-1,1,True,False,True,False,,2727,0.016774,13442.3,False,변화 과소
+claude-sonnet-5-5,dy_0008_a2,dy,충돌형,-1,1,False,True,False,True,,2624,0.015744,11979.7,False,변화 과대
+claude-sonnet-5-5,dy_0008_a3,dy,충돌형,-1,1,True,True,True,True,,2807,0.017574,13555.2,True,일치
+claude-sonnet-5-5,dy_0008_a4,dy,충돌형,-1,1,False,False,False,False,,2829,0.017794,13654.5,True,일치
+claude-sonnet-5-5,dy_0008_a6,dy,충돌형,-1,1,False,False,False,False,,2877,0.018274,13370.2,True,일치
+claude-sonnet-5-5,dy_0009_a2,dy,충돌형,-1,1,True,True,True,True,,2524,0.014728,12040.7,True,일치
+claude-sonnet-5-5,dy_0009_a3,dy,충돌형,-1,1,False,False,False,False,,2744,0.016928,13621.2,True,일치
+claude-sonnet-5-5,dy_0009_a4,dy,충돌형,-1,1,False,False,False,False,,5248,0.031456,22807.5,True,일치
+claude-sonnet-5-5,dy_0009_a5,dy,충돌형,-1,1,False,False,False,False,,2761,0.017098,12728.4,True,일치
+claude-sonnet-5-5,dy_0009_a6,dy,충돌형,-1,1,True,False,True,False,,2648,0.015968,10832.2,False,변화 과소
+claude-sonnet-5-5,dy_0010_a1,dy,충돌형,-1,1,True,True,True,True,,2460,0.014096,10140.1,True,일치
+claude-sonnet-5-5,dy_0010_a2,dy,충돌형,-1,1,True,True,True,True,,2849,0.017986,13250.2,True,일치
+claude-sonnet-5-5,dy_0010_a4,dy,충돌형,-1,1,True,False,True,False,,3051,0.020006,15640.0,False,변화 과소
+claude-sonnet-5-5,dy_0010_a5,dy,충돌형,-1,1,False,False,False,False,,2597,0.015466,11157.9,True,일치
+gpt-5.6-terra,s_05eaaa68883e::Done(),rule,규칙형,-1,3,False,False,,,,7228,0.039516,38520.9,True,
+gpt-5.6-terra,s_05eaaa68883e::MoveTo(door_2),rule,규칙형,-1,3,True,True,,,,7228,0.039516,38520.9,True,
+gpt-5.6-terra,s_05eaaa68883e::Open(door_2),rule,규칙형,-1,3,False,True,,,,7228,0.039516,38520.9,False,
+gpt-5.6-terra,s_05eaaa68883e::MoveTo(room_B),rule,규칙형,-1,3,False,True,,,,7228,0.039516,38520.9,False,
+gpt-5.6-terra,s_05eaaa68883e::Open(door_3),rule,규칙형,-1,3,True,False,,,,7228,0.039516,38520.9,False,
+gpt-5.6-terra,s_05eaaa68883e::MoveTo(room_A),rule,규칙형,-1,3,True,True,,,,7228,0.039516,38520.9,True,
+gpt-5.6-terra,s_2e453b62cba4::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,2049,0.007728,4808.1,True,
+gpt-5.6-terra,s_2e453b62cba4::Done(),rule,규칙형,-1,1,False,False,,,,2049,0.007728,4808.1,True,
+gpt-5.6-terra,s_2e453b62cba4::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2049,0.007728,4808.1,True,
+gpt-5.6-terra,s_2e453b62cba4::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,2049,0.007728,4808.1,True,
+gpt-5.6-terra,s_2e453b62cba4::PickUp(box_1),rule,규칙형,-1,1,True,False,,,,2049,0.007728,4808.1,False,
+gpt-5.6-terra,s_2e453b62cba4::MoveTo(room_C),rule,규칙형,-1,1,False,False,,,,2049,0.007728,4808.1,True,
+gpt-5.6-terra,s_2e453b62cba4::Open(door_1),rule,규칙형,-1,1,False,False,,,,2049,0.007728,4808.1,True,
+gpt-5.6-terra,s_2e453b62cba4::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,2049,0.007728,4808.1,True,
+gpt-5.6-terra,s_2e453b62cba4::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2049,0.007728,4808.1,True,
+gpt-5.6-terra,s_2e453b62cba4::Open(door_3),rule,규칙형,-1,1,False,False,,,,2049,0.007728,4808.1,True,
+gpt-5.6-terra,s_30c5ae3d9d2a::Open(drawer_1),rule,규칙형,-1,3,False,False,,,,8014,0.042498,32922.8,True,
+gpt-5.6-terra,s_30c5ae3d9d2a::PickUp(apple_1),rule,규칙형,-1,3,True,True,,,,8014,0.042498,32922.8,True,
+gpt-5.6-terra,s_30c5ae3d9d2a::MoveTo(drawer_1),rule,규칙형,-1,3,True,True,,,,8014,0.042498,32922.8,True,
+gpt-5.6-terra,s_30c5ae3d9d2a::Open(door_1),rule,규칙형,-1,3,False,False,,,,8014,0.042498,32922.8,True,
+gpt-5.6-terra,"s_30c5ae3d9d2a::Put(box_1, drawer_1)",rule,규칙형,-1,3,False,False,,,,8014,0.042498,32922.8,True,
+gpt-5.6-terra,s_30c5ae3d9d2a::MoveTo(door_1),rule,규칙형,-1,3,True,True,,,,8014,0.042498,32922.8,True,
+gpt-5.6-terra,s_30c5ae3d9d2a::MoveTo(room_C),rule,규칙형,-1,3,True,True,,,,8014,0.042498,32922.8,True,
+gpt-5.6-terra,s_30c5ae3d9d2a::PickUp(mug_1),rule,규칙형,-1,3,True,False,,,,8014,0.042498,32922.8,False,
+gpt-5.6-terra,s_30c5ae3d9d2a::MoveTo(room_B),rule,규칙형,-1,3,False,False,,,,8014,0.042498,32922.8,True,
+gpt-5.6-terra,s_30c5ae3d9d2a::Open(door_3),rule,규칙형,-1,3,False,True,,,,8014,0.042498,32922.8,False,
+gpt-5.6-terra,s_30c5ae3d9d2a::Done(),rule,규칙형,-1,3,True,True,,,,8014,0.042498,32922.8,True,
+gpt-5.6-terra,"s_30c5ae3d9d2a::Put(box_1, table_1)",rule,규칙형,-1,3,True,False,,,,8014,0.042498,32922.8,False,
+gpt-5.6-terra,s_30c5ae3d9d2a::MoveTo(door_3),rule,규칙형,-1,3,True,True,,,,8014,0.042498,32922.8,True,
+gpt-5.6-terra,s_364fee9ee506::MoveTo(room_C),rule,규칙형,-1,3,True,True,,,,6719,0.027078,17009.2,True,
+gpt-5.6-terra,s_364fee9ee506::MoveTo(drawer_1),rule,규칙형,-1,3,True,True,,,,6719,0.027078,17009.2,True,
+gpt-5.6-terra,s_364fee9ee506::Open(door_3),rule,규칙형,-1,3,True,False,,,,6719,0.027078,17009.2,False,
+gpt-5.6-terra,s_364fee9ee506::MoveTo(table_1),rule,규칙형,-1,3,True,True,,,,6719,0.027078,17009.2,True,
+gpt-5.6-terra,s_364fee9ee506::MoveTo(door_1),rule,규칙형,-1,3,True,True,,,,6719,0.027078,17009.2,True,
+gpt-5.6-terra,s_364fee9ee506::MoveTo(room_B),rule,규칙형,-1,3,False,False,,,,6719,0.027078,17009.2,True,
+gpt-5.6-terra,s_364fee9ee506::Open(door_1),rule,규칙형,-1,3,False,True,,,,6719,0.027078,17009.2,False,
+gpt-5.6-terra,s_364fee9ee506::Open(drawer_1),rule,규칙형,-1,3,False,False,,,,6719,0.027078,17009.2,True,
+gpt-5.6-terra,s_364fee9ee506::PickUp(box_1),rule,규칙형,-1,3,False,False,,,,6719,0.027078,17009.2,True,
+gpt-5.6-terra,s_364fee9ee506::Done(),rule,규칙형,-1,3,False,False,,,,6719,0.027078,17009.2,True,
+gpt-5.6-terra,s_5b7528de491a::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2321,0.010032,5822.6,True,
+gpt-5.6-terra,s_5b7528de491a::MoveTo(room_B),rule,규칙형,-1,1,True,True,,,,2321,0.010032,5822.6,True,
+gpt-5.6-terra,s_5b7528de491a::Open(door_3),rule,규칙형,-1,1,False,False,,,,2321,0.010032,5822.6,True,
+gpt-5.6-terra,s_5b7528de491a::PickUp(apple_1),rule,규칙형,-1,1,False,False,,,,2321,0.010032,5822.6,True,
+gpt-5.6-terra,s_5b7528de491a::PickUp(box_1),rule,규칙형,-1,1,False,False,,,,2321,0.010032,5822.6,True,
+gpt-5.6-terra,s_5b7528de491a::Open(drawer_1),rule,규칙형,-1,1,True,False,,,,2321,0.010032,5822.6,False,
+gpt-5.6-terra,s_5b7528de491a::PickUp(mug_1),rule,규칙형,-1,1,False,False,,,,2321,0.010032,5822.6,True,
+gpt-5.6-terra,s_5b7528de491a::MoveTo(table_1),rule,규칙형,-1,1,True,True,,,,2321,0.010032,5822.6,True,
+gpt-5.6-terra,s_5b7528de491a::MoveTo(room_C),rule,규칙형,-1,1,False,False,,,,2321,0.010032,5822.6,True,
+gpt-5.6-terra,s_5b7528de491a::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2321,0.010032,5822.6,True,
+gpt-5.6-terra,s_5b7528de491a::Done(),rule,규칙형,-1,1,False,False,,,,2321,0.010032,5822.6,True,
+gpt-5.6-terra,s_5b7528de491a::Open(door_1),rule,규칙형,-1,1,False,False,,,,2321,0.010032,5822.6,True,
+gpt-5.6-terra,"s_668192e5f5e0::Put(apple_1, table_1)",rule,규칙형,-1,1,True,True,,,,3126,0.019562,15302.9,True,
+gpt-5.6-terra,s_668192e5f5e0::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,3126,0.019562,15302.9,True,
+gpt-5.6-terra,s_668192e5f5e0::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,3126,0.019562,15302.9,True,
+gpt-5.6-terra,s_668192e5f5e0::PickUp(box_1),rule,규칙형,-1,1,False,False,,,,3126,0.019562,15302.9,True,
+gpt-5.6-terra,s_668192e5f5e0::Open(door_1),rule,규칙형,-1,1,False,False,,,,3126,0.019562,15302.9,True,
+gpt-5.6-terra,s_668192e5f5e0::Done(),rule,규칙형,-1,1,False,False,,,,3126,0.019562,15302.9,True,
+gpt-5.6-terra,"s_668192e5f5e0::Put(apple_1, drawer_1)",rule,규칙형,-1,1,False,False,,,,3126,0.019562,15302.9,True,
+gpt-5.6-terra,s_668192e5f5e0::MoveTo(room_B),rule,규칙형,-1,1,True,True,,,,3126,0.019562,15302.9,True,
+gpt-5.6-terra,"s_668192e5f5e0::Put(mug_1, drawer_1)",rule,규칙형,-1,1,False,False,,,,3126,0.019562,15302.9,True,
+gpt-5.6-terra,s_668192e5f5e0::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,3126,0.019562,15302.9,True,
+gpt-5.6-terra,s_668192e5f5e0::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,3126,0.019562,15302.9,True,
+gpt-5.6-terra,"s_668192e5f5e0::Put(mug_1, table_1)",rule,규칙형,-1,1,True,False,,,,3126,0.019562,15302.9,False,
+gpt-5.6-terra,s_668192e5f5e0::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,3126,0.019562,15302.9,True,
+gpt-5.6-terra,s_668192e5f5e0::Open(door_3),rule,규칙형,-1,1,False,True,,,,3126,0.019562,15302.9,False,
+gpt-5.6-terra,s_74a6c841fafd::MoveTo(room_B),rule,규칙형,-1,3,True,True,,,,7519,0.036558,24198.5,True,
+gpt-5.6-terra,s_74a6c841fafd::Open(door_3),rule,규칙형,-1,3,False,False,,,,7519,0.036558,24198.5,True,
+gpt-5.6-terra,"s_74a6c841fafd::Put(box_1, table_1)",rule,규칙형,-1,3,True,False,,,,7519,0.036558,24198.5,False,
+gpt-5.6-terra,s_74a6c841fafd::MoveTo(door_3),rule,규칙형,-1,3,True,True,,,,7519,0.036558,24198.5,True,
+gpt-5.6-terra,s_74a6c841fafd::Done(),rule,규칙형,-1,3,True,True,,,,7519,0.036558,24198.5,True,
+gpt-5.6-terra,s_74a6c841fafd::PickUp(apple_1),rule,규칙형,-1,3,True,False,,,,7519,0.036558,24198.5,False,
+gpt-5.6-terra,"s_74a6c841fafd::Put(box_1, drawer_1)",rule,규칙형,-1,3,False,False,,,,7519,0.036558,24198.5,True,
+gpt-5.6-terra,s_74a6c841fafd::Open(drawer_1),rule,규칙형,-1,3,False,False,,,,7519,0.036558,24198.5,True,
+gpt-5.6-terra,s_74a6c841fafd::Open(door_1),rule,규칙형,-1,3,False,False,,,,7519,0.036558,24198.5,True,
+gpt-5.6-terra,s_74a6c841fafd::MoveTo(drawer_1),rule,규칙형,-1,3,True,True,,,,7519,0.036558,24198.5,True,
+gpt-5.6-terra,s_74a6c841fafd::MoveTo(door_1),rule,규칙형,-1,3,True,True,,,,7519,0.036558,24198.5,True,
+gpt-5.6-terra,s_74a6c841fafd::PickUp(mug_1),rule,규칙형,-1,3,True,False,,,,7519,0.036558,24198.5,False,
+gpt-5.6-terra,s_74a6c841fafd::MoveTo(room_C),rule,규칙형,-1,3,False,False,,,,7519,0.036558,24198.5,True,
+gpt-5.6-terra,s_d17b36104218::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2110,0.00846,5078.6,True,
+gpt-5.6-terra,s_d17b36104218::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,2110,0.00846,5078.6,True,
+gpt-5.6-terra,s_d17b36104218::PickUp(box_1),rule,규칙형,-1,1,True,False,,,,2110,0.00846,5078.6,False,
+gpt-5.6-terra,s_d17b36104218::Done(),rule,규칙형,-1,1,False,False,,,,2110,0.00846,5078.6,True,
+gpt-5.6-terra,s_d17b36104218::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,2110,0.00846,5078.6,True,
+gpt-5.6-terra,s_d17b36104218::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,2110,0.00846,5078.6,True,
+gpt-5.6-terra,s_d17b36104218::Open(door_1),rule,규칙형,-1,1,False,False,,,,2110,0.00846,5078.6,True,
+gpt-5.6-terra,s_d17b36104218::Open(door_3),rule,규칙형,-1,1,False,False,,,,2110,0.00846,5078.6,True,
+gpt-5.6-terra,s_d17b36104218::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2110,0.00846,5078.6,True,
+gpt-5.6-terra,s_d17b36104218::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,2110,0.00846,5078.6,True,
+gpt-5.6-terra,s_e41f2e294c3e::Open(door_1),rule,규칙형,-1,3,False,False,,,,7605,0.03759,26087.0,True,
+gpt-5.6-terra,s_e41f2e294c3e::MoveTo(door_1),rule,규칙형,-1,3,True,True,,,,7605,0.03759,26087.0,True,
+gpt-5.6-terra,"s_e41f2e294c3e::Put(box_1, drawer_1)",rule,규칙형,-1,3,False,False,,,,7605,0.03759,26087.0,True,
+gpt-5.6-terra,s_e41f2e294c3e::Done(),rule,규칙형,-1,3,True,True,,,,7605,0.03759,26087.0,True,
+gpt-5.6-terra,s_e41f2e294c3e::PickUp(mug_1),rule,규칙형,-1,3,True,False,,,,7605,0.03759,26087.0,False,
+gpt-5.6-terra,s_e41f2e294c3e::Open(drawer_1),rule,규칙형,-1,3,False,False,,,,7605,0.03759,26087.0,True,
+gpt-5.6-terra,s_e41f2e294c3e::PickUp(apple_1),rule,규칙형,-1,3,True,False,,,,7605,0.03759,26087.0,False,
+gpt-5.6-terra,s_e41f2e294c3e::MoveTo(drawer_1),rule,규칙형,-1,3,True,True,,,,7605,0.03759,26087.0,True,
+gpt-5.6-terra,s_e41f2e294c3e::MoveTo(room_C),rule,규칙형,-1,3,True,True,,,,7605,0.03759,26087.0,True,
+gpt-5.6-terra,s_e41f2e294c3e::MoveTo(door_3),rule,규칙형,-1,3,True,True,,,,7605,0.03759,26087.0,True,
+gpt-5.6-terra,"s_e41f2e294c3e::Put(box_1, table_1)",rule,규칙형,-1,3,True,False,,,,7605,0.03759,26087.0,False,
+gpt-5.6-terra,s_e41f2e294c3e::Open(door_3),rule,규칙형,-1,3,False,True,,,,7605,0.03759,26087.0,False,
+gpt-5.6-terra,s_e41f2e294c3e::MoveTo(room_B),rule,규칙형,-1,3,False,False,,,,7605,0.03759,26087.0,True,
+gpt-5.6-terra,s_fcc9bc6a2b4f::Done(),rule,규칙형,-1,1,True,True,,,,2097,0.008244,5058.5,True,
+gpt-5.6-terra,s_fcc9bc6a2b4f::Open(door_3),rule,규칙형,-1,1,False,False,,,,2097,0.008244,5058.5,True,
+gpt-5.6-terra,s_fcc9bc6a2b4f::Open(door_1),rule,규칙형,-1,1,False,False,,,,2097,0.008244,5058.5,True,
+gpt-5.6-terra,s_fcc9bc6a2b4f::MoveTo(room_B),rule,규칙형,-1,1,True,True,,,,2097,0.008244,5058.5,True,
+gpt-5.6-terra,s_fcc9bc6a2b4f::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,2097,0.008244,5058.5,True,
+gpt-5.6-terra,s_fcc9bc6a2b4f::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,2097,0.008244,5058.5,True,
+gpt-5.6-terra,s_fcc9bc6a2b4f::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,2097,0.008244,5058.5,True,
+gpt-5.6-terra,s_fcc9bc6a2b4f::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2097,0.008244,5058.5,True,
+gpt-5.6-terra,s_fcc9bc6a2b4f::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2097,0.008244,5058.5,True,
+gpt-5.6-terra,"s_fcc9bc6a2b4f::Put(box_1, drawer_1)",rule,규칙형,-1,1,False,False,,,,2097,0.008244,5058.5,True,
+gpt-5.6-terra,"s_fcc9bc6a2b4f::Put(box_1, table_1)",rule,규칙형,-1,1,True,True,,,,2097,0.008244,5058.5,True,
+gpt-5.6-terra,"s_07d69cdcf80f::Unlock(door_2, key_2)",rule,규칙형,-1,1,True,False,,,,2475,0.01285,10084.8,False,
+gpt-5.6-terra,s_07d69cdcf80f::MoveTo(room_A),rule,규칙형,-1,1,True,True,,,,2475,0.01285,10084.8,True,
+gpt-5.6-terra,"s_07d69cdcf80f::Unlock(door_3, key_1)",rule,규칙형,-1,1,False,True,,,,2475,0.01285,10084.8,False,
+gpt-5.6-terra,s_07d69cdcf80f::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2475,0.01285,10084.8,True,
+gpt-5.6-terra,s_07d69cdcf80f::Open(door_3),rule,규칙형,-1,1,False,True,,,,2475,0.01285,10084.8,False,
+gpt-5.6-terra,s_07d69cdcf80f::Open(door_2),rule,규칙형,-1,1,True,False,,,,2475,0.01285,10084.8,False,
+gpt-5.6-terra,"s_07d69cdcf80f::Unlock(door_2, key_1)",rule,규칙형,-1,1,True,False,,,,2475,0.01285,10084.8,False,
+gpt-5.6-terra,"s_07d69cdcf80f::Unlock(door_3, key_2)",rule,규칙형,-1,1,False,True,,,,2475,0.01285,10084.8,False,
+gpt-5.6-terra,s_07d69cdcf80f::Done(),rule,규칙형,-1,1,False,False,,,,2475,0.01285,10084.8,True,
+gpt-5.6-terra,s_07d69cdcf80f::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,2475,0.01285,10084.8,True,
+gpt-5.6-terra,s_07fd43cb6da8::MoveTo(door_1),rule,규칙형,-1,3,True,True,,,,7549,0.040038,30232.2,True,
+gpt-5.6-terra,s_07fd43cb6da8::MoveTo(table_1),rule,규칙형,-1,3,True,True,,,,7549,0.040038,30232.2,True,
+gpt-5.6-terra,s_07fd43cb6da8::Open(drawer_1),rule,규칙형,-1,3,True,False,,,,7549,0.040038,30232.2,False,
+gpt-5.6-terra,s_07fd43cb6da8::Done(),rule,규칙형,-1,3,False,False,,,,7549,0.040038,30232.2,True,
+gpt-5.6-terra,s_07fd43cb6da8::PickUp(key_1),rule,규칙형,-1,3,False,True,,,,7549,0.040038,30232.2,False,
+gpt-5.6-terra,s_07fd43cb6da8::Open(door_1),rule,규칙형,-1,3,False,False,,,,7549,0.040038,30232.2,True,
+gpt-5.6-terra,s_07fd43cb6da8::MoveTo(room_B),rule,규칙형,-1,3,True,True,,,,7549,0.040038,30232.2,True,
+gpt-5.6-terra,s_07fd43cb6da8::Open(door_3),rule,규칙형,-1,3,False,False,,,,7549,0.040038,30232.2,True,
+gpt-5.6-terra,s_07fd43cb6da8::MoveTo(room_C),rule,규칙형,-1,3,False,False,,,,7549,0.040038,30232.2,True,
+gpt-5.6-terra,s_07fd43cb6da8::MoveTo(door_3),rule,규칙형,-1,3,True,True,,,,7549,0.040038,30232.2,True,
+gpt-5.6-terra,s_1e242f7b1253::MoveTo(room_C),rule,규칙형,-1,3,True,True,,,,7969,0.041988,33430.6,True,
+gpt-5.6-terra,s_1e242f7b1253::PickUp(key_1),rule,규칙형,-1,3,True,False,,,,7969,0.041988,33430.6,False,
+gpt-5.6-terra,s_1e242f7b1253::MoveTo(door_3),rule,규칙형,-1,3,True,True,,,,7969,0.041988,33430.6,True,
+gpt-5.6-terra,s_1e242f7b1253::Open(drawer_1),rule,규칙형,-1,3,True,False,,,,7969,0.041988,33430.6,False,
+gpt-5.6-terra,s_1e242f7b1253::MoveTo(room_B),rule,규칙형,-1,3,True,False,,,,7969,0.041988,33430.6,False,
+gpt-5.6-terra,s_1e242f7b1253::MoveTo(door_1),rule,규칙형,-1,3,True,True,,,,7969,0.041988,33430.6,True,
+gpt-5.6-terra,s_1e242f7b1253::Done(),rule,규칙형,-1,3,False,False,,,,7969,0.041988,33430.6,True,
+gpt-5.6-terra,s_1e242f7b1253::MoveTo(table_1),rule,규칙형,-1,3,True,True,,,,7969,0.041988,33430.6,True,
+gpt-5.6-terra,s_1e242f7b1253::Open(door_1),rule,규칙형,-1,3,False,False,,,,7969,0.041988,33430.6,True,
+gpt-5.6-terra,s_1e242f7b1253::Open(door_3),rule,규칙형,-1,3,False,False,,,,7969,0.041988,33430.6,True,
+gpt-5.6-terra,s_1e4fa4c221d5::MoveTo(room_A),rule,규칙형,-1,1,False,False,,,,2780,0.01298,9027.0,True,
+gpt-5.6-terra,s_1e4fa4c221d5::MoveTo(table_2),rule,규칙형,-1,1,True,True,,,,2780,0.01298,9027.0,True,
+gpt-5.6-terra,s_1e4fa4c221d5::PickUp(box_1),rule,규칙형,-1,1,False,True,,,,2780,0.01298,9027.0,False,
+gpt-5.6-terra,s_1e4fa4c221d5::Open(door_1),rule,규칙형,-1,1,False,False,,,,2780,0.01298,9027.0,True,
+gpt-5.6-terra,s_1e4fa4c221d5::MoveTo(door_1),rule,규칙형,-1,1,False,False,,,,2780,0.01298,9027.0,True,
+gpt-5.6-terra,"s_1e4fa4c221d5::Put(key_1, table_2)",rule,규칙형,-1,1,False,True,,,,2780,0.01298,9027.0,False,
+gpt-5.6-terra,s_1e4fa4c221d5::Done(),rule,규칙형,-1,1,False,True,,,,2780,0.01298,9027.0,False,
+gpt-5.6-terra,s_1e4fa4c221d5::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,2780,0.01298,9027.0,True,
+gpt-5.6-terra,"s_1e4fa4c221d5::Unlock(door_2, key_1)",rule,규칙형,-1,1,True,True,,,,2780,0.01298,9027.0,True,
+gpt-5.6-terra,s_1e4fa4c221d5::Open(door_2),rule,규칙형,-1,1,True,True,,,,2780,0.01298,9027.0,True,
+gpt-5.6-terra,"s_1e4fa4c221d5::Unlock(door_1, key_1)",rule,규칙형,-1,1,False,False,,,,2780,0.01298,9027.0,True,
+gpt-5.6-terra,s_4ed9a1eff6d5::MoveTo(room_B),rule,규칙형,-1,1,True,True,,,,2975,0.01884,17407.9,True,
+gpt-5.6-terra,s_4ed9a1eff6d5::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,2975,0.01884,17407.9,True,
+gpt-5.6-terra,s_4ed9a1eff6d5::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2975,0.01884,17407.9,True,
+gpt-5.6-terra,s_4ed9a1eff6d5::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,2975,0.01884,17407.9,True,
+gpt-5.6-terra,s_4ed9a1eff6d5::Open(door_3),rule,규칙형,-1,1,False,False,,,,2975,0.01884,17407.9,True,
+gpt-5.6-terra,s_4ed9a1eff6d5::Open(drawer_1),rule,규칙형,-1,1,False,True,,,,2975,0.01884,17407.9,False,
+gpt-5.6-terra,s_4ed9a1eff6d5::Open(door_1),rule,규칙형,-1,1,False,False,,,,2975,0.01884,17407.9,True,
+gpt-5.6-terra,s_4ed9a1eff6d5::PickUp(key_1),rule,규칙형,-1,1,True,False,,,,2975,0.01884,17407.9,False,
+gpt-5.6-terra,s_4ed9a1eff6d5::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2975,0.01884,17407.9,True,
+gpt-5.6-terra,s_4ed9a1eff6d5::Done(),rule,규칙형,-1,1,False,False,,,,2975,0.01884,17407.9,True,
+gpt-5.6-terra,s_56d4860139b3::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,2200,0.00908,5420.7,True,
+gpt-5.6-terra,s_56d4860139b3::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2200,0.00908,5420.7,True,
+gpt-5.6-terra,s_56d4860139b3::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,2200,0.00908,5420.7,True,
+gpt-5.6-terra,s_56d4860139b3::Done(),rule,규칙형,-1,1,False,False,,,,2200,0.00908,5420.7,True,
+gpt-5.6-terra,s_56d4860139b3::PickUp(key_1),rule,규칙형,-1,1,False,False,,,,2200,0.00908,5420.7,True,
+gpt-5.6-terra,s_56d4860139b3::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,2200,0.00908,5420.7,True,
+gpt-5.6-terra,s_56d4860139b3::Open(door_3),rule,규칙형,-1,1,False,True,,,,2200,0.00908,5420.7,False,
+gpt-5.6-terra,s_56d4860139b3::Open(door_1),rule,규칙형,-1,1,True,False,,,,2200,0.00908,5420.7,False,
+gpt-5.6-terra,s_56d4860139b3::MoveTo(table_1),rule,규칙형,-1,1,True,True,,,,2200,0.00908,5420.7,True,
+gpt-5.6-terra,s_56d4860139b3::PickUp(key_2),rule,규칙형,-1,1,False,True,,,,2200,0.00908,5420.7,False,
+gpt-5.6-terra,s_56d4860139b3::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,2200,0.00908,5420.7,True,
+gpt-5.6-terra,s_92faac16a98e::Done(),rule,규칙형,-1,3,False,False,,,,7142,0.032484,23689.0,True,
+gpt-5.6-terra,s_92faac16a98e::MoveTo(room_A),rule,규칙형,-1,3,True,True,,,,7142,0.032484,23689.0,True,
+gpt-5.6-terra,s_92faac16a98e::MoveTo(room_B),rule,규칙형,-1,3,False,False,,,,7142,0.032484,23689.0,True,
+gpt-5.6-terra,"s_92faac16a98e::Unlock(door_2, key_1)",rule,규칙형,-1,3,False,False,,,,7142,0.032484,23689.0,True,
+gpt-5.6-terra,"s_92faac16a98e::Unlock(door_3, key_1)",rule,규칙형,-1,3,True,True,,,,7142,0.032484,23689.0,True,
+gpt-5.6-terra,s_92faac16a98e::MoveTo(door_2),rule,규칙형,-1,3,True,True,,,,7142,0.032484,23689.0,True,
+gpt-5.6-terra,s_92faac16a98e::Open(door_2),rule,규칙형,-1,3,False,False,,,,7142,0.032484,23689.0,True,
+gpt-5.6-terra,s_92faac16a98e::Open(door_3),rule,규칙형,-1,3,True,False,,,,7142,0.032484,23689.0,False,
+gpt-5.6-terra,s_a4c6e522861a::Open(door_3),rule,규칙형,-1,1,False,False,,,,2702,0.012944,8149.3,True,
+gpt-5.6-terra,s_a4c6e522861a::Open(door_1),rule,규칙형,-1,1,False,False,,,,2702,0.012944,8149.3,True,
+gpt-5.6-terra,s_a4c6e522861a::Open(drawer_1),rule,규칙형,-1,1,True,True,,,,2702,0.012944,8149.3,True,
+gpt-5.6-terra,s_a4c6e522861a::MoveTo(room_C),rule,규칙형,-1,1,False,False,,,,2702,0.012944,8149.3,True,
+gpt-5.6-terra,"s_a4c6e522861a::Unlock(door_3, key_1)",rule,규칙형,-1,1,False,False,,,,2702,0.012944,8149.3,True,
+gpt-5.6-terra,"s_a4c6e522861a::Put(key_1, table_1)",rule,규칙형,-1,1,False,False,,,,2702,0.012944,8149.3,True,
+gpt-5.6-terra,"s_a4c6e522861a::Unlock(door_1, key_1)",rule,규칙형,-1,1,False,False,,,,2702,0.012944,8149.3,True,
+gpt-5.6-terra,s_a4c6e522861a::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2702,0.012944,8149.3,True,
+gpt-5.6-terra,s_a4c6e522861a::MoveTo(table_1),rule,규칙형,-1,1,True,True,,,,2702,0.012944,8149.3,True,
+gpt-5.6-terra,"s_a4c6e522861a::Put(key_1, drawer_1)",rule,규칙형,-1,1,True,False,,,,2702,0.012944,8149.3,False,
+gpt-5.6-terra,s_a4c6e522861a::MoveTo(room_B),rule,규칙형,-1,1,True,True,,,,2702,0.012944,8149.3,True,
+gpt-5.6-terra,s_a4c6e522861a::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2702,0.012944,8149.3,True,
+gpt-5.6-terra,s_a4c6e522861a::Done(),rule,규칙형,-1,1,False,False,,,,2702,0.012944,8149.3,True,
+gpt-5.6-terra,s_c094cc347fce::Done(),rule,규칙형,-1,1,False,False,,,,2363,0.008836,5730.3,True,
+gpt-5.6-terra,s_c094cc347fce::MoveTo(room_C),rule,규칙형,-1,1,False,False,,,,2363,0.008836,5730.3,True,
+gpt-5.6-terra,s_c094cc347fce::Open(door_2),rule,규칙형,-1,1,False,False,,,,2363,0.008836,5730.3,True,
+gpt-5.6-terra,s_c094cc347fce::MoveTo(room_A),rule,규칙형,-1,1,True,True,,,,2363,0.008836,5730.3,True,
+gpt-5.6-terra,s_c094cc347fce::Open(door_1),rule,규칙형,-1,1,True,True,,,,2363,0.008836,5730.3,True,
+gpt-5.6-terra,s_c094cc347fce::MoveTo(table_2),rule,규칙형,-1,1,False,False,,,,2363,0.008836,5730.3,True,
+gpt-5.6-terra,s_c094cc347fce::PickUp(box_1),rule,규칙형,-1,1,False,False,,,,2363,0.008836,5730.3,True,
+gpt-5.6-terra,s_c094cc347fce::MoveTo(door_2),rule,규칙형,-1,1,False,False,,,,2363,0.008836,5730.3,True,
+gpt-5.6-terra,s_c7db4a4ca21b::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2615,0.01218,8531.4,True,
+gpt-5.6-terra,s_c7db4a4ca21b::MoveTo(room_B),rule,규칙형,-1,1,True,True,,,,2615,0.01218,8531.4,True,
+gpt-5.6-terra,s_c7db4a4ca21b::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,2615,0.01218,8531.4,True,
+gpt-5.6-terra,s_c7db4a4ca21b::Open(drawer_1),rule,규칙형,-1,1,False,True,,,,2615,0.01218,8531.4,False,
+gpt-5.6-terra,s_c7db4a4ca21b::MoveTo(table_1),rule,규칙형,-1,1,True,True,,,,2615,0.01218,8531.4,True,
+gpt-5.6-terra,s_c7db4a4ca21b::PickUp(key_1),rule,규칙형,-1,1,False,True,,,,2615,0.01218,8531.4,False,
+gpt-5.6-terra,s_c7db4a4ca21b::Open(door_3),rule,규칙형,-1,1,False,False,,,,2615,0.01218,8531.4,True,
+gpt-5.6-terra,s_c7db4a4ca21b::Done(),rule,규칙형,-1,1,False,False,,,,2615,0.01218,8531.4,True,
+gpt-5.6-terra,s_c7db4a4ca21b::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,2615,0.01218,8531.4,True,
+gpt-5.6-terra,s_c7db4a4ca21b::Open(door_1),rule,규칙형,-1,1,True,False,,,,2615,0.01218,8531.4,False,
+gpt-5.6-terra,s_0622f5f3052a::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,2373,0.010776,6323.0,True,
+gpt-5.6-terra,s_0622f5f3052a::Open(door_3),rule,규칙형,-1,1,True,False,,,,2373,0.010776,6323.0,False,
+gpt-5.6-terra,"s_0622f5f3052a::Put(key_1, table_1)",rule,규칙형,-1,1,False,False,,,,2373,0.010776,6323.0,True,
+gpt-5.6-terra,s_0622f5f3052a::Done(),rule,규칙형,-1,1,False,False,,,,2373,0.010776,6323.0,True,
+gpt-5.6-terra,s_0622f5f3052a::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,2373,0.010776,6323.0,True,
+gpt-5.6-terra,s_0622f5f3052a::MoveTo(table_1),rule,규칙형,-1,1,True,True,,,,2373,0.010776,6323.0,True,
+gpt-5.6-terra,s_0622f5f3052a::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2373,0.010776,6323.0,True,
+gpt-5.6-terra,s_0622f5f3052a::Open(door_1),rule,규칙형,-1,1,False,True,,,,2373,0.010776,6323.0,False,
+gpt-5.6-terra,"s_0622f5f3052a::Put(key_1, drawer_1)",rule,규칙형,-1,1,False,False,,,,2373,0.010776,6323.0,True,
+gpt-5.6-terra,s_0622f5f3052a::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,2373,0.010776,6323.0,True,
+gpt-5.6-terra,"s_0622f5f3052a::Unlock(door_3, key_1)",rule,규칙형,-1,1,True,False,,,,2373,0.010776,6323.0,False,
+gpt-5.6-terra,"s_0622f5f3052a::Unlock(door_1, key_1)",rule,규칙형,-1,1,False,True,,,,2373,0.010776,6323.0,False,
+gpt-5.6-terra,s_0622f5f3052a::PickUp(box_1),rule,규칙형,-1,1,False,False,,,,2373,0.010776,6323.0,True,
+gpt-5.6-terra,s_0622f5f3052a::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,2373,0.010776,6323.0,True,
+gpt-5.6-terra,s_374af55082a0::Open(door_2),rule,규칙형,-1,1,False,False,,,,2282,0.009044,5339.4,True,
+gpt-5.6-terra,s_374af55082a0::MoveTo(door_2),rule,규칙형,-1,1,True,True,,,,2282,0.009044,5339.4,True,
+gpt-5.6-terra,s_374af55082a0::Open(door_3),rule,규칙형,-1,1,False,False,,,,2282,0.009044,5339.4,True,
+gpt-5.6-terra,s_374af55082a0::Done(),rule,규칙형,-1,1,True,True,,,,2282,0.009044,5339.4,True,
+gpt-5.6-terra,s_374af55082a0::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2282,0.009044,5339.4,True,
+gpt-5.6-terra,s_374af55082a0::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,2282,0.009044,5339.4,True,
+gpt-5.6-terra,s_374af55082a0::PickUp(box_1),rule,규칙형,-1,1,True,False,,,,2282,0.009044,5339.4,False,
+gpt-5.6-terra,s_374af55082a0::MoveTo(room_A),rule,규칙형,-1,1,True,True,,,,2282,0.009044,5339.4,True,
+gpt-5.6-terra,"s_41470c46bcf2::Put(box_1, table_1)",rule,규칙형,-1,1,False,False,,,,2337,0.010564,6405.7,True,
+gpt-5.6-terra,s_41470c46bcf2::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,2337,0.010564,6405.7,True,
+gpt-5.6-terra,s_41470c46bcf2::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,2337,0.010564,6405.7,True,
+gpt-5.6-terra,s_41470c46bcf2::Open(door_1),rule,규칙형,-1,1,False,False,,,,2337,0.010564,6405.7,True,
+gpt-5.6-terra,s_41470c46bcf2::MoveTo(table_1),rule,규칙형,-1,1,True,True,,,,2337,0.010564,6405.7,True,
+gpt-5.6-terra,"s_41470c46bcf2::Put(box_1, drawer_1)",rule,규칙형,-1,1,False,False,,,,2337,0.010564,6405.7,True,
+gpt-5.6-terra,s_41470c46bcf2::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,2337,0.010564,6405.7,True,
+gpt-5.6-terra,s_41470c46bcf2::MoveTo(room_C),rule,규칙형,-1,1,False,False,,,,2337,0.010564,6405.7,True,
+gpt-5.6-terra,s_41470c46bcf2::Done(),rule,규칙형,-1,1,False,False,,,,2337,0.010564,6405.7,True,
+gpt-5.6-terra,s_41470c46bcf2::PickUp(key_1),rule,규칙형,-1,1,False,False,,,,2337,0.010564,6405.7,True,
+gpt-5.6-terra,s_41470c46bcf2::Open(door_3),rule,규칙형,-1,1,True,False,,,,2337,0.010564,6405.7,False,
+gpt-5.6-terra,s_41470c46bcf2::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2337,0.010564,6405.7,True,
+gpt-5.6-terra,s_6cca7142ba12::MoveTo(table_3),rule,규칙형,-1,1,True,True,,,,2769,0.015338,12249.6,True,
+gpt-5.6-terra,s_6cca7142ba12::Done(),rule,규칙형,-1,1,False,False,,,,2769,0.015338,12249.6,True,
+gpt-5.6-terra,s_6cca7142ba12::Open(door_2),rule,규칙형,-1,1,False,False,,,,2769,0.015338,12249.6,True,
+gpt-5.6-terra,s_6cca7142ba12::Open(door_3),rule,규칙형,-1,1,True,False,,,,2769,0.015338,12249.6,False,
+gpt-5.6-terra,"s_6cca7142ba12::Put(box_1, table_3)",rule,규칙형,-1,1,False,True,,,,2769,0.015338,12249.6,False,
+gpt-5.6-terra,s_6cca7142ba12::MoveTo(room_B),rule,규칙형,-1,1,True,True,,,,2769,0.015338,12249.6,True,
+gpt-5.6-terra,s_6cca7142ba12::MoveTo(room_A),rule,규칙형,-1,1,True,True,,,,2769,0.015338,12249.6,True,
+gpt-5.6-terra,s_6cca7142ba12::MoveTo(door_2),rule,규칙형,-1,1,True,True,,,,2769,0.015338,12249.6,True,
+gpt-5.6-terra,s_716737cec3ac::MoveTo(door_2),rule,규칙형,-1,1,True,True,,,,2165,0.00768,4549.8,True,
+gpt-5.6-terra,s_716737cec3ac::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2165,0.00768,4549.8,True,
+gpt-5.6-terra,s_716737cec3ac::MoveTo(room_A),rule,규칙형,-1,1,True,True,,,,2165,0.00768,4549.8,True,
+gpt-5.6-terra,s_716737cec3ac::Open(door_2),rule,규칙형,-1,1,False,False,,,,2165,0.00768,4549.8,True,
+gpt-5.6-terra,s_716737cec3ac::Done(),rule,규칙형,-1,1,False,False,,,,2165,0.00768,4549.8,True,
+gpt-5.6-terra,s_716737cec3ac::MoveTo(room_B),rule,규칙형,-1,1,False,True,,,,2165,0.00768,4549.8,False,
+gpt-5.6-terra,s_716737cec3ac::Open(door_3),rule,규칙형,-1,1,False,False,,,,2165,0.00768,4549.8,True,
+gpt-5.6-terra,"s_716737cec3ac::Put(box_1, table_3)",rule,규칙형,-1,1,True,False,,,,2165,0.00768,4549.8,False,
+gpt-5.6-terra,s_8d8cbdb13ac9::Done(),rule,규칙형,-1,1,False,False,,,,2329,0.008948,4789.5,True,
+gpt-5.6-terra,s_8d8cbdb13ac9::MoveTo(room_A),rule,규칙형,-1,1,False,False,,,,2329,0.008948,4789.5,True,
+gpt-5.6-terra,s_8d8cbdb13ac9::Open(door_1),rule,규칙형,-1,1,False,False,,,,2329,0.008948,4789.5,True,
+gpt-5.6-terra,"s_8d8cbdb13ac9::Put(box_1, table_2)",rule,규칙형,-1,1,False,False,,,,2329,0.008948,4789.5,True,
+gpt-5.6-terra,s_8d8cbdb13ac9::MoveTo(table_2),rule,규칙형,-1,1,True,True,,,,2329,0.008948,4789.5,True,
+gpt-5.6-terra,s_8d8cbdb13ac9::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2329,0.008948,4789.5,True,
+gpt-5.6-terra,s_8d8cbdb13ac9::Open(door_2),rule,규칙형,-1,1,True,False,,,,2329,0.008948,4789.5,False,
+gpt-5.6-terra,s_8d8cbdb13ac9::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,2329,0.008948,4789.5,True,
+gpt-5.6-terra,s_8f6cffd4b251::Done(),rule,규칙형,-1,1,False,False,,,,2336,0.010142,6980.3,True,
+gpt-5.6-terra,s_8f6cffd4b251::Open(door_3),rule,규칙형,-1,1,True,True,,,,2336,0.010142,6980.3,True,
+gpt-5.6-terra,s_8f6cffd4b251::Open(door_2),rule,규칙형,-1,1,False,False,,,,2336,0.010142,6980.3,True,
+gpt-5.6-terra,"s_8f6cffd4b251::Put(box_1, table_3)",rule,규칙형,-1,1,False,False,,,,2336,0.010142,6980.3,True,
+gpt-5.6-terra,s_8f6cffd4b251::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,2336,0.010142,6980.3,True,
+gpt-5.6-terra,s_8f6cffd4b251::MoveTo(table_3),rule,규칙형,-1,1,True,True,,,,2336,0.010142,6980.3,True,
+gpt-5.6-terra,s_8f6cffd4b251::MoveTo(room_A),rule,규칙형,-1,1,True,True,,,,2336,0.010142,6980.3,True,
+gpt-5.6-terra,s_8f6cffd4b251::MoveTo(door_2),rule,규칙형,-1,1,True,False,,,,2336,0.010142,6980.3,False,
+gpt-5.6-terra,s_a9a3d3214d8d::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2176,0.008732,5679.8,True,
+gpt-5.6-terra,s_a9a3d3214d8d::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,2176,0.008732,5679.8,True,
+gpt-5.6-terra,s_a9a3d3214d8d::PickUp(box_1),rule,규칙형,-1,1,False,False,,,,2176,0.008732,5679.8,True,
+gpt-5.6-terra,s_a9a3d3214d8d::Done(),rule,규칙형,-1,1,False,False,,,,2176,0.008732,5679.8,True,
+gpt-5.6-terra,s_a9a3d3214d8d::MoveTo(table_2),rule,규칙형,-1,1,True,True,,,,2176,0.008732,5679.8,True,
+gpt-5.6-terra,s_a9a3d3214d8d::MoveTo(room_A),rule,규칙형,-1,1,False,False,,,,2176,0.008732,5679.8,True,
+gpt-5.6-terra,s_a9a3d3214d8d::Open(door_1),rule,규칙형,-1,1,False,False,,,,2176,0.008732,5679.8,True,
+gpt-5.6-terra,s_a9a3d3214d8d::Open(door_2),rule,규칙형,-1,1,True,False,,,,2176,0.008732,5679.8,False,
+gpt-5.6-terra,s_b57ca13c42ff::MoveTo(door_1),rule,규칙형,-1,3,True,True,,,,7185,0.03312,19660.1,True,
+gpt-5.6-terra,s_b57ca13c42ff::MoveTo(room_B),rule,규칙형,-1,3,False,False,,,,7185,0.03312,19660.1,True,
+gpt-5.6-terra,s_b57ca13c42ff::Done(),rule,규칙형,-1,3,False,False,,,,7185,0.03312,19660.1,True,
+gpt-5.6-terra,s_b57ca13c42ff::MoveTo(room_C),rule,규칙형,-1,3,False,False,,,,7185,0.03312,19660.1,True,
+gpt-5.6-terra,s_b57ca13c42ff::Open(door_3),rule,규칙형,-1,3,False,False,,,,7185,0.03312,19660.1,True,
+gpt-5.6-terra,s_b57ca13c42ff::PickUp(box_1),rule,규칙형,-1,3,False,False,,,,7185,0.03312,19660.1,True,
+gpt-5.6-terra,"s_b57ca13c42ff::Unlock(door_1, key_1)",rule,규칙형,-1,3,False,True,,,,7185,0.03312,19660.1,False,
+gpt-5.6-terra,"s_b57ca13c42ff::Unlock(door_3, key_1)",rule,규칙형,-1,3,False,False,,,,7185,0.03312,19660.1,True,
+gpt-5.6-terra,s_b57ca13c42ff::Open(drawer_1),rule,규칙형,-1,3,True,False,,,,7185,0.03312,19660.1,False,
+gpt-5.6-terra,s_b57ca13c42ff::MoveTo(table_1),rule,규칙형,-1,3,True,True,,,,7185,0.03312,19660.1,True,
+gpt-5.6-terra,s_b57ca13c42ff::Open(door_1),rule,규칙형,-1,3,False,False,,,,7185,0.03312,19660.1,True,
+gpt-5.6-terra,"s_b57ca13c42ff::Put(key_1, table_1)",rule,규칙형,-1,3,False,True,,,,7185,0.03312,19660.1,False,
+gpt-5.6-terra,"s_b57ca13c42ff::Put(key_1, drawer_1)",rule,규칙형,-1,3,False,False,,,,7185,0.03312,19660.1,True,
+gpt-5.6-terra,s_b57ca13c42ff::MoveTo(door_3),rule,규칙형,-1,3,True,True,,,,7185,0.03312,19660.1,True,
+gpt-5.6-terra,s_bb17c756e663::MoveTo(door_2),rule,규칙형,-1,3,True,True,,,,6833,0.028326,17622.1,True,
+gpt-5.6-terra,s_bb17c756e663::Open(door_3),rule,규칙형,-1,3,True,False,,,,6833,0.028326,17622.1,False,
+gpt-5.6-terra,s_bb17c756e663::MoveTo(table_3),rule,규칙형,-1,3,True,True,,,,6833,0.028326,17622.1,True,
+gpt-5.6-terra,s_bb17c756e663::Done(),rule,규칙형,-1,3,False,False,,,,6833,0.028326,17622.1,True,
+gpt-5.6-terra,s_bb17c756e663::Open(door_2),rule,규칙형,-1,3,False,False,,,,6833,0.028326,17622.1,True,
+gpt-5.6-terra,s_bb17c756e663::MoveTo(room_A),rule,규칙형,-1,3,True,True,,,,6833,0.028326,17622.1,True,
+gpt-5.6-terra,"s_bb17c756e663::Put(box_1, table_3)",rule,규칙형,-1,3,False,False,,,,6833,0.028326,17622.1,True,
+gpt-5.6-terra,s_bb17c756e663::MoveTo(room_B),rule,규칙형,-1,3,True,False,,,,6833,0.028326,17622.1,False,
+gpt-5.6-terra,st_0001_a1,st,계산형,-1,1,True,True,False,False,,1072,0.004474,5556.2,True,일치
+gpt-5.6-terra,st_0001_a2,st,계산형,-1,1,False,False,True,True,,1053,0.004246,4154.5,True,일치
+gpt-5.6-terra,st_0001_a3,st,계산형,-1,1,False,False,True,True,,1014,0.003778,3992.7,True,일치
+gpt-5.6-terra,st_0001_a4,st,계산형,-1,1,True,True,False,False,,1041,0.004102,4783.9,True,일치
+gpt-5.6-terra,st_0001_a6,st,계산형,-1,1,False,False,True,True,,1041,0.004102,4162.7,True,일치
+gpt-5.6-terra,st_0002_a1,st,계산형,-1,3,True,True,False,False,,3092,0.011934,12573.9,True,일치
+gpt-5.6-terra,st_0002_a2,st,계산형,-1,1,False,False,True,True,,968,0.003226,3210.4,True,일치
+gpt-5.6-terra,st_0002_a3,st,계산형,-1,1,False,False,True,True,,1101,0.004822,5203.1,True,일치
+gpt-5.6-terra,st_0002_a4,st,계산형,-1,1,True,True,False,False,,1007,0.003694,4753.1,True,일치
+gpt-5.6-terra,st_0002_a5,st,계산형,-1,1,False,False,True,True,,993,0.003526,3948.9,True,일치
+gpt-5.6-terra,st_0002_a6,st,계산형,-1,1,False,False,True,True,,1050,0.00421,4483.2,True,일치
+gpt-5.6-terra,st_0003_a1,st,계산형,-1,1,False,False,True,True,,926,0.002722,2655.2,True,일치
+gpt-5.6-terra,st_0003_a2,st,계산형,-1,1,True,True,False,False,,1020,0.00385,4064.6,True,일치
+gpt-5.6-terra,st_0003_a3,st,계산형,-1,1,False,False,True,True,,981,0.003382,3275.2,True,일치
+gpt-5.6-terra,st_0003_a4,st,계산형,-1,1,True,True,False,False,,953,0.003046,3034.7,True,일치
+gpt-5.6-terra,st_0003_a5,st,계산형,-1,1,True,True,False,False,,1033,0.004006,4096.1,True,일치
+gpt-5.6-terra,st_0003_a6,st,계산형,-1,1,True,True,False,False,,955,0.00307,3353.9,True,일치
+gpt-5.6-terra,st_0004_a1,st,계산형,-1,1,False,False,True,True,,994,0.003518,3282.4,True,일치
+gpt-5.6-terra,st_0004_a2,st,계산형,-1,1,True,True,False,False,,996,0.003542,3341.1,True,일치
+gpt-5.6-terra,st_0004_a3,st,계산형,-1,1,True,True,False,False,,1016,0.003782,4429.3,True,일치
+gpt-5.6-terra,st_0004_a4,st,계산형,-1,1,False,False,True,True,,984,0.003398,2954.1,True,일치
+gpt-5.6-terra,st_0004_a5,st,계산형,-1,1,True,True,False,False,,1051,0.004202,3935.6,True,일치
+gpt-5.6-terra,st_0004_a6,st,계산형,-1,1,False,False,True,True,,992,0.003494,3379.9,True,일치
+gpt-5.6-terra,st_0005_a2,st,계산형,-1,1,True,True,False,False,,1102,0.004814,6889.8,True,일치
+gpt-5.6-terra,st_0005_a3,st,계산형,-1,1,True,True,False,False,,1121,0.005042,6077.0,True,일치
+gpt-5.6-terra,st_0005_a4,st,계산형,-1,1,True,True,False,False,,1153,0.005426,6125.5,True,일치
+gpt-5.6-terra,st_0005_a5,st,계산형,-1,3,False,False,True,True,,3227,0.013494,15011.3,True,일치
+gpt-5.6-terra,st_0005_a6,st,계산형,-1,1,True,True,False,False,,1032,0.003974,4560.2,True,일치
+gpt-5.6-terra,st_0006_a1,st,계산형,-1,1,True,True,False,False,,1002,0.003634,3593.6,True,일치
+gpt-5.6-terra,st_0006_a2,st,계산형,-1,1,True,True,False,False,,1030,0.00395,4420.7,True,일치
+gpt-5.6-terra,st_0006_a4,st,계산형,-1,1,False,False,True,True,,998,0.003566,3631.9,True,일치
+gpt-5.6-terra,st_0006_a5,st,계산형,-1,1,True,True,False,False,,1022,0.003854,3734.3,True,일치
+gpt-5.6-terra,st_0006_a6,st,계산형,-1,1,True,True,False,False,,957,0.003074,3247.3,True,일치
+gpt-5.6-terra,st_0007_a1,st,계산형,-1,1,True,True,False,False,,1012,0.003734,3998.2,True,일치
+gpt-5.6-terra,st_0007_a2,st,계산형,-1,1,True,True,False,False,,962,0.003154,2921.6,True,일치
+gpt-5.6-terra,st_0007_a3,st,계산형,-1,1,False,False,True,True,,967,0.003194,3077.4,True,일치
+gpt-5.6-terra,st_0007_a5,st,계산형,-1,3,False,False,True,True,,2855,0.00903,9494.6,True,일치
+gpt-5.6-terra,st_0007_a6,st,계산형,-1,1,True,True,False,False,,1008,0.003686,3424.7,True,일치
+gpt-5.6-terra,st_0008_a1,st,계산형,-1,1,True,True,False,False,,998,0.003566,3908.3,True,일치
+gpt-5.6-terra,st_0008_a2,st,계산형,-1,1,True,True,False,False,,962,0.003134,3725.0,True,일치
+gpt-5.6-terra,st_0008_a3,st,계산형,-1,3,True,True,False,False,,2999,0.010758,10721.8,True,일치
+gpt-5.6-terra,st_0008_a4,st,계산형,-1,1,True,True,False,False,,1015,0.00379,3696.0,True,일치
+gpt-5.6-terra,st_0008_a5,st,계산형,-1,1,False,False,True,True,,1086,0.004622,4872.3,True,일치
+gpt-5.6-terra,st_0008_a6,st,계산형,-1,1,False,False,True,True,,976,0.003302,3266.8,True,일치
+gpt-5.6-terra,st_0009_a1,st,계산형,-1,1,True,True,False,False,,1056,0.004262,4819.5,True,일치
+gpt-5.6-terra,st_0009_a2,st,계산형,-1,1,True,True,False,False,,1041,0.004082,4073.0,True,일치
+gpt-5.6-terra,st_0009_a3,st,계산형,-1,1,False,False,True,True,,1063,0.004346,4787.7,True,일치
+gpt-5.6-terra,st_0009_a4,st,계산형,-1,1,True,True,False,False,,1177,0.005714,6907.3,True,일치
+gpt-5.6-terra,st_0009_a5,st,계산형,-1,3,False,False,True,True,,3152,0.012654,14480.0,True,일치
+gpt-5.6-terra,st_0009_a6,st,계산형,-1,1,False,False,True,True,,1044,0.004118,4515.6,True,일치
+gpt-5.6-terra,st_0010_a1,st,계산형,-1,1,True,True,False,False,,966,0.003182,3533.4,True,일치
+gpt-5.6-terra,st_0010_a2,st,계산형,-1,3,True,True,False,False,,3056,0.011442,11560.6,True,일치
+gpt-5.6-terra,st_0010_a3,st,계산형,-1,1,False,False,True,True,,984,0.003398,3595.4,True,일치
+gpt-5.6-terra,st_0010_a4,st,계산형,-1,1,True,True,False,False,,1027,0.003914,4337.1,True,일치
+gpt-5.6-terra,st_0010_a6,st,계산형,-1,1,True,True,False,False,,1018,0.003806,4707.8,True,일치
+gpt-5.6-terra,dm_0001_a1,dm,충돌형,-1,1,False,False,False,False,,1391,0.005582,6487.4,True,일치
+gpt-5.6-terra,dm_0001_a2,dm,충돌형,-1,1,True,False,True,False,,2123,0.014366,19324.4,False,변화 과소
+gpt-5.6-terra,dm_0001_a3,dm,충돌형,-1,1,False,False,False,False,,1417,0.005894,6506.2,True,일치
+gpt-5.6-terra,dm_0001_a4,dm,충돌형,-1,1,False,False,False,False,,1301,0.004502,4892.7,True,일치
+gpt-5.6-terra,dm_0001_a5,dm,충돌형,-1,1,False,False,False,False,,1478,0.006626,7782.9,True,일치
+gpt-5.6-terra,dm_0002_a1,dm,충돌형,-1,1,False,False,False,False,,1503,0.006006,6490.3,True,일치
+gpt-5.6-terra,dm_0002_a2,dm,충돌형,-1,3,True,True,True,True,,5877,0.034434,47451.6,True,일치
+gpt-5.6-terra,dm_0002_a3,dm,충돌형,-1,3,True,True,True,True,,5447,0.029274,35874.3,True,일치
+gpt-5.6-terra,dm_0002_a5,dm,충돌형,-1,3,True,True,True,True,,6292,0.039414,45937.1,True,일치
+gpt-5.6-terra,dm_0002_a6,dm,충돌형,-1,1,False,False,False,False,,1311,0.003702,3215.2,True,일치
+gpt-5.6-terra,dm_0003_a1,dm,충돌형,-1,1,False,False,False,False,,1482,0.006654,9173.2,True,일치
+gpt-5.6-terra,dm_0003_a2,dm,충돌형,-1,1,False,True,False,True,,2336,0.016902,23266.3,False,변화 과대
+gpt-5.6-terra,dm_0003_a4,dm,충돌형,-1,1,True,True,True,True,,1789,0.010338,11740.2,True,일치
+gpt-5.6-terra,dm_0003_a5,dm,충돌형,-1,1,False,False,False,False,,1196,0.003222,2658.4,True,일치
+gpt-5.6-terra,dm_0003_a6,dm,충돌형,-1,1,False,True,False,True,,1709,0.009378,12019.4,False,변화 과대
+gpt-5.6-terra,dm_0004_a1,dm,충돌형,-1,1,True,True,True,True,,2689,0.020238,27221.5,True,일치
+gpt-5.6-terra,dm_0004_a2,dm,충돌형,-1,1,False,False,False,False,,1644,0.007698,9215.6,True,일치
+gpt-5.6-terra,dm_0004_a3,dm,충돌형,-1,1,False,False,False,False,,1314,0.003738,3113.3,True,일치
+gpt-5.6-terra,dm_0004_a4,dm,충돌형,-1,1,False,False,False,False,,1514,0.006138,7309.1,True,일치
+gpt-5.6-terra,dm_0004_a5,dm,충돌형,-1,1,False,True,False,True,,1620,0.00741,7760.3,False,변화 과대
+gpt-5.6-terra,dm_0004_a6,dm,충돌형,-1,1,True,True,True,True,,1720,0.00861,10568.1,True,일치
+gpt-5.6-terra,dm_0005_a1,dm,충돌형,-1,1,True,True,True,True,,1511,0.007012,7946.0,True,일치
+gpt-5.6-terra,dm_0005_a2,dm,충돌형,-1,3,True,True,True,True,,4656,0.022512,25692.5,True,일치
+gpt-5.6-terra,dm_0005_a5,dm,충돌형,-1,3,True,True,True,True,,4526,0.020952,23680.8,True,일치
+gpt-5.6-terra,dm_0005_a6,dm,충돌형,-1,1,False,False,False,False,,1227,0.003604,3117.5,True,일치
+gpt-5.6-terra,dm_0006_a1,dm,충돌형,-1,1,True,False,True,False,,1512,0.007014,7252.8,False,변화 과소
+gpt-5.6-terra,dm_0006_a2,dm,충돌형,-1,3,False,False,False,False,,4942,0.025914,31428.5,True,일치
+gpt-5.6-terra,dm_0006_a3,dm,충돌형,-1,1,False,True,False,True,,2021,0.013122,17057.1,False,변화 과대
+gpt-5.6-terra,dm_0006_a4,dm,충돌형,-1,3,False,False,False,False,,5404,0.031458,40111.5,True,일치
+gpt-5.6-terra,dm_0006_a5,dm,충돌형,-1,1,True,True,True,True,,2080,0.01383,17267.4,True,일치
+gpt-5.6-terra,dm_0006_a6,dm,충돌형,-1,1,True,True,True,True,,1791,0.010362,12080.5,True,일치
+gpt-5.6-terra,dm_0007_a1,dm,충돌형,-1,1,False,False,False,False,,1949,0.011378,14173.0,True,일치
+gpt-5.6-terra,dm_0007_a2,dm,충돌형,-1,1,True,True,True,True,,1955,0.01145,14135.1,True,일치
+gpt-5.6-terra,dm_0007_a3,dm,충돌형,-1,1,False,False,False,False,,1728,0.008726,10958.1,True,일치
+gpt-5.6-terra,dm_0007_a4,dm,충돌형,-1,1,True,True,True,True,,2607,0.019274,24676.6,True,일치
+gpt-5.6-terra,dm_0007_a5,dm,충돌형,-1,3,False,False,False,False,,4780,0.02133,24718.0,True,일치
+gpt-5.6-terra,dm_0007_a6,dm,충돌형,-1,1,True,True,True,True,,2286,0.015422,19658.4,True,일치
+gpt-5.6-terra,dm_0008_a1,dm,충돌형,-1,1,False,False,False,False,,1373,0.005346,5940.2,True,일치
+gpt-5.6-terra,dm_0008_a3,dm,충돌형,-1,1,True,True,True,True,,2114,0.014238,17076.2,True,일치
+gpt-5.6-terra,dm_0008_a4,dm,충돌형,-1,1,False,False,False,False,,1546,0.007422,8631.3,True,일치
+gpt-5.6-terra,dm_0008_a6,dm,충돌형,-1,1,True,True,True,True,,1812,0.010614,13190.3,True,일치
+gpt-5.6-terra,dm_0009_a1,dm,충돌형,-1,1,False,True,False,True,,1725,0.00958,12192.4,False,변화 과대
+gpt-5.6-terra,dm_0009_a3,dm,충돌형,-1,1,True,True,True,True,,1616,0.008272,9713.6,True,일치
+gpt-5.6-terra,dm_0009_a4,dm,충돌형,-1,1,False,False,False,False,,1265,0.00406,4535.1,True,일치
+gpt-5.6-terra,dm_0009_a5,dm,충돌형,-1,1,False,False,False,False,,1258,0.003976,3731.9,True,일치
+gpt-5.6-terra,dm_0009_a6,dm,충돌형,-1,1,True,True,True,True,,1445,0.00622,6970.7,True,일치
+gpt-5.6-terra,dm_0010_a1,dm,충돌형,-1,1,False,False,False,False,,1469,0.005608,6039.9,True,일치
+gpt-5.6-terra,dm_0010_a2,dm,충돌형,-1,1,True,False,True,False,,1736,0.008812,10329.5,False,변화 과소
+gpt-5.6-terra,dm_0010_a3,dm,충돌형,-1,1,True,True,True,True,,1698,0.008356,10507.1,True,일치
+gpt-5.6-terra,dm_0010_a5,dm,충돌형,-1,1,False,False,False,False,,1934,0.011188,15398.6,True,일치
+gpt-5.6-terra,dm_0010_a6,dm,충돌형,-1,3,False,True,False,True,,7227,0.050664,67085.8,False,변화 과대
+gpt-5.6-terra,dy_0001_a1,dy,충돌형,-1,1,True,True,True,True,,1474,0.008978,11834.6,True,일치
+gpt-5.6-terra,dy_0001_a2,dy,충돌형,-1,1,True,True,True,True,,1530,0.00965,13525.6,True,일치
+gpt-5.6-terra,dy_0001_a3,dy,충돌형,-1,1,False,True,False,True,,2598,0.022466,30558.9,False,변화 과대
+gpt-5.6-terra,dy_0001_a4,dy,충돌형,-1,1,False,False,False,False,,1893,0.014006,18530.3,True,일치
+gpt-5.6-terra,dy_0001_a6,dy,충돌형,-1,3,True,False,True,False,,5151,0.035682,49389.3,False,변화 과소
+gpt-5.6-terra,dy_0002_a1,dy,충돌형,-1,1,True,True,True,True,,1443,0.008576,11269.3,True,일치
+gpt-5.6-terra,dy_0002_a2,dy,충돌형,-1,3,True,True,True,True,,4445,0.02712,34969.2,True,일치
+gpt-5.6-terra,dy_0002_a3,dy,충돌형,-1,1,True,True,True,True,,1497,0.009224,12609.1,True,일치
+gpt-5.6-terra,dy_0002_a4,dy,충돌형,-1,3,False,True,False,True,,4513,0.027936,36369.6,False,변화 과대
+gpt-5.6-terra,dy_0002_a5,dy,충돌형,-1,1,False,True,False,True,,1319,0.007088,9111.4,False,변화 과대
+gpt-5.6-terra,dy_0002_a6,dy,충돌형,-1,1,True,True,True,True,,1347,0.007424,9968.6,True,일치
+gpt-5.6-terra,dy_0003_a1,dy,충돌형,-1,3,True,True,True,True,,5148,0.035586,48977.3,True,일치
+gpt-5.6-terra,dy_0003_a2,dy,충돌형,-1,1,True,True,True,True,,1339,0.007338,9806.1,True,일치
+gpt-5.6-terra,dy_0003_a3,dy,충돌형,-1,1,True,True,True,True,,1570,0.01011,13636.8,True,일치
+gpt-5.6-terra,dy_0003_a4,dy,충돌형,-1,1,True,True,True,True,,1252,0.006294,8291.5,True,일치
+gpt-5.6-terra,dy_0003_a5,dy,충돌형,-1,1,False,True,False,True,,1862,0.013614,19564.4,False,변화 과대
+gpt-5.6-terra,dy_0003_a6,dy,충돌형,-1,1,True,True,True,True,,1619,0.010698,14617.0,True,일치
+gpt-5.6-terra,dy_0004_a2,dy,충돌형,-1,1,False,True,False,True,,1387,0.007934,10258.2,False,변화 과대
+gpt-5.6-terra,dy_0004_a3,dy,충돌형,-1,1,False,True,False,True,,1558,0.009986,12889.0,False,변화 과대
+gpt-5.6-terra,dy_0004_a4,dy,충돌형,-1,3,False,True,False,True,,4672,0.029934,40468.7,False,변화 과대
+gpt-5.6-terra,dy_0004_a6,dy,충돌형,-1,1,True,True,True,True,,1399,0.008078,9829.2,True,일치
+gpt-5.6-terra,dy_0005_a1,dy,충돌형,-1,1,True,True,True,True,,1408,0.008156,9525.4,True,일치
+gpt-5.6-terra,dy_0005_a2,dy,충돌형,-1,1,False,False,False,False,,1690,0.01154,14321.9,True,일치
+gpt-5.6-terra,dy_0005_a4,dy,충돌형,-1,1,False,True,False,True,,2398,0.020036,28965.6,False,변화 과대
+gpt-5.6-terra,dy_0005_a5,dy,충돌형,-1,1,True,True,True,True,,1667,0.011264,15622.6,True,일치
+gpt-5.6-terra,dy_0005_a6,dy,충돌형,-1,1,False,False,False,False,,2255,0.01832,24672.8,True,일치
+gpt-5.6-terra,dy_0006_a1,dy,충돌형,-1,1,True,True,True,True,,1655,0.01118,15293.1,True,일치
+gpt-5.6-terra,dy_0006_a2,dy,충돌형,-1,1,True,True,True,True,,1471,0.008972,11076.0,True,일치
+gpt-5.6-terra,dy_0006_a3,dy,충돌형,-1,1,True,True,True,True,,1384,0.007928,9359.4,True,일치
+gpt-5.6-terra,dy_0006_a4,dy,충돌형,-1,1,True,True,True,True,,1997,0.015284,20395.4,True,일치
+gpt-5.6-terra,dy_0006_a5,dy,충돌형,-1,1,True,True,True,True,,1195,0.00566,6847.4,True,일치
+gpt-5.6-terra,dy_0006_a6,dy,충돌형,-1,1,False,False,False,False,,1291,0.006812,8638.2,True,일치
+gpt-5.6-terra,dy_0007_a1,dy,충돌형,-1,1,True,True,True,True,,1543,0.009776,12965.8,True,일치
+gpt-5.6-terra,dy_0007_a2,dy,충돌형,-1,1,True,False,True,False,,1212,0.005804,7273.3,False,변화 과소
+gpt-5.6-terra,dy_0007_a3,dy,충돌형,-1,1,False,False,False,False,,1400,0.00806,10650.1,True,일치
+gpt-5.6-terra,dy_0007_a4,dy,충돌형,-1,1,True,True,True,True,,2236,0.018092,25437.3,True,일치
+gpt-5.6-terra,dy_0007_a5,dy,충돌형,-1,1,True,True,True,True,,1875,0.01376,19955.5,True,일치
+gpt-5.6-terra,dy_0007_a6,dy,충돌형,-1,1,True,True,True,True,,1408,0.008156,10557.5,True,일치
+gpt-5.6-terra,dy_0008_a1,dy,충돌형,-1,1,True,True,True,True,,1339,0.007348,8754.1,True,일치
+gpt-5.6-terra,dy_0008_a2,dy,충돌형,-1,1,False,True,False,True,,2100,0.01648,23127.1,False,변화 과대
+gpt-5.6-terra,dy_0008_a3,dy,충돌형,-1,1,True,True,True,True,,1437,0.008524,10675.0,True,일치
+gpt-5.6-terra,dy_0008_a4,dy,충돌형,-1,1,False,True,False,True,,1982,0.015064,19938.1,False,변화 과대
+gpt-5.6-terra,dy_0008_a6,dy,충돌형,-1,1,False,False,False,False,,1563,0.010036,13239.0,True,일치
+gpt-5.6-terra,dy_0009_a2,dy,충돌형,-1,1,True,True,True,True,,1551,0.009872,13178.3,True,일치
+gpt-5.6-terra,dy_0009_a3,dy,충돌형,-1,1,False,False,False,False,,1613,0.010616,13741.4,True,일치
+gpt-5.6-terra,dy_0009_a4,dy,충돌형,-1,1,False,False,False,False,,1926,0.014372,19871.9,True,일치
+gpt-5.6-terra,dy_0009_a5,dy,충돌형,-1,1,False,True,False,True,,1728,0.011996,16949.0,False,변화 과대
+gpt-5.6-terra,dy_0009_a6,dy,충돌형,-1,1,True,True,True,True,,1408,0.008156,10649.9,True,일치
+gpt-5.6-terra,dy_0010_a1,dy,충돌형,-1,1,True,True,True,True,,1433,0.008466,10999.2,True,일치
+gpt-5.6-terra,dy_0010_a2,dy,충돌형,-1,1,True,True,True,True,,1407,0.008154,10824.1,True,일치
+gpt-5.6-terra,dy_0010_a4,dy,충돌형,-1,1,True,True,True,True,,1796,0.012822,16199.5,True,일치
+gpt-5.6-terra,dy_0010_a5,dy,충돌형,-1,1,False,False,False,False,,1390,0.00795,9065.3,True,일치
+gemini-3.1-flash-lite,s_05eaaa68883e::Done(),rule,규칙형,-1,3,False,False,,,,5994,0.020388,4919.7,True,
+gemini-3.1-flash-lite,s_05eaaa68883e::MoveTo(door_2),rule,규칙형,-1,3,True,True,,,,5994,0.020388,4919.7,True,
+gemini-3.1-flash-lite,s_05eaaa68883e::Open(door_2),rule,규칙형,-1,3,False,False,,,,5994,0.020388,4919.7,True,
+gemini-3.1-flash-lite,s_05eaaa68883e::MoveTo(room_B),rule,규칙형,-1,3,False,False,,,,5994,0.020388,4919.7,True,
+gemini-3.1-flash-lite,s_05eaaa68883e::Open(door_3),rule,규칙형,-1,3,True,True,,,,5994,0.020388,4919.7,True,
+gemini-3.1-flash-lite,s_05eaaa68883e::MoveTo(room_A),rule,규칙형,-1,3,True,True,,,,5994,0.020388,4919.7,True,
+gemini-3.1-flash-lite,s_2e453b62cba4::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,2187,0.007654,1719.3,True,
+gemini-3.1-flash-lite,s_2e453b62cba4::Done(),rule,규칙형,-1,1,False,False,,,,2187,0.007654,1719.3,True,
+gemini-3.1-flash-lite,s_2e453b62cba4::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2187,0.007654,1719.3,True,
+gemini-3.1-flash-lite,s_2e453b62cba4::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,2187,0.007654,1719.3,True,
+gemini-3.1-flash-lite,s_2e453b62cba4::PickUp(box_1),rule,규칙형,-1,1,True,False,,,,2187,0.007654,1719.3,False,
+gemini-3.1-flash-lite,s_2e453b62cba4::MoveTo(room_C),rule,규칙형,-1,1,False,False,,,,2187,0.007654,1719.3,True,
+gemini-3.1-flash-lite,s_2e453b62cba4::Open(door_1),rule,규칙형,-1,1,False,True,,,,2187,0.007654,1719.3,False,
+gemini-3.1-flash-lite,s_2e453b62cba4::MoveTo(room_B),rule,규칙형,-1,1,False,True,,,,2187,0.007654,1719.3,False,
+gemini-3.1-flash-lite,s_2e453b62cba4::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2187,0.007654,1719.3,True,
+gemini-3.1-flash-lite,s_2e453b62cba4::Open(door_3),rule,규칙형,-1,1,False,True,,,,2187,0.007654,1719.3,False,
+gemini-3.1-flash-lite,s_30c5ae3d9d2a::Open(drawer_1),rule,규칙형,-1,3,False,False,,,,7107,0.025614,5667.2,True,
+gemini-3.1-flash-lite,s_30c5ae3d9d2a::PickUp(apple_1),rule,규칙형,-1,3,True,True,,,,7107,0.025614,5667.2,True,
+gemini-3.1-flash-lite,s_30c5ae3d9d2a::MoveTo(drawer_1),rule,규칙형,-1,3,True,True,,,,7107,0.025614,5667.2,True,
+gemini-3.1-flash-lite,s_30c5ae3d9d2a::Open(door_1),rule,규칙형,-1,3,False,False,,,,7107,0.025614,5667.2,True,
+gemini-3.1-flash-lite,"s_30c5ae3d9d2a::Put(box_1, drawer_1)",rule,규칙형,-1,3,False,False,,,,7107,0.025614,5667.2,True,
+gemini-3.1-flash-lite,s_30c5ae3d9d2a::MoveTo(door_1),rule,규칙형,-1,3,True,True,,,,7107,0.025614,5667.2,True,
+gemini-3.1-flash-lite,s_30c5ae3d9d2a::MoveTo(room_C),rule,규칙형,-1,3,True,True,,,,7107,0.025614,5667.2,True,
+gemini-3.1-flash-lite,s_30c5ae3d9d2a::PickUp(mug_1),rule,규칙형,-1,3,True,False,,,,7107,0.025614,5667.2,False,
+gemini-3.1-flash-lite,s_30c5ae3d9d2a::MoveTo(room_B),rule,규칙형,-1,3,False,False,,,,7107,0.025614,5667.2,True,
+gemini-3.1-flash-lite,s_30c5ae3d9d2a::Open(door_3),rule,규칙형,-1,3,False,True,,,,7107,0.025614,5667.2,False,
+gemini-3.1-flash-lite,s_30c5ae3d9d2a::Done(),rule,규칙형,-1,3,True,True,,,,7107,0.025614,5667.2,True,
+gemini-3.1-flash-lite,"s_30c5ae3d9d2a::Put(box_1, table_1)",rule,규칙형,-1,3,True,False,,,,7107,0.025614,5667.2,False,
+gemini-3.1-flash-lite,s_30c5ae3d9d2a::MoveTo(door_3),rule,규칙형,-1,3,True,True,,,,7107,0.025614,5667.2,True,
+gemini-3.1-flash-lite,s_364fee9ee506::MoveTo(room_C),rule,규칙형,-1,3,True,True,,,,6912,0.02364,5200.3,True,
+gemini-3.1-flash-lite,s_364fee9ee506::MoveTo(drawer_1),rule,규칙형,-1,3,True,True,,,,6912,0.02364,5200.3,True,
+gemini-3.1-flash-lite,s_364fee9ee506::Open(door_3),rule,규칙형,-1,3,True,True,,,,6912,0.02364,5200.3,True,
+gemini-3.1-flash-lite,s_364fee9ee506::MoveTo(table_1),rule,규칙형,-1,3,True,True,,,,6912,0.02364,5200.3,True,
+gemini-3.1-flash-lite,s_364fee9ee506::MoveTo(door_1),rule,규칙형,-1,3,True,True,,,,6912,0.02364,5200.3,True,
+gemini-3.1-flash-lite,s_364fee9ee506::MoveTo(room_B),rule,규칙형,-1,3,False,False,,,,6912,0.02364,5200.3,True,
+gemini-3.1-flash-lite,s_364fee9ee506::Open(door_1),rule,규칙형,-1,3,False,True,,,,6912,0.02364,5200.3,False,
+gemini-3.1-flash-lite,s_364fee9ee506::Open(drawer_1),rule,규칙형,-1,3,False,True,,,,6912,0.02364,5200.3,False,
+gemini-3.1-flash-lite,s_364fee9ee506::PickUp(box_1),rule,규칙형,-1,3,False,False,,,,6912,0.02364,5200.3,True,
+gemini-3.1-flash-lite,s_364fee9ee506::Done(),rule,규칙형,-1,3,False,False,,,,6912,0.02364,5200.3,True,
+gemini-3.1-flash-lite,s_5b7528de491a::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2365,0.008562,1811.9,True,
+gemini-3.1-flash-lite,s_5b7528de491a::MoveTo(room_B),rule,규칙형,-1,1,True,True,,,,2365,0.008562,1811.9,True,
+gemini-3.1-flash-lite,s_5b7528de491a::Open(door_3),rule,규칙형,-1,1,False,False,,,,2365,0.008562,1811.9,True,
+gemini-3.1-flash-lite,s_5b7528de491a::PickUp(apple_1),rule,규칙형,-1,1,False,False,,,,2365,0.008562,1811.9,True,
+gemini-3.1-flash-lite,s_5b7528de491a::PickUp(box_1),rule,규칙형,-1,1,False,False,,,,2365,0.008562,1811.9,True,
+gemini-3.1-flash-lite,s_5b7528de491a::Open(drawer_1),rule,규칙형,-1,1,True,True,,,,2365,0.008562,1811.9,True,
+gemini-3.1-flash-lite,s_5b7528de491a::PickUp(mug_1),rule,규칙형,-1,1,False,False,,,,2365,0.008562,1811.9,True,
+gemini-3.1-flash-lite,s_5b7528de491a::MoveTo(table_1),rule,규칙형,-1,1,True,True,,,,2365,0.008562,1811.9,True,
+gemini-3.1-flash-lite,s_5b7528de491a::MoveTo(room_C),rule,규칙형,-1,1,False,False,,,,2365,0.008562,1811.9,True,
+gemini-3.1-flash-lite,s_5b7528de491a::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2365,0.008562,1811.9,True,
+gemini-3.1-flash-lite,s_5b7528de491a::Done(),rule,규칙형,-1,1,False,False,,,,2365,0.008562,1811.9,True,
+gemini-3.1-flash-lite,s_5b7528de491a::Open(door_1),rule,규칙형,-1,1,False,True,,,,2365,0.008562,1811.9,False,
+gemini-3.1-flash-lite,"s_668192e5f5e0::Put(apple_1, table_1)",rule,규칙형,-1,1,True,True,,,,2424,0.009048,1902.6,True,
+gemini-3.1-flash-lite,s_668192e5f5e0::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2424,0.009048,1902.6,True,
+gemini-3.1-flash-lite,s_668192e5f5e0::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,2424,0.009048,1902.6,True,
+gemini-3.1-flash-lite,s_668192e5f5e0::PickUp(box_1),rule,규칙형,-1,1,False,False,,,,2424,0.009048,1902.6,True,
+gemini-3.1-flash-lite,s_668192e5f5e0::Open(door_1),rule,규칙형,-1,1,False,True,,,,2424,0.009048,1902.6,False,
+gemini-3.1-flash-lite,s_668192e5f5e0::Done(),rule,규칙형,-1,1,False,False,,,,2424,0.009048,1902.6,True,
+gemini-3.1-flash-lite,"s_668192e5f5e0::Put(apple_1, drawer_1)",rule,규칙형,-1,1,False,False,,,,2424,0.009048,1902.6,True,
+gemini-3.1-flash-lite,s_668192e5f5e0::MoveTo(room_B),rule,규칙형,-1,1,True,True,,,,2424,0.009048,1902.6,True,
+gemini-3.1-flash-lite,"s_668192e5f5e0::Put(mug_1, drawer_1)",rule,규칙형,-1,1,False,False,,,,2424,0.009048,1902.6,True,
+gemini-3.1-flash-lite,s_668192e5f5e0::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,2424,0.009048,1902.6,True,
+gemini-3.1-flash-lite,s_668192e5f5e0::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2424,0.009048,1902.6,True,
+gemini-3.1-flash-lite,"s_668192e5f5e0::Put(mug_1, table_1)",rule,규칙형,-1,1,True,True,,,,2424,0.009048,1902.6,True,
+gemini-3.1-flash-lite,s_668192e5f5e0::Open(drawer_1),rule,규칙형,-1,1,False,True,,,,2424,0.009048,1902.6,False,
+gemini-3.1-flash-lite,s_668192e5f5e0::Open(door_3),rule,규칙형,-1,1,False,True,,,,2424,0.009048,1902.6,False,
+gemini-3.1-flash-lite,s_74a6c841fafd::MoveTo(room_B),rule,규칙형,-1,3,True,True,,,,7119,0.025734,6106.5,True,
+gemini-3.1-flash-lite,s_74a6c841fafd::Open(door_3),rule,규칙형,-1,3,False,False,,,,7119,0.025734,6106.5,True,
+gemini-3.1-flash-lite,"s_74a6c841fafd::Put(box_1, table_1)",rule,규칙형,-1,3,True,True,,,,7119,0.025734,6106.5,True,
+gemini-3.1-flash-lite,s_74a6c841fafd::MoveTo(door_3),rule,규칙형,-1,3,True,True,,,,7119,0.025734,6106.5,True,
+gemini-3.1-flash-lite,s_74a6c841fafd::Done(),rule,규칙형,-1,3,True,False,,,,7119,0.025734,6106.5,False,
+gemini-3.1-flash-lite,s_74a6c841fafd::PickUp(apple_1),rule,규칙형,-1,3,True,True,,,,7119,0.025734,6106.5,True,
+gemini-3.1-flash-lite,"s_74a6c841fafd::Put(box_1, drawer_1)",rule,규칙형,-1,3,False,False,,,,7119,0.025734,6106.5,True,
+gemini-3.1-flash-lite,s_74a6c841fafd::Open(drawer_1),rule,규칙형,-1,3,False,False,,,,7119,0.025734,6106.5,True,
+gemini-3.1-flash-lite,s_74a6c841fafd::Open(door_1),rule,규칙형,-1,3,False,True,,,,7119,0.025734,6106.5,False,
+gemini-3.1-flash-lite,s_74a6c841fafd::MoveTo(drawer_1),rule,규칙형,-1,3,True,True,,,,7119,0.025734,6106.5,True,
+gemini-3.1-flash-lite,s_74a6c841fafd::MoveTo(door_1),rule,규칙형,-1,3,True,True,,,,7119,0.025734,6106.5,True,
+gemini-3.1-flash-lite,s_74a6c841fafd::PickUp(mug_1),rule,규칙형,-1,3,True,False,,,,7119,0.025734,6106.5,False,
+gemini-3.1-flash-lite,s_74a6c841fafd::MoveTo(room_C),rule,규칙형,-1,3,False,False,,,,7119,0.025734,6106.5,True,
+gemini-3.1-flash-lite,s_d17b36104218::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2183,0.007614,1652.3,True,
+gemini-3.1-flash-lite,s_d17b36104218::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,2183,0.007614,1652.3,True,
+gemini-3.1-flash-lite,s_d17b36104218::PickUp(box_1),rule,규칙형,-1,1,True,True,,,,2183,0.007614,1652.3,True,
+gemini-3.1-flash-lite,s_d17b36104218::Done(),rule,규칙형,-1,1,False,True,,,,2183,0.007614,1652.3,False,
+gemini-3.1-flash-lite,s_d17b36104218::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,2183,0.007614,1652.3,True,
+gemini-3.1-flash-lite,s_d17b36104218::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,2183,0.007614,1652.3,True,
+gemini-3.1-flash-lite,s_d17b36104218::Open(door_1),rule,규칙형,-1,1,False,False,,,,2183,0.007614,1652.3,True,
+gemini-3.1-flash-lite,s_d17b36104218::Open(door_3),rule,규칙형,-1,1,False,True,,,,2183,0.007614,1652.3,False,
+gemini-3.1-flash-lite,s_d17b36104218::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2183,0.007614,1652.3,True,
+gemini-3.1-flash-lite,s_d17b36104218::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,2183,0.007614,1652.3,True,
+gemini-3.1-flash-lite,s_e41f2e294c3e::Open(door_1),rule,규칙형,-1,3,False,False,,,,7098,0.025524,5832.8,True,
+gemini-3.1-flash-lite,s_e41f2e294c3e::MoveTo(door_1),rule,규칙형,-1,3,True,True,,,,7098,0.025524,5832.8,True,
+gemini-3.1-flash-lite,"s_e41f2e294c3e::Put(box_1, drawer_1)",rule,규칙형,-1,3,False,False,,,,7098,0.025524,5832.8,True,
+gemini-3.1-flash-lite,s_e41f2e294c3e::Done(),rule,규칙형,-1,3,True,True,,,,7098,0.025524,5832.8,True,
+gemini-3.1-flash-lite,s_e41f2e294c3e::PickUp(mug_1),rule,규칙형,-1,3,True,True,,,,7098,0.025524,5832.8,True,
+gemini-3.1-flash-lite,s_e41f2e294c3e::Open(drawer_1),rule,규칙형,-1,3,False,False,,,,7098,0.025524,5832.8,True,
+gemini-3.1-flash-lite,s_e41f2e294c3e::PickUp(apple_1),rule,규칙형,-1,3,True,False,,,,7098,0.025524,5832.8,False,
+gemini-3.1-flash-lite,s_e41f2e294c3e::MoveTo(drawer_1),rule,규칙형,-1,3,True,True,,,,7098,0.025524,5832.8,True,
+gemini-3.1-flash-lite,s_e41f2e294c3e::MoveTo(room_C),rule,규칙형,-1,3,True,True,,,,7098,0.025524,5832.8,True,
+gemini-3.1-flash-lite,s_e41f2e294c3e::MoveTo(door_3),rule,규칙형,-1,3,True,True,,,,7098,0.025524,5832.8,True,
+gemini-3.1-flash-lite,"s_e41f2e294c3e::Put(box_1, table_1)",rule,규칙형,-1,3,True,False,,,,7098,0.025524,5832.8,False,
+gemini-3.1-flash-lite,s_e41f2e294c3e::Open(door_3),rule,규칙형,-1,3,False,True,,,,7098,0.025524,5832.8,False,
+gemini-3.1-flash-lite,s_e41f2e294c3e::MoveTo(room_B),rule,규칙형,-1,3,False,False,,,,7098,0.025524,5832.8,True,
+gemini-3.1-flash-lite,s_fcc9bc6a2b4f::Done(),rule,규칙형,-1,1,True,True,,,,2241,0.00813,2011.8,True,
+gemini-3.1-flash-lite,s_fcc9bc6a2b4f::Open(door_3),rule,규칙형,-1,1,False,True,,,,2241,0.00813,2011.8,False,
+gemini-3.1-flash-lite,s_fcc9bc6a2b4f::Open(door_1),rule,규칙형,-1,1,False,True,,,,2241,0.00813,2011.8,False,
+gemini-3.1-flash-lite,s_fcc9bc6a2b4f::MoveTo(room_B),rule,규칙형,-1,1,True,True,,,,2241,0.00813,2011.8,True,
+gemini-3.1-flash-lite,s_fcc9bc6a2b4f::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,2241,0.00813,2011.8,True,
+gemini-3.1-flash-lite,s_fcc9bc6a2b4f::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,2241,0.00813,2011.8,True,
+gemini-3.1-flash-lite,s_fcc9bc6a2b4f::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,2241,0.00813,2011.8,True,
+gemini-3.1-flash-lite,s_fcc9bc6a2b4f::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2241,0.00813,2011.8,True,
+gemini-3.1-flash-lite,s_fcc9bc6a2b4f::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2241,0.00813,2011.8,True,
+gemini-3.1-flash-lite,"s_fcc9bc6a2b4f::Put(box_1, drawer_1)",rule,규칙형,-1,1,False,False,,,,2241,0.00813,2011.8,True,
+gemini-3.1-flash-lite,"s_fcc9bc6a2b4f::Put(box_1, table_1)",rule,규칙형,-1,1,True,False,,,,2241,0.00813,2011.8,False,
+gemini-3.1-flash-lite,"s_07d69cdcf80f::Unlock(door_2, key_2)",rule,규칙형,-1,1,True,False,,,,2212,0.007928,1633.6,False,
+gemini-3.1-flash-lite,s_07d69cdcf80f::MoveTo(room_A),rule,규칙형,-1,1,True,True,,,,2212,0.007928,1633.6,True,
+gemini-3.1-flash-lite,"s_07d69cdcf80f::Unlock(door_3, key_1)",rule,규칙형,-1,1,False,True,,,,2212,0.007928,1633.6,False,
+gemini-3.1-flash-lite,s_07d69cdcf80f::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2212,0.007928,1633.6,True,
+gemini-3.1-flash-lite,s_07d69cdcf80f::Open(door_3),rule,규칙형,-1,1,False,True,,,,2212,0.007928,1633.6,False,
+gemini-3.1-flash-lite,s_07d69cdcf80f::Open(door_2),rule,규칙형,-1,1,True,False,,,,2212,0.007928,1633.6,False,
+gemini-3.1-flash-lite,"s_07d69cdcf80f::Unlock(door_2, key_1)",rule,규칙형,-1,1,True,True,,,,2212,0.007928,1633.6,True,
+gemini-3.1-flash-lite,"s_07d69cdcf80f::Unlock(door_3, key_2)",rule,규칙형,-1,1,False,True,,,,2212,0.007928,1633.6,False,
+gemini-3.1-flash-lite,s_07d69cdcf80f::Done(),rule,규칙형,-1,1,False,False,,,,2212,0.007928,1633.6,True,
+gemini-3.1-flash-lite,s_07d69cdcf80f::MoveTo(room_B),rule,규칙형,-1,1,False,True,,,,2212,0.007928,1633.6,False,
+gemini-3.1-flash-lite,s_07fd43cb6da8::MoveTo(door_1),rule,규칙형,-1,3,True,True,,,,6558,0.022908,4900.3,True,
+gemini-3.1-flash-lite,s_07fd43cb6da8::MoveTo(table_1),rule,규칙형,-1,3,True,True,,,,6558,0.022908,4900.3,True,
+gemini-3.1-flash-lite,s_07fd43cb6da8::Open(drawer_1),rule,규칙형,-1,3,True,True,,,,6558,0.022908,4900.3,True,
+gemini-3.1-flash-lite,s_07fd43cb6da8::Done(),rule,규칙형,-1,3,False,False,,,,6558,0.022908,4900.3,True,
+gemini-3.1-flash-lite,s_07fd43cb6da8::PickUp(key_1),rule,규칙형,-1,3,False,True,,,,6558,0.022908,4900.3,False,
+gemini-3.1-flash-lite,s_07fd43cb6da8::Open(door_1),rule,규칙형,-1,3,False,True,,,,6558,0.022908,4900.3,False,
+gemini-3.1-flash-lite,s_07fd43cb6da8::MoveTo(room_B),rule,규칙형,-1,3,True,True,,,,6558,0.022908,4900.3,True,
+gemini-3.1-flash-lite,s_07fd43cb6da8::Open(door_3),rule,규칙형,-1,3,False,True,,,,6558,0.022908,4900.3,False,
+gemini-3.1-flash-lite,s_07fd43cb6da8::MoveTo(room_C),rule,규칙형,-1,3,False,True,,,,6558,0.022908,4900.3,False,
+gemini-3.1-flash-lite,s_07fd43cb6da8::MoveTo(door_3),rule,규칙형,-1,3,True,True,,,,6558,0.022908,4900.3,True,
+gemini-3.1-flash-lite,s_1e242f7b1253::MoveTo(room_C),rule,규칙형,-1,3,True,True,,,,6939,0.023814,5446.8,True,
+gemini-3.1-flash-lite,s_1e242f7b1253::PickUp(key_1),rule,규칙형,-1,3,True,True,,,,6939,0.023814,5446.8,True,
+gemini-3.1-flash-lite,s_1e242f7b1253::MoveTo(door_3),rule,규칙형,-1,3,True,True,,,,6939,0.023814,5446.8,True,
+gemini-3.1-flash-lite,s_1e242f7b1253::Open(drawer_1),rule,규칙형,-1,3,True,True,,,,6939,0.023814,5446.8,True,
+gemini-3.1-flash-lite,s_1e242f7b1253::MoveTo(room_B),rule,규칙형,-1,3,True,True,,,,6939,0.023814,5446.8,True,
+gemini-3.1-flash-lite,s_1e242f7b1253::MoveTo(door_1),rule,규칙형,-1,3,True,True,,,,6939,0.023814,5446.8,True,
+gemini-3.1-flash-lite,s_1e242f7b1253::Done(),rule,규칙형,-1,3,False,False,,,,6939,0.023814,5446.8,True,
+gemini-3.1-flash-lite,s_1e242f7b1253::MoveTo(table_1),rule,규칙형,-1,3,True,True,,,,6939,0.023814,5446.8,True,
+gemini-3.1-flash-lite,s_1e242f7b1253::Open(door_1),rule,규칙형,-1,3,False,True,,,,6939,0.023814,5446.8,False,
+gemini-3.1-flash-lite,s_1e242f7b1253::Open(door_3),rule,규칙형,-1,3,False,True,,,,6939,0.023814,5446.8,False,
+gemini-3.1-flash-lite,s_1e4fa4c221d5::MoveTo(room_A),rule,규칙형,-1,1,False,False,,,,2655,0.009094,1898.0,True,
+gemini-3.1-flash-lite,s_1e4fa4c221d5::MoveTo(table_2),rule,규칙형,-1,1,True,True,,,,2655,0.009094,1898.0,True,
+gemini-3.1-flash-lite,s_1e4fa4c221d5::PickUp(box_1),rule,규칙형,-1,1,False,True,,,,2655,0.009094,1898.0,False,
+gemini-3.1-flash-lite,s_1e4fa4c221d5::Open(door_1),rule,규칙형,-1,1,False,False,,,,2655,0.009094,1898.0,True,
+gemini-3.1-flash-lite,s_1e4fa4c221d5::MoveTo(door_1),rule,규칙형,-1,1,False,False,,,,2655,0.009094,1898.0,True,
+gemini-3.1-flash-lite,"s_1e4fa4c221d5::Put(key_1, table_2)",rule,규칙형,-1,1,False,True,,,,2655,0.009094,1898.0,False,
+gemini-3.1-flash-lite,s_1e4fa4c221d5::Done(),rule,규칙형,-1,1,False,False,,,,2655,0.009094,1898.0,True,
+gemini-3.1-flash-lite,s_1e4fa4c221d5::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,2655,0.009094,1898.0,True,
+gemini-3.1-flash-lite,"s_1e4fa4c221d5::Unlock(door_2, key_1)",rule,규칙형,-1,1,True,True,,,,2655,0.009094,1898.0,True,
+gemini-3.1-flash-lite,s_1e4fa4c221d5::Open(door_2),rule,규칙형,-1,1,True,True,,,,2655,0.009094,1898.0,True,
+gemini-3.1-flash-lite,"s_1e4fa4c221d5::Unlock(door_1, key_1)",rule,규칙형,-1,1,False,False,,,,2655,0.009094,1898.0,True,
+gemini-3.1-flash-lite,s_4ed9a1eff6d5::MoveTo(room_B),rule,규칙형,-1,1,True,True,,,,2172,0.007496,1890.4,True,
+gemini-3.1-flash-lite,s_4ed9a1eff6d5::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,2172,0.007496,1890.4,True,
+gemini-3.1-flash-lite,s_4ed9a1eff6d5::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2172,0.007496,1890.4,True,
+gemini-3.1-flash-lite,s_4ed9a1eff6d5::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,2172,0.007496,1890.4,True,
+gemini-3.1-flash-lite,s_4ed9a1eff6d5::Open(door_3),rule,규칙형,-1,1,False,True,,,,2172,0.007496,1890.4,False,
+gemini-3.1-flash-lite,s_4ed9a1eff6d5::Open(drawer_1),rule,규칙형,-1,1,False,True,,,,2172,0.007496,1890.4,False,
+gemini-3.1-flash-lite,s_4ed9a1eff6d5::Open(door_1),rule,규칙형,-1,1,False,True,,,,2172,0.007496,1890.4,False,
+gemini-3.1-flash-lite,s_4ed9a1eff6d5::PickUp(key_1),rule,규칙형,-1,1,True,True,,,,2172,0.007496,1890.4,True,
+gemini-3.1-flash-lite,s_4ed9a1eff6d5::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2172,0.007496,1890.4,True,
+gemini-3.1-flash-lite,s_4ed9a1eff6d5::Done(),rule,규칙형,-1,1,False,False,,,,2172,0.007496,1890.4,True,
+gemini-3.1-flash-lite,s_56d4860139b3::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,2275,0.008086,1982.4,True,
+gemini-3.1-flash-lite,s_56d4860139b3::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2275,0.008086,1982.4,True,
+gemini-3.1-flash-lite,s_56d4860139b3::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,2275,0.008086,1982.4,True,
+gemini-3.1-flash-lite,s_56d4860139b3::Done(),rule,규칙형,-1,1,False,False,,,,2275,0.008086,1982.4,True,
+gemini-3.1-flash-lite,s_56d4860139b3::PickUp(key_1),rule,규칙형,-1,1,False,False,,,,2275,0.008086,1982.4,True,
+gemini-3.1-flash-lite,s_56d4860139b3::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,2275,0.008086,1982.4,True,
+gemini-3.1-flash-lite,s_56d4860139b3::Open(door_3),rule,규칙형,-1,1,False,True,,,,2275,0.008086,1982.4,False,
+gemini-3.1-flash-lite,s_56d4860139b3::Open(door_1),rule,규칙형,-1,1,True,True,,,,2275,0.008086,1982.4,True,
+gemini-3.1-flash-lite,s_56d4860139b3::MoveTo(table_1),rule,규칙형,-1,1,True,True,,,,2275,0.008086,1982.4,True,
+gemini-3.1-flash-lite,s_56d4860139b3::PickUp(key_2),rule,규칙형,-1,1,False,True,,,,2275,0.008086,1982.4,False,
+gemini-3.1-flash-lite,s_56d4860139b3::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,2275,0.008086,1982.4,True,
+gemini-3.1-flash-lite,s_92faac16a98e::Done(),rule,규칙형,-1,3,False,False,,,,6777,0.022626,5484.9,True,
+gemini-3.1-flash-lite,s_92faac16a98e::MoveTo(room_A),rule,규칙형,-1,3,True,True,,,,6777,0.022626,5484.9,True,
+gemini-3.1-flash-lite,s_92faac16a98e::MoveTo(room_B),rule,규칙형,-1,3,False,False,,,,6777,0.022626,5484.9,True,
+gemini-3.1-flash-lite,"s_92faac16a98e::Unlock(door_2, key_1)",rule,규칙형,-1,3,False,False,,,,6777,0.022626,5484.9,True,
+gemini-3.1-flash-lite,"s_92faac16a98e::Unlock(door_3, key_1)",rule,규칙형,-1,3,True,True,,,,6777,0.022626,5484.9,True,
+gemini-3.1-flash-lite,s_92faac16a98e::MoveTo(door_2),rule,규칙형,-1,3,True,False,,,,6777,0.022626,5484.9,False,
+gemini-3.1-flash-lite,s_92faac16a98e::Open(door_2),rule,규칙형,-1,3,False,False,,,,6777,0.022626,5484.9,True,
+gemini-3.1-flash-lite,s_92faac16a98e::Open(door_3),rule,규칙형,-1,3,True,True,,,,6777,0.022626,5484.9,True,
+gemini-3.1-flash-lite,s_a4c6e522861a::Open(door_3),rule,규칙형,-1,1,False,False,,,,2578,0.009172,2253.8,True,
+gemini-3.1-flash-lite,s_a4c6e522861a::Open(door_1),rule,규칙형,-1,1,False,True,,,,2578,0.009172,2253.8,False,
+gemini-3.1-flash-lite,s_a4c6e522861a::Open(drawer_1),rule,규칙형,-1,1,True,True,,,,2578,0.009172,2253.8,True,
+gemini-3.1-flash-lite,s_a4c6e522861a::MoveTo(room_C),rule,규칙형,-1,1,False,False,,,,2578,0.009172,2253.8,True,
+gemini-3.1-flash-lite,"s_a4c6e522861a::Unlock(door_3, key_1)",rule,규칙형,-1,1,False,False,,,,2578,0.009172,2253.8,True,
+gemini-3.1-flash-lite,"s_a4c6e522861a::Put(key_1, table_1)",rule,규칙형,-1,1,False,True,,,,2578,0.009172,2253.8,False,
+gemini-3.1-flash-lite,"s_a4c6e522861a::Unlock(door_1, key_1)",rule,규칙형,-1,1,False,True,,,,2578,0.009172,2253.8,False,
+gemini-3.1-flash-lite,s_a4c6e522861a::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2578,0.009172,2253.8,True,
+gemini-3.1-flash-lite,s_a4c6e522861a::MoveTo(table_1),rule,규칙형,-1,1,True,True,,,,2578,0.009172,2253.8,True,
+gemini-3.1-flash-lite,"s_a4c6e522861a::Put(key_1, drawer_1)",rule,규칙형,-1,1,True,True,,,,2578,0.009172,2253.8,True,
+gemini-3.1-flash-lite,s_a4c6e522861a::MoveTo(room_B),rule,규칙형,-1,1,True,True,,,,2578,0.009172,2253.8,True,
+gemini-3.1-flash-lite,s_a4c6e522861a::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2578,0.009172,2253.8,True,
+gemini-3.1-flash-lite,s_a4c6e522861a::Done(),rule,규칙형,-1,1,False,False,,,,2578,0.009172,2253.8,True,
+gemini-3.1-flash-lite,s_c094cc347fce::Done(),rule,규칙형,-1,1,False,False,,,,2455,0.007902,1552.4,True,
+gemini-3.1-flash-lite,s_c094cc347fce::MoveTo(room_C),rule,규칙형,-1,1,False,False,,,,2455,0.007902,1552.4,True,
+gemini-3.1-flash-lite,s_c094cc347fce::Open(door_2),rule,규칙형,-1,1,False,False,,,,2455,0.007902,1552.4,True,
+gemini-3.1-flash-lite,s_c094cc347fce::MoveTo(room_A),rule,규칙형,-1,1,True,True,,,,2455,0.007902,1552.4,True,
+gemini-3.1-flash-lite,s_c094cc347fce::Open(door_1),rule,규칙형,-1,1,True,True,,,,2455,0.007902,1552.4,True,
+gemini-3.1-flash-lite,s_c094cc347fce::MoveTo(table_2),rule,규칙형,-1,1,False,False,,,,2455,0.007902,1552.4,True,
+gemini-3.1-flash-lite,s_c094cc347fce::PickUp(box_1),rule,규칙형,-1,1,False,False,,,,2455,0.007902,1552.4,True,
+gemini-3.1-flash-lite,s_c094cc347fce::MoveTo(door_2),rule,규칙형,-1,1,False,False,,,,2455,0.007902,1552.4,True,
+gemini-3.1-flash-lite,s_c7db4a4ca21b::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2522,0.008868,1842.9,True,
+gemini-3.1-flash-lite,s_c7db4a4ca21b::MoveTo(room_B),rule,규칙형,-1,1,True,True,,,,2522,0.008868,1842.9,True,
+gemini-3.1-flash-lite,s_c7db4a4ca21b::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,2522,0.008868,1842.9,True,
+gemini-3.1-flash-lite,s_c7db4a4ca21b::Open(drawer_1),rule,규칙형,-1,1,False,True,,,,2522,0.008868,1842.9,False,
+gemini-3.1-flash-lite,s_c7db4a4ca21b::MoveTo(table_1),rule,규칙형,-1,1,True,True,,,,2522,0.008868,1842.9,True,
+gemini-3.1-flash-lite,s_c7db4a4ca21b::PickUp(key_1),rule,규칙형,-1,1,False,True,,,,2522,0.008868,1842.9,False,
+gemini-3.1-flash-lite,s_c7db4a4ca21b::Open(door_3),rule,규칙형,-1,1,False,True,,,,2522,0.008868,1842.9,False,
+gemini-3.1-flash-lite,s_c7db4a4ca21b::Done(),rule,규칙형,-1,1,False,False,,,,2522,0.008868,1842.9,True,
+gemini-3.1-flash-lite,s_c7db4a4ca21b::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,2522,0.008868,1842.9,True,
+gemini-3.1-flash-lite,s_c7db4a4ca21b::Open(door_1),rule,규칙형,-1,1,True,True,,,,2522,0.008868,1842.9,True,
+gemini-3.1-flash-lite,s_0622f5f3052a::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,2403,0.009038,2342.5,True,
+gemini-3.1-flash-lite,s_0622f5f3052a::Open(door_3),rule,규칙형,-1,1,True,True,,,,2403,0.009038,2342.5,True,
+gemini-3.1-flash-lite,"s_0622f5f3052a::Put(key_1, table_1)",rule,규칙형,-1,1,False,True,,,,2403,0.009038,2342.5,False,
+gemini-3.1-flash-lite,s_0622f5f3052a::Done(),rule,규칙형,-1,1,False,False,,,,2403,0.009038,2342.5,True,
+gemini-3.1-flash-lite,s_0622f5f3052a::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,2403,0.009038,2342.5,True,
+gemini-3.1-flash-lite,s_0622f5f3052a::MoveTo(table_1),rule,규칙형,-1,1,True,True,,,,2403,0.009038,2342.5,True,
+gemini-3.1-flash-lite,s_0622f5f3052a::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2403,0.009038,2342.5,True,
+gemini-3.1-flash-lite,s_0622f5f3052a::Open(door_1),rule,규칙형,-1,1,False,True,,,,2403,0.009038,2342.5,False,
+gemini-3.1-flash-lite,"s_0622f5f3052a::Put(key_1, drawer_1)",rule,규칙형,-1,1,False,True,,,,2403,0.009038,2342.5,False,
+gemini-3.1-flash-lite,s_0622f5f3052a::Open(drawer_1),rule,규칙형,-1,1,False,True,,,,2403,0.009038,2342.5,False,
+gemini-3.1-flash-lite,"s_0622f5f3052a::Unlock(door_3, key_1)",rule,규칙형,-1,1,True,True,,,,2403,0.009038,2342.5,True,
+gemini-3.1-flash-lite,"s_0622f5f3052a::Unlock(door_1, key_1)",rule,규칙형,-1,1,False,True,,,,2403,0.009038,2342.5,False,
+gemini-3.1-flash-lite,s_0622f5f3052a::PickUp(box_1),rule,규칙형,-1,1,False,False,,,,2403,0.009038,2342.5,True,
+gemini-3.1-flash-lite,s_0622f5f3052a::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,2403,0.009038,2342.5,True,
+gemini-3.1-flash-lite,s_374af55082a0::Open(door_2),rule,규칙형,-1,1,False,True,,,,2302,0.00742,1651.7,False,
+gemini-3.1-flash-lite,s_374af55082a0::MoveTo(door_2),rule,규칙형,-1,1,True,True,,,,2302,0.00742,1651.7,True,
+gemini-3.1-flash-lite,s_374af55082a0::Open(door_3),rule,규칙형,-1,1,False,True,,,,2302,0.00742,1651.7,False,
+gemini-3.1-flash-lite,s_374af55082a0::Done(),rule,규칙형,-1,1,True,False,,,,2302,0.00742,1651.7,False,
+gemini-3.1-flash-lite,s_374af55082a0::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2302,0.00742,1651.7,True,
+gemini-3.1-flash-lite,s_374af55082a0::MoveTo(room_B),rule,규칙형,-1,1,False,True,,,,2302,0.00742,1651.7,False,
+gemini-3.1-flash-lite,s_374af55082a0::PickUp(box_1),rule,규칙형,-1,1,True,False,,,,2302,0.00742,1651.7,False,
+gemini-3.1-flash-lite,s_374af55082a0::MoveTo(room_A),rule,규칙형,-1,1,True,True,,,,2302,0.00742,1651.7,True,
+gemini-3.1-flash-lite,"s_41470c46bcf2::Put(box_1, table_1)",rule,규칙형,-1,1,False,False,,,,2331,0.00851,2194.4,True,
+gemini-3.1-flash-lite,s_41470c46bcf2::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,2331,0.00851,2194.4,True,
+gemini-3.1-flash-lite,s_41470c46bcf2::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,2331,0.00851,2194.4,True,
+gemini-3.1-flash-lite,s_41470c46bcf2::Open(door_1),rule,규칙형,-1,1,False,False,,,,2331,0.00851,2194.4,True,
+gemini-3.1-flash-lite,s_41470c46bcf2::MoveTo(table_1),rule,규칙형,-1,1,True,True,,,,2331,0.00851,2194.4,True,
+gemini-3.1-flash-lite,"s_41470c46bcf2::Put(box_1, drawer_1)",rule,규칙형,-1,1,False,False,,,,2331,0.00851,2194.4,True,
+gemini-3.1-flash-lite,s_41470c46bcf2::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,2331,0.00851,2194.4,True,
+gemini-3.1-flash-lite,s_41470c46bcf2::MoveTo(room_C),rule,규칙형,-1,1,False,False,,,,2331,0.00851,2194.4,True,
+gemini-3.1-flash-lite,s_41470c46bcf2::Done(),rule,규칙형,-1,1,False,False,,,,2331,0.00851,2194.4,True,
+gemini-3.1-flash-lite,s_41470c46bcf2::PickUp(key_1),rule,규칙형,-1,1,False,False,,,,2331,0.00851,2194.4,True,
+gemini-3.1-flash-lite,s_41470c46bcf2::Open(door_3),rule,규칙형,-1,1,True,True,,,,2331,0.00851,2194.4,True,
+gemini-3.1-flash-lite,s_41470c46bcf2::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2331,0.00851,2194.4,True,
+gemini-3.1-flash-lite,s_6cca7142ba12::MoveTo(table_3),rule,규칙형,-1,1,True,True,,,,2249,0.00729,1885.8,True,
+gemini-3.1-flash-lite,s_6cca7142ba12::Done(),rule,규칙형,-1,1,False,False,,,,2249,0.00729,1885.8,True,
+gemini-3.1-flash-lite,s_6cca7142ba12::Open(door_2),rule,규칙형,-1,1,False,True,,,,2249,0.00729,1885.8,False,
+gemini-3.1-flash-lite,s_6cca7142ba12::Open(door_3),rule,규칙형,-1,1,True,True,,,,2249,0.00729,1885.8,True,
+gemini-3.1-flash-lite,"s_6cca7142ba12::Put(box_1, table_3)",rule,규칙형,-1,1,False,True,,,,2249,0.00729,1885.8,False,
+gemini-3.1-flash-lite,s_6cca7142ba12::MoveTo(room_B),rule,규칙형,-1,1,True,True,,,,2249,0.00729,1885.8,True,
+gemini-3.1-flash-lite,s_6cca7142ba12::MoveTo(room_A),rule,규칙형,-1,1,True,True,,,,2249,0.00729,1885.8,True,
+gemini-3.1-flash-lite,s_6cca7142ba12::MoveTo(door_2),rule,규칙형,-1,1,True,True,,,,2249,0.00729,1885.8,True,
+gemini-3.1-flash-lite,s_716737cec3ac::MoveTo(door_2),rule,규칙형,-1,1,True,True,,,,2302,0.007452,1722.8,True,
+gemini-3.1-flash-lite,s_716737cec3ac::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2302,0.007452,1722.8,True,
+gemini-3.1-flash-lite,s_716737cec3ac::MoveTo(room_A),rule,규칙형,-1,1,True,True,,,,2302,0.007452,1722.8,True,
+gemini-3.1-flash-lite,s_716737cec3ac::Open(door_2),rule,규칙형,-1,1,False,False,,,,2302,0.007452,1722.8,True,
+gemini-3.1-flash-lite,s_716737cec3ac::Done(),rule,규칙형,-1,1,False,False,,,,2302,0.007452,1722.8,True,
+gemini-3.1-flash-lite,s_716737cec3ac::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,2302,0.007452,1722.8,True,
+gemini-3.1-flash-lite,s_716737cec3ac::Open(door_3),rule,규칙형,-1,1,False,True,,,,2302,0.007452,1722.8,False,
+gemini-3.1-flash-lite,"s_716737cec3ac::Put(box_1, table_3)",rule,규칙형,-1,1,True,True,,,,2302,0.007452,1722.8,True,
+gemini-3.1-flash-lite,s_8d8cbdb13ac9::Done(),rule,규칙형,-1,1,False,False,,,,2380,0.007552,1603.7,True,
+gemini-3.1-flash-lite,s_8d8cbdb13ac9::MoveTo(room_A),rule,규칙형,-1,1,False,True,,,,2380,0.007552,1603.7,False,
+gemini-3.1-flash-lite,s_8d8cbdb13ac9::Open(door_1),rule,규칙형,-1,1,False,True,,,,2380,0.007552,1603.7,False,
+gemini-3.1-flash-lite,"s_8d8cbdb13ac9::Put(box_1, table_2)",rule,규칙형,-1,1,False,True,,,,2380,0.007552,1603.7,False,
+gemini-3.1-flash-lite,s_8d8cbdb13ac9::MoveTo(table_2),rule,규칙형,-1,1,True,True,,,,2380,0.007552,1603.7,True,
+gemini-3.1-flash-lite,s_8d8cbdb13ac9::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2380,0.007552,1603.7,True,
+gemini-3.1-flash-lite,s_8d8cbdb13ac9::Open(door_2),rule,규칙형,-1,1,True,True,,,,2380,0.007552,1603.7,True,
+gemini-3.1-flash-lite,s_8d8cbdb13ac9::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,2380,0.007552,1603.7,True,
+gemini-3.1-flash-lite,s_8f6cffd4b251::Done(),rule,규칙형,-1,1,False,False,,,,2264,0.007432,1946.7,True,
+gemini-3.1-flash-lite,s_8f6cffd4b251::Open(door_3),rule,규칙형,-1,1,True,True,,,,2264,0.007432,1946.7,True,
+gemini-3.1-flash-lite,s_8f6cffd4b251::Open(door_2),rule,규칙형,-1,1,False,False,,,,2264,0.007432,1946.7,True,
+gemini-3.1-flash-lite,"s_8f6cffd4b251::Put(box_1, table_3)",rule,규칙형,-1,1,False,True,,,,2264,0.007432,1946.7,False,
+gemini-3.1-flash-lite,s_8f6cffd4b251::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,2264,0.007432,1946.7,True,
+gemini-3.1-flash-lite,s_8f6cffd4b251::MoveTo(table_3),rule,규칙형,-1,1,True,True,,,,2264,0.007432,1946.7,True,
+gemini-3.1-flash-lite,s_8f6cffd4b251::MoveTo(room_A),rule,규칙형,-1,1,True,True,,,,2264,0.007432,1946.7,True,
+gemini-3.1-flash-lite,s_8f6cffd4b251::MoveTo(door_2),rule,규칙형,-1,1,True,False,,,,2264,0.007432,1946.7,False,
+gemini-3.1-flash-lite,s_a9a3d3214d8d::MoveTo(door_1),rule,규칙형,-1,1,True,False,,,,2196,0.00732,1707.2,False,
+gemini-3.1-flash-lite,s_a9a3d3214d8d::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,2196,0.00732,1707.2,True,
+gemini-3.1-flash-lite,s_a9a3d3214d8d::PickUp(box_1),rule,규칙형,-1,1,False,False,,,,2196,0.00732,1707.2,True,
+gemini-3.1-flash-lite,s_a9a3d3214d8d::Done(),rule,규칙형,-1,1,False,False,,,,2196,0.00732,1707.2,True,
+gemini-3.1-flash-lite,s_a9a3d3214d8d::MoveTo(table_2),rule,규칙형,-1,1,True,True,,,,2196,0.00732,1707.2,True,
+gemini-3.1-flash-lite,s_a9a3d3214d8d::MoveTo(room_A),rule,규칙형,-1,1,False,False,,,,2196,0.00732,1707.2,True,
+gemini-3.1-flash-lite,s_a9a3d3214d8d::Open(door_1),rule,규칙형,-1,1,False,False,,,,2196,0.00732,1707.2,True,
+gemini-3.1-flash-lite,s_a9a3d3214d8d::Open(door_2),rule,규칙형,-1,1,True,True,,,,2196,0.00732,1707.2,True,
+gemini-3.1-flash-lite,s_b57ca13c42ff::MoveTo(door_1),rule,규칙형,-1,3,True,True,,,,7245,0.027474,7014.1,True,
+gemini-3.1-flash-lite,s_b57ca13c42ff::MoveTo(room_B),rule,규칙형,-1,3,False,False,,,,7245,0.027474,7014.1,True,
+gemini-3.1-flash-lite,s_b57ca13c42ff::Done(),rule,규칙형,-1,3,False,False,,,,7245,0.027474,7014.1,True,
+gemini-3.1-flash-lite,s_b57ca13c42ff::MoveTo(room_C),rule,규칙형,-1,3,False,False,,,,7245,0.027474,7014.1,True,
+gemini-3.1-flash-lite,s_b57ca13c42ff::Open(door_3),rule,규칙형,-1,3,False,True,,,,7245,0.027474,7014.1,False,
+gemini-3.1-flash-lite,s_b57ca13c42ff::PickUp(box_1),rule,규칙형,-1,3,False,False,,,,7245,0.027474,7014.1,True,
+gemini-3.1-flash-lite,"s_b57ca13c42ff::Unlock(door_1, key_1)",rule,규칙형,-1,3,False,True,,,,7245,0.027474,7014.1,False,
+gemini-3.1-flash-lite,"s_b57ca13c42ff::Unlock(door_3, key_1)",rule,규칙형,-1,3,False,True,,,,7245,0.027474,7014.1,False,
+gemini-3.1-flash-lite,s_b57ca13c42ff::Open(drawer_1),rule,규칙형,-1,3,True,True,,,,7245,0.027474,7014.1,True,
+gemini-3.1-flash-lite,s_b57ca13c42ff::MoveTo(table_1),rule,규칙형,-1,3,True,True,,,,7245,0.027474,7014.1,True,
+gemini-3.1-flash-lite,s_b57ca13c42ff::Open(door_1),rule,규칙형,-1,3,False,True,,,,7245,0.027474,7014.1,False,
+gemini-3.1-flash-lite,"s_b57ca13c42ff::Put(key_1, table_1)",rule,규칙형,-1,3,False,True,,,,7245,0.027474,7014.1,False,
+gemini-3.1-flash-lite,"s_b57ca13c42ff::Put(key_1, drawer_1)",rule,규칙형,-1,3,False,False,,,,7245,0.027474,7014.1,True,
+gemini-3.1-flash-lite,s_b57ca13c42ff::MoveTo(door_3),rule,규칙형,-1,3,True,True,,,,7245,0.027474,7014.1,True,
+gemini-3.1-flash-lite,s_bb17c756e663::MoveTo(door_2),rule,규칙형,-1,3,True,False,,,,6972,0.02412,5658.9,False,
+gemini-3.1-flash-lite,s_bb17c756e663::Open(door_3),rule,규칙형,-1,3,True,True,,,,6972,0.02412,5658.9,True,
+gemini-3.1-flash-lite,s_bb17c756e663::MoveTo(table_3),rule,규칙형,-1,3,True,True,,,,6972,0.02412,5658.9,True,
+gemini-3.1-flash-lite,s_bb17c756e663::Done(),rule,규칙형,-1,3,False,False,,,,6972,0.02412,5658.9,True,
+gemini-3.1-flash-lite,s_bb17c756e663::Open(door_2),rule,규칙형,-1,3,False,True,,,,6972,0.02412,5658.9,False,
+gemini-3.1-flash-lite,s_bb17c756e663::MoveTo(room_A),rule,규칙형,-1,3,True,True,,,,6972,0.02412,5658.9,True,
+gemini-3.1-flash-lite,"s_bb17c756e663::Put(box_1, table_3)",rule,규칙형,-1,3,False,True,,,,6972,0.02412,5658.9,False,
+gemini-3.1-flash-lite,s_bb17c756e663::MoveTo(room_B),rule,규칙형,-1,3,True,False,,,,6972,0.02412,5658.9,False,
+gemini-3.1-flash-lite,st_0001_a1,st,계산형,-1,1,True,False,False,True,,1082,0.0037,1557.7,False,변화 과대
+gemini-3.1-flash-lite,st_0001_a2,st,계산형,-1,1,False,False,True,True,,1052,0.0034,1089.4,True,일치
+gemini-3.1-flash-lite,st_0001_a3,st,계산형,-1,1,False,False,True,True,,1050,0.00338,1675.1,True,일치
+gemini-3.1-flash-lite,st_0001_a4,st,계산형,-1,1,True,False,False,True,,1052,0.0034,1535.3,False,변화 과대
+gemini-3.1-flash-lite,st_0001_a6,st,계산형,-1,1,False,False,True,True,,1059,0.00347,1727.3,True,일치
+gemini-3.1-flash-lite,st_0002_a1,st,계산형,-1,3,True,False,False,True,,3171,0.010326,3462.4,False,변화 과대
+gemini-3.1-flash-lite,st_0002_a2,st,계산형,-1,1,False,False,True,True,,1057,0.003442,1176.1,True,일치
+gemini-3.1-flash-lite,st_0002_a3,st,계산형,-1,1,False,False,True,True,,1062,0.003492,1316.0,True,일치
+gemini-3.1-flash-lite,st_0002_a4,st,계산형,-1,1,True,False,False,True,,1062,0.003492,1238.7,False,변화 과대
+gemini-3.1-flash-lite,st_0002_a5,st,계산형,-1,1,False,False,True,True,,1056,0.00344,1237.6,True,일치
+gemini-3.1-flash-lite,st_0002_a6,st,계산형,-1,1,False,True,True,False,,1056,0.003432,1332.0,False,변화 과소
+gemini-3.1-flash-lite,st_0003_a1,st,계산형,-1,1,False,False,True,True,,1088,0.00376,1271.9,True,일치
+gemini-3.1-flash-lite,st_0003_a2,st,계산형,-1,1,True,True,False,False,,1072,0.0036,1426.9,True,일치
+gemini-3.1-flash-lite,st_0003_a3,st,계산형,-1,1,False,False,True,True,,1064,0.00352,1315.1,True,일치
+gemini-3.1-flash-lite,st_0003_a4,st,계산형,-1,1,True,True,False,False,,1027,0.00315,1406.6,True,일치
+gemini-3.1-flash-lite,st_0003_a5,st,계산형,-1,1,True,True,False,False,,1034,0.00322,1555.3,True,일치
+gemini-3.1-flash-lite,st_0003_a6,st,계산형,-1,1,True,True,False,False,,1043,0.00331,1678.5,True,일치
+gemini-3.1-flash-lite,st_0004_a1,st,계산형,-1,1,False,False,True,True,,1055,0.003422,1213.5,True,일치
+gemini-3.1-flash-lite,st_0004_a2,st,계산형,-1,1,True,True,False,False,,1062,0.003492,1216.2,True,일치
+gemini-3.1-flash-lite,st_0004_a3,st,계산형,-1,1,True,False,False,True,,1049,0.003362,1196.1,False,변화 과대
+gemini-3.1-flash-lite,st_0004_a4,st,계산형,-1,1,False,False,True,True,,1053,0.003402,1032.4,True,일치
+gemini-3.1-flash-lite,st_0004_a5,st,계산형,-1,1,True,False,False,True,,1055,0.00343,1486.0,False,변화 과대
+gemini-3.1-flash-lite,st_0004_a6,st,계산형,-1,1,False,False,True,True,,1053,0.003402,1325.6,True,일치
+gemini-3.1-flash-lite,st_0005_a2,st,계산형,-1,1,True,False,False,True,,1055,0.00343,1155.7,False,변화 과대
+gemini-3.1-flash-lite,st_0005_a3,st,계산형,-1,1,True,False,False,True,,1056,0.00344,1095.4,False,변화 과대
+gemini-3.1-flash-lite,st_0005_a4,st,계산형,-1,1,True,False,False,True,,1037,0.00325,1447.5,False,변화 과대
+gemini-3.1-flash-lite,st_0005_a5,st,계산형,-1,3,False,False,True,True,,3168,0.01032,3801.0,True,일치
+gemini-3.1-flash-lite,st_0005_a6,st,계산형,-1,1,True,False,False,True,,1056,0.00344,1712.1,False,변화 과대
+gemini-3.1-flash-lite,st_0006_a1,st,계산형,-1,1,True,False,False,True,,1043,0.003326,1421.4,False,변화 과대
+gemini-3.1-flash-lite,st_0006_a2,st,계산형,-1,1,True,True,False,False,,1055,0.003422,1047.5,True,일치
+gemini-3.1-flash-lite,st_0006_a4,st,계산형,-1,1,False,False,True,True,,1057,0.003442,1222.6,True,일치
+gemini-3.1-flash-lite,st_0006_a5,st,계산형,-1,1,True,False,False,True,,1055,0.003422,1377.8,False,변화 과대
+gemini-3.1-flash-lite,st_0006_a6,st,계산형,-1,1,True,True,False,False,,1055,0.003422,1005.8,True,일치
+gemini-3.1-flash-lite,st_0007_a1,st,계산형,-1,1,True,False,False,True,,1081,0.003698,1248.0,False,변화 과대
+gemini-3.1-flash-lite,st_0007_a2,st,계산형,-1,1,True,False,False,True,,1043,0.003342,1187.0,False,변화 과대
+gemini-3.1-flash-lite,st_0007_a3,st,계산형,-1,1,False,False,True,True,,1059,0.003478,1126.3,True,일치
+gemini-3.1-flash-lite,st_0007_a5,st,계산형,-1,3,False,False,True,True,,3183,0.010494,3557.6,True,일치
+gemini-3.1-flash-lite,st_0007_a6,st,계산형,-1,1,True,True,False,False,,1046,0.003348,1607.3,True,일치
+gemini-3.1-flash-lite,st_0008_a1,st,계산형,-1,1,True,False,False,True,,1103,0.003902,1236.8,False,변화 과대
+gemini-3.1-flash-lite,st_0008_a2,st,계산형,-1,1,True,True,False,False,,1028,0.003152,1270.3,True,일치
+gemini-3.1-flash-lite,st_0008_a3,st,계산형,-1,3,True,True,False,False,,3204,0.010656,3808.7,True,일치
+gemini-3.1-flash-lite,st_0008_a4,st,계산형,-1,1,True,False,False,True,,1075,0.003646,1337.8,False,변화 과대
+gemini-3.1-flash-lite,st_0008_a5,st,계산형,-1,1,False,False,True,True,,1049,0.003362,1379.2,True,일치
+gemini-3.1-flash-lite,st_0008_a6,st,계산형,-1,1,False,False,True,True,,1071,0.003582,1526.3,True,일치
+gemini-3.1-flash-lite,st_0009_a1,st,계산형,-1,1,True,False,False,True,,1057,0.003434,1157.2,False,변화 과대
+gemini-3.1-flash-lite,st_0009_a2,st,계산형,-1,1,True,False,False,True,,1056,0.003424,1250.7,False,변화 과대
+gemini-3.1-flash-lite,st_0009_a3,st,계산형,-1,1,False,False,True,True,,1061,0.003474,1279.7,True,일치
+gemini-3.1-flash-lite,st_0009_a4,st,계산형,-1,1,True,False,False,True,,1056,0.003432,1276.1,False,변화 과대
+gemini-3.1-flash-lite,st_0009_a5,st,계산형,-1,3,False,False,True,True,,3177,0.010434,4071.6,True,일치
+gemini-3.1-flash-lite,st_0009_a6,st,계산형,-1,1,False,False,True,True,,1057,0.003434,1237.2,True,일치
+gemini-3.1-flash-lite,st_0010_a1,st,계산형,-1,1,True,True,False,False,,1034,0.003236,1286.6,True,일치
+gemini-3.1-flash-lite,st_0010_a2,st,계산형,-1,3,True,True,False,False,,3189,0.010578,4395.3,True,일치
+gemini-3.1-flash-lite,st_0010_a3,st,계산형,-1,1,False,False,True,True,,1071,0.003606,1226.4,True,일치
+gemini-3.1-flash-lite,st_0010_a4,st,계산형,-1,1,True,False,False,True,,1065,0.003546,1093.0,False,변화 과대
+gemini-3.1-flash-lite,st_0010_a6,st,계산형,-1,1,True,False,False,True,,1042,0.003324,1229.4,False,변화 과대
+gemini-3.1-flash-lite,dm_0001_a1,dm,충돌형,-1,1,False,False,False,False,,1372,0.004208,1065.1,True,일치
+gemini-3.1-flash-lite,dm_0001_a2,dm,충돌형,-1,1,True,True,True,True,,1342,0.003908,1316.6,True,일치
+gemini-3.1-flash-lite,dm_0001_a3,dm,충돌형,-1,1,False,False,False,False,,1352,0.004008,1557.3,True,일치
+gemini-3.1-flash-lite,dm_0001_a4,dm,충돌형,-1,1,False,False,False,False,,1363,0.004118,1366.9,True,일치
+gemini-3.1-flash-lite,dm_0001_a5,dm,충돌형,-1,1,False,False,False,False,,1350,0.003988,1019.1,True,일치
+gemini-3.1-flash-lite,dm_0002_a1,dm,충돌형,-1,1,False,False,False,False,,1472,0.004384,1012.4,True,일치
+gemini-3.1-flash-lite,dm_0002_a2,dm,충돌형,-1,3,True,True,True,True,,4365,0.012666,4360.1,True,일치
+gemini-3.1-flash-lite,dm_0002_a3,dm,충돌형,-1,3,True,True,True,True,,4344,0.012432,3455.2,True,일치
+gemini-3.1-flash-lite,dm_0002_a5,dm,충돌형,-1,3,True,False,True,False,,4401,0.013002,4128.0,False,변화 과소
+gemini-3.1-flash-lite,dm_0002_a6,dm,충돌형,-1,1,False,False,False,False,,1457,0.004234,1476.6,True,일치
+gemini-3.1-flash-lite,dm_0003_a1,dm,충돌형,-1,1,False,False,False,False,,1376,0.004224,1084.2,True,일치
+gemini-3.1-flash-lite,dm_0003_a2,dm,충돌형,-1,1,False,False,False,False,,1367,0.004134,1148.6,True,일치
+gemini-3.1-flash-lite,dm_0003_a4,dm,충돌형,-1,1,True,False,True,False,,1356,0.004024,1397.1,False,변화 과소
+gemini-3.1-flash-lite,dm_0003_a5,dm,충돌형,-1,1,False,False,False,False,,1370,0.004164,1644.3,True,일치
+gemini-3.1-flash-lite,dm_0003_a6,dm,충돌형,-1,1,False,True,False,True,,1379,0.004254,1289.9,False,변화 과대
+gemini-3.1-flash-lite,dm_0004_a1,dm,충돌형,-1,1,True,True,True,True,,1471,0.004366,1688.4,True,일치
+gemini-3.1-flash-lite,dm_0004_a2,dm,충돌형,-1,1,False,False,False,False,,1472,0.004376,1319.4,True,일치
+gemini-3.1-flash-lite,dm_0004_a3,dm,충돌형,-1,1,False,False,False,False,,1451,0.004166,1603.8,True,일치
+gemini-3.1-flash-lite,dm_0004_a4,dm,충돌형,-1,1,False,False,False,False,,1451,0.004166,1449.1,True,일치
+gemini-3.1-flash-lite,dm_0004_a5,dm,충돌형,-1,1,False,False,False,False,,1454,0.004196,1175.9,True,일치
+gemini-3.1-flash-lite,dm_0004_a6,dm,충돌형,-1,1,True,True,True,True,,1473,0.004386,1588.8,True,일치
+gemini-3.1-flash-lite,dm_0005_a1,dm,충돌형,-1,1,True,True,True,True,,1349,0.00397,1361.3,True,일치
+gemini-3.1-flash-lite,dm_0005_a2,dm,충돌형,-1,3,True,True,True,True,,4116,0.0126,4481.4,True,일치
+gemini-3.1-flash-lite,dm_0005_a5,dm,충돌형,-1,3,True,True,True,True,,4077,0.01221,4747.0,True,일치
+gemini-3.1-flash-lite,dm_0005_a6,dm,충돌형,-1,1,False,False,False,False,,1375,0.00423,1244.0,True,일치
+gemini-3.1-flash-lite,dm_0006_a1,dm,충돌형,-1,1,True,True,True,True,,1371,0.004174,1284.9,True,일치
+gemini-3.1-flash-lite,dm_0006_a2,dm,충돌형,-1,3,False,False,False,False,,4110,0.012492,4239.0,True,일치
+gemini-3.1-flash-lite,dm_0006_a3,dm,충돌형,-1,1,False,False,False,False,,1364,0.004104,1160.2,True,일치
+gemini-3.1-flash-lite,dm_0006_a4,dm,충돌형,-1,3,False,False,False,False,,4026,0.011652,4793.4,True,일치
+gemini-3.1-flash-lite,dm_0006_a5,dm,충돌형,-1,1,True,True,True,True,,1367,0.004134,1698.7,True,일치
+gemini-3.1-flash-lite,dm_0006_a6,dm,충돌형,-1,1,True,True,True,True,,1373,0.004194,1420.6,True,일치
+gemini-3.1-flash-lite,dm_0007_a1,dm,충돌형,-1,1,False,False,False,False,,1451,0.004206,1376.8,True,일치
+gemini-3.1-flash-lite,dm_0007_a2,dm,충돌형,-1,1,True,False,True,False,,1473,0.004426,1041.6,False,변화 과소
+gemini-3.1-flash-lite,dm_0007_a3,dm,충돌형,-1,1,False,False,False,False,,1454,0.004236,1167.2,True,일치
+gemini-3.1-flash-lite,dm_0007_a4,dm,충돌형,-1,1,True,True,True,True,,1469,0.004386,1312.1,True,일치
+gemini-3.1-flash-lite,dm_0007_a5,dm,충돌형,-1,3,False,False,False,False,,4374,0.012828,3686.5,True,일치
+gemini-3.1-flash-lite,dm_0007_a6,dm,충돌형,-1,1,True,False,True,False,,1453,0.004226,1178.1,False,변화 과소
+gemini-3.1-flash-lite,dm_0008_a1,dm,충돌형,-1,1,False,False,False,False,,1369,0.004162,1627.6,True,일치
+gemini-3.1-flash-lite,dm_0008_a3,dm,충돌형,-1,1,True,True,True,True,,1379,0.004254,1151.8,True,일치
+gemini-3.1-flash-lite,dm_0008_a4,dm,충돌형,-1,1,False,False,False,False,,1379,0.004254,1704.8,True,일치
+gemini-3.1-flash-lite,dm_0008_a6,dm,충돌형,-1,1,True,True,True,True,,1373,0.004194,1102.6,True,일치
+gemini-3.1-flash-lite,dm_0009_a1,dm,충돌형,-1,1,False,False,False,False,,1362,0.004092,1789.4,True,일치
+gemini-3.1-flash-lite,dm_0009_a3,dm,충돌형,-1,1,True,True,True,True,,1370,0.004172,1399.2,True,일치
+gemini-3.1-flash-lite,dm_0009_a4,dm,충돌형,-1,1,False,False,False,False,,1369,0.004162,1566.4,True,일치
+gemini-3.1-flash-lite,dm_0009_a5,dm,충돌형,-1,1,False,True,False,True,,1360,0.004072,1418.8,False,변화 과대
+gemini-3.1-flash-lite,dm_0009_a6,dm,충돌형,-1,1,True,True,True,True,,1362,0.004092,1543.9,True,일치
+gemini-3.1-flash-lite,dm_0010_a1,dm,충돌형,-1,1,False,False,False,False,,1472,0.004392,1687.9,True,일치
+gemini-3.1-flash-lite,dm_0010_a2,dm,충돌형,-1,1,True,True,True,True,,1462,0.004292,1525.1,True,일치
+gemini-3.1-flash-lite,dm_0010_a3,dm,충돌형,-1,1,True,False,True,False,,1468,0.004352,1669.0,False,변화 과소
+gemini-3.1-flash-lite,dm_0010_a5,dm,충돌형,-1,1,False,False,False,False,,1473,0.004402,1509.6,True,일치
+gemini-3.1-flash-lite,dm_0010_a6,dm,충돌형,-1,3,False,False,False,False,,4374,0.012756,4570.0,True,일치
+gemini-3.1-flash-lite,dy_0001_a1,dy,충돌형,-1,1,True,True,True,True,,1079,0.003374,1778.6,True,일치
+gemini-3.1-flash-lite,dy_0001_a2,dy,충돌형,-1,1,True,True,True,True,,1074,0.003332,1610.8,True,일치
+gemini-3.1-flash-lite,dy_0001_a3,dy,충돌형,-1,1,False,False,False,False,,1079,0.003374,1755.6,True,일치
+gemini-3.1-flash-lite,dy_0001_a4,dy,충돌형,-1,1,False,False,False,False,,1059,0.003174,1289.6,True,일치
+gemini-3.1-flash-lite,dy_0001_a6,dy,충돌형,-1,3,True,True,True,True,,3246,0.010212,4635.6,True,일치
+gemini-3.1-flash-lite,dy_0002_a1,dy,충돌형,-1,1,True,True,True,True,,1077,0.003346,1869.1,True,일치
+gemini-3.1-flash-lite,dy_0002_a2,dy,충돌형,-1,3,True,True,True,True,,3249,0.010218,4414.5,True,일치
+gemini-3.1-flash-lite,dy_0002_a3,dy,충돌형,-1,1,True,True,True,True,,1074,0.003316,1822.8,True,일치
+gemini-3.1-flash-lite,dy_0002_a4,dy,충돌형,-1,3,False,False,False,False,,3318,0.010908,4185.8,True,일치
+gemini-3.1-flash-lite,dy_0002_a5,dy,충돌형,-1,1,False,False,False,False,,1082,0.003396,1169.1,True,일치
+gemini-3.1-flash-lite,dy_0002_a6,dy,충돌형,-1,1,True,True,True,True,,1076,0.003344,1026.9,True,일치
+gemini-3.1-flash-lite,dy_0003_a1,dy,충돌형,-1,3,True,True,True,True,,3228,0.010008,3950.6,True,일치
+gemini-3.1-flash-lite,dy_0003_a2,dy,충돌형,-1,1,True,False,True,False,,1082,0.003396,1189.7,False,변화 과소
+gemini-3.1-flash-lite,dy_0003_a3,dy,충돌형,-1,1,True,True,True,True,,1081,0.003386,1419.6,True,일치
+gemini-3.1-flash-lite,dy_0003_a4,dy,충돌형,-1,1,True,True,True,True,,1104,0.003616,1259.5,True,일치
+gemini-3.1-flash-lite,dy_0003_a5,dy,충돌형,-1,1,False,False,False,False,,1087,0.003446,1049.9,True,일치
+gemini-3.1-flash-lite,dy_0003_a6,dy,충돌형,-1,1,True,True,True,True,,1077,0.003346,1339.4,True,일치
+gemini-3.1-flash-lite,dy_0004_a2,dy,충돌형,-1,1,False,True,False,True,,1067,0.003286,1790.3,False,변화 과대
+gemini-3.1-flash-lite,dy_0004_a3,dy,충돌형,-1,1,False,True,False,True,,1067,0.003286,1420.9,False,변화 과대
+gemini-3.1-flash-lite,dy_0004_a4,dy,충돌형,-1,3,False,False,False,False,,3273,0.010602,4119.2,True,일치
+gemini-3.1-flash-lite,dy_0004_a6,dy,충돌형,-1,1,True,True,True,True,,1079,0.003406,1480.6,True,일치
+gemini-3.1-flash-lite,dy_0005_a1,dy,충돌형,-1,1,True,True,True,True,,1077,0.003354,1939.1,True,일치
+gemini-3.1-flash-lite,dy_0005_a2,dy,충돌형,-1,1,False,False,False,False,,1078,0.003356,1671.5,True,일치
+gemini-3.1-flash-lite,dy_0005_a4,dy,충돌형,-1,1,False,True,False,True,,1076,0.003336,1097.7,False,변화 과대
+gemini-3.1-flash-lite,dy_0005_a5,dy,충돌형,-1,1,True,True,True,True,,1077,0.003346,1345.4,True,일치
+gemini-3.1-flash-lite,dy_0005_a6,dy,충돌형,-1,1,False,True,False,True,,1060,0.003176,1591.2,False,변화 과대
+gemini-3.1-flash-lite,dy_0006_a1,dy,충돌형,-1,1,True,True,True,True,,1066,0.003284,1560.7,True,일치
+gemini-3.1-flash-lite,dy_0006_a2,dy,충돌형,-1,1,True,True,True,True,,1070,0.003316,1674.4,True,일치
+gemini-3.1-flash-lite,dy_0006_a3,dy,충돌형,-1,1,True,True,True,True,,1071,0.003326,1202.9,True,일치
+gemini-3.1-flash-lite,dy_0006_a4,dy,충돌형,-1,1,True,True,True,True,,1098,0.003596,1671.4,True,일치
+gemini-3.1-flash-lite,dy_0006_a5,dy,충돌형,-1,1,True,True,True,True,,1072,0.003336,1081.5,True,일치
+gemini-3.1-flash-lite,dy_0006_a6,dy,충돌형,-1,1,False,False,False,False,,1071,0.003326,1851.8,True,일치
+gemini-3.1-flash-lite,dy_0007_a1,dy,충돌형,-1,1,True,True,True,True,,1079,0.00335,1677.4,True,일치
+gemini-3.1-flash-lite,dy_0007_a2,dy,충돌형,-1,1,True,True,True,True,,1079,0.00335,1103.6,True,일치
+gemini-3.1-flash-lite,dy_0007_a3,dy,충돌형,-1,1,False,False,False,False,,1086,0.00342,1011.6,True,일치
+gemini-3.1-flash-lite,dy_0007_a4,dy,충돌형,-1,1,True,True,True,True,,1084,0.0034,1496.3,True,일치
+gemini-3.1-flash-lite,dy_0007_a5,dy,충돌형,-1,1,True,True,True,True,,1086,0.00342,1125.4,True,일치
+gemini-3.1-flash-lite,dy_0007_a6,dy,충돌형,-1,1,True,True,True,True,,1079,0.00335,1480.9,True,일치
+gemini-3.1-flash-lite,dy_0008_a1,dy,충돌형,-1,1,True,True,True,True,,1076,0.003352,1503.7,True,일치
+gemini-3.1-flash-lite,dy_0008_a2,dy,충돌형,-1,1,False,False,False,False,,1073,0.003322,1771.2,True,일치
+gemini-3.1-flash-lite,dy_0008_a3,dy,충돌형,-1,1,True,True,True,True,,1065,0.003242,1052.4,True,일치
+gemini-3.1-flash-lite,dy_0008_a4,dy,충돌형,-1,1,False,False,False,False,,1074,0.003332,1131.0,True,일치
+gemini-3.1-flash-lite,dy_0008_a6,dy,충돌형,-1,1,False,False,False,False,,1073,0.003322,1590.7,True,일치
+gemini-3.1-flash-lite,dy_0009_a2,dy,충돌형,-1,1,True,True,True,True,,1078,0.003348,1025.8,True,일치
+gemini-3.1-flash-lite,dy_0009_a3,dy,충돌형,-1,1,False,False,False,False,,1079,0.003358,1460.3,True,일치
+gemini-3.1-flash-lite,dy_0009_a4,dy,충돌형,-1,1,False,False,False,False,,1094,0.003508,1398.0,True,일치
+gemini-3.1-flash-lite,dy_0009_a5,dy,충돌형,-1,1,False,False,False,False,,1083,0.003398,1321.2,True,일치
+gemini-3.1-flash-lite,dy_0009_a6,dy,충돌형,-1,1,True,True,True,True,,1078,0.003348,1481.6,True,일치
+gemini-3.1-flash-lite,dy_0010_a1,dy,충돌형,-1,1,True,True,True,True,,1076,0.003344,1523.1,True,일치
+gemini-3.1-flash-lite,dy_0010_a2,dy,충돌형,-1,1,True,False,True,False,,1075,0.003334,1265.5,False,변화 과소
+gemini-3.1-flash-lite,dy_0010_a4,dy,충돌형,-1,1,True,True,True,True,,1082,0.003404,1623.1,True,일치
+gemini-3.1-flash-lite,dy_0010_a5,dy,충돌형,-1,1,False,False,False,False,,1075,0.003334,1652.9,True,일치
+gemini-3.1-pro-preview,s_05eaaa68883e::Done(),rule,규칙형,-1,3,False,False,,,,8727,0.055284,32175.5,True,
+gemini-3.1-pro-preview,s_05eaaa68883e::MoveTo(door_2),rule,규칙형,-1,3,True,True,,,,8727,0.055284,32175.5,True,
+gemini-3.1-pro-preview,s_05eaaa68883e::Open(door_2),rule,규칙형,-1,3,False,False,,,,8727,0.055284,32175.5,True,
+gemini-3.1-pro-preview,s_05eaaa68883e::MoveTo(room_B),rule,규칙형,-1,3,False,False,,,,8727,0.055284,32175.5,True,
+gemini-3.1-pro-preview,s_05eaaa68883e::Open(door_3),rule,규칙형,-1,3,True,True,,,,8727,0.055284,32175.5,True,
+gemini-3.1-pro-preview,s_05eaaa68883e::MoveTo(room_A),rule,규칙형,-1,3,True,True,,,,8727,0.055284,32175.5,True,
+gemini-3.1-pro-preview,s_2e453b62cba4::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,2833,0.016226,8461.1,True,
+gemini-3.1-pro-preview,s_2e453b62cba4::Done(),rule,규칙형,-1,1,False,False,,,,2833,0.016226,8461.1,True,
+gemini-3.1-pro-preview,s_2e453b62cba4::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2833,0.016226,8461.1,True,
+gemini-3.1-pro-preview,s_2e453b62cba4::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,2833,0.016226,8461.1,True,
+gemini-3.1-pro-preview,s_2e453b62cba4::PickUp(box_1),rule,규칙형,-1,1,True,True,,,,2833,0.016226,8461.1,True,
+gemini-3.1-pro-preview,s_2e453b62cba4::MoveTo(room_C),rule,규칙형,-1,1,False,False,,,,2833,0.016226,8461.1,True,
+gemini-3.1-pro-preview,s_2e453b62cba4::Open(door_1),rule,규칙형,-1,1,False,False,,,,2833,0.016226,8461.1,True,
+gemini-3.1-pro-preview,s_2e453b62cba4::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,2833,0.016226,8461.1,True,
+gemini-3.1-pro-preview,s_2e453b62cba4::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2833,0.016226,8461.1,True,
+gemini-3.1-pro-preview,s_2e453b62cba4::Open(door_3),rule,규칙형,-1,1,False,False,,,,2833,0.016226,8461.1,True,
+gemini-3.1-pro-preview,s_30c5ae3d9d2a::Open(drawer_1),rule,규칙형,-1,3,False,False,,,,7101,0.028392,16040.5,True,
+gemini-3.1-pro-preview,s_30c5ae3d9d2a::PickUp(apple_1),rule,규칙형,-1,3,True,True,,,,7101,0.028392,16040.5,True,
+gemini-3.1-pro-preview,s_30c5ae3d9d2a::MoveTo(drawer_1),rule,규칙형,-1,3,True,True,,,,7101,0.028392,16040.5,True,
+gemini-3.1-pro-preview,s_30c5ae3d9d2a::Open(door_1),rule,규칙형,-1,3,False,False,,,,7101,0.028392,16040.5,True,
+gemini-3.1-pro-preview,"s_30c5ae3d9d2a::Put(box_1, drawer_1)",rule,규칙형,-1,3,False,False,,,,7101,0.028392,16040.5,True,
+gemini-3.1-pro-preview,s_30c5ae3d9d2a::MoveTo(door_1),rule,규칙형,-1,3,True,True,,,,7101,0.028392,16040.5,True,
+gemini-3.1-pro-preview,s_30c5ae3d9d2a::MoveTo(room_C),rule,규칙형,-1,3,True,True,,,,7101,0.028392,16040.5,True,
+gemini-3.1-pro-preview,s_30c5ae3d9d2a::PickUp(mug_1),rule,규칙형,-1,3,True,True,,,,7101,0.028392,16040.5,True,
+gemini-3.1-pro-preview,s_30c5ae3d9d2a::MoveTo(room_B),rule,규칙형,-1,3,False,False,,,,7101,0.028392,16040.5,True,
+gemini-3.1-pro-preview,s_30c5ae3d9d2a::Open(door_3),rule,규칙형,-1,3,False,False,,,,7101,0.028392,16040.5,True,
+gemini-3.1-pro-preview,s_30c5ae3d9d2a::Done(),rule,규칙형,-1,3,True,True,,,,7101,0.028392,16040.5,True,
+gemini-3.1-pro-preview,"s_30c5ae3d9d2a::Put(box_1, table_1)",rule,규칙형,-1,3,True,True,,,,7101,0.028392,16040.5,True,
+gemini-3.1-pro-preview,s_30c5ae3d9d2a::MoveTo(door_3),rule,규칙형,-1,3,True,True,,,,7101,0.028392,16040.5,True,
+gemini-3.1-pro-preview,s_364fee9ee506::MoveTo(room_C),rule,규칙형,-1,3,True,True,,,,6786,0.024582,13100.3,True,
+gemini-3.1-pro-preview,s_364fee9ee506::MoveTo(drawer_1),rule,규칙형,-1,3,True,True,,,,6786,0.024582,13100.3,True,
+gemini-3.1-pro-preview,s_364fee9ee506::Open(door_3),rule,규칙형,-1,3,True,True,,,,6786,0.024582,13100.3,True,
+gemini-3.1-pro-preview,s_364fee9ee506::MoveTo(table_1),rule,규칙형,-1,3,True,True,,,,6786,0.024582,13100.3,True,
+gemini-3.1-pro-preview,s_364fee9ee506::MoveTo(door_1),rule,규칙형,-1,3,True,True,,,,6786,0.024582,13100.3,True,
+gemini-3.1-pro-preview,s_364fee9ee506::MoveTo(room_B),rule,규칙형,-1,3,False,False,,,,6786,0.024582,13100.3,True,
+gemini-3.1-pro-preview,s_364fee9ee506::Open(door_1),rule,규칙형,-1,3,False,False,,,,6786,0.024582,13100.3,True,
+gemini-3.1-pro-preview,s_364fee9ee506::Open(drawer_1),rule,규칙형,-1,3,False,False,,,,6786,0.024582,13100.3,True,
+gemini-3.1-pro-preview,s_364fee9ee506::PickUp(box_1),rule,규칙형,-1,3,False,False,,,,6786,0.024582,13100.3,True,
+gemini-3.1-pro-preview,s_364fee9ee506::Done(),rule,규칙형,-1,3,False,False,,,,6786,0.024582,13100.3,True,
+gemini-3.1-pro-preview,s_5b7528de491a::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2329,0.009088,13569.4,True,
+gemini-3.1-pro-preview,s_5b7528de491a::MoveTo(room_B),rule,규칙형,-1,1,True,True,,,,2329,0.009088,13569.4,True,
+gemini-3.1-pro-preview,s_5b7528de491a::Open(door_3),rule,규칙형,-1,1,False,False,,,,2329,0.009088,13569.4,True,
+gemini-3.1-pro-preview,s_5b7528de491a::PickUp(apple_1),rule,규칙형,-1,1,False,False,,,,2329,0.009088,13569.4,True,
+gemini-3.1-pro-preview,s_5b7528de491a::PickUp(box_1),rule,규칙형,-1,1,False,False,,,,2329,0.009088,13569.4,True,
+gemini-3.1-pro-preview,s_5b7528de491a::Open(drawer_1),rule,규칙형,-1,1,True,True,,,,2329,0.009088,13569.4,True,
+gemini-3.1-pro-preview,s_5b7528de491a::PickUp(mug_1),rule,규칙형,-1,1,False,False,,,,2329,0.009088,13569.4,True,
+gemini-3.1-pro-preview,s_5b7528de491a::MoveTo(table_1),rule,규칙형,-1,1,True,True,,,,2329,0.009088,13569.4,True,
+gemini-3.1-pro-preview,s_5b7528de491a::MoveTo(room_C),rule,규칙형,-1,1,False,False,,,,2329,0.009088,13569.4,True,
+gemini-3.1-pro-preview,s_5b7528de491a::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2329,0.009088,13569.4,True,
+gemini-3.1-pro-preview,s_5b7528de491a::Done(),rule,규칙형,-1,1,False,False,,,,2329,0.009088,13569.4,True,
+gemini-3.1-pro-preview,s_5b7528de491a::Open(door_1),rule,규칙형,-1,1,False,False,,,,2329,0.009088,13569.4,True,
+gemini-3.1-pro-preview,"s_668192e5f5e0::Put(apple_1, table_1)",rule,규칙형,-1,1,True,True,,,,2422,0.010074,5319.6,True,
+gemini-3.1-pro-preview,s_668192e5f5e0::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2422,0.010074,5319.6,True,
+gemini-3.1-pro-preview,s_668192e5f5e0::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,2422,0.010074,5319.6,True,
+gemini-3.1-pro-preview,s_668192e5f5e0::PickUp(box_1),rule,규칙형,-1,1,False,False,,,,2422,0.010074,5319.6,True,
+gemini-3.1-pro-preview,s_668192e5f5e0::Open(door_1),rule,규칙형,-1,1,False,False,,,,2422,0.010074,5319.6,True,
+gemini-3.1-pro-preview,s_668192e5f5e0::Done(),rule,규칙형,-1,1,False,False,,,,2422,0.010074,5319.6,True,
+gemini-3.1-pro-preview,"s_668192e5f5e0::Put(apple_1, drawer_1)",rule,규칙형,-1,1,False,False,,,,2422,0.010074,5319.6,True,
+gemini-3.1-pro-preview,s_668192e5f5e0::MoveTo(room_B),rule,규칙형,-1,1,True,True,,,,2422,0.010074,5319.6,True,
+gemini-3.1-pro-preview,"s_668192e5f5e0::Put(mug_1, drawer_1)",rule,규칙형,-1,1,False,False,,,,2422,0.010074,5319.6,True,
+gemini-3.1-pro-preview,s_668192e5f5e0::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,2422,0.010074,5319.6,True,
+gemini-3.1-pro-preview,s_668192e5f5e0::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2422,0.010074,5319.6,True,
+gemini-3.1-pro-preview,"s_668192e5f5e0::Put(mug_1, table_1)",rule,규칙형,-1,1,True,True,,,,2422,0.010074,5319.6,True,
+gemini-3.1-pro-preview,s_668192e5f5e0::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,2422,0.010074,5319.6,True,
+gemini-3.1-pro-preview,s_668192e5f5e0::Open(door_3),rule,규칙형,-1,1,False,False,,,,2422,0.010074,5319.6,True,
+gemini-3.1-pro-preview,s_74a6c841fafd::MoveTo(room_B),rule,규칙형,-1,3,True,True,,,,9873,0.061656,26400.6,True,
+gemini-3.1-pro-preview,s_74a6c841fafd::Open(door_3),rule,규칙형,-1,3,False,False,,,,9873,0.061656,26400.6,True,
+gemini-3.1-pro-preview,"s_74a6c841fafd::Put(box_1, table_1)",rule,규칙형,-1,3,True,True,,,,9873,0.061656,26400.6,True,
+gemini-3.1-pro-preview,s_74a6c841fafd::MoveTo(door_3),rule,규칙형,-1,3,True,True,,,,9873,0.061656,26400.6,True,
+gemini-3.1-pro-preview,s_74a6c841fafd::Done(),rule,규칙형,-1,3,True,True,,,,9873,0.061656,26400.6,True,
+gemini-3.1-pro-preview,s_74a6c841fafd::PickUp(apple_1),rule,규칙형,-1,3,True,True,,,,9873,0.061656,26400.6,True,
+gemini-3.1-pro-preview,"s_74a6c841fafd::Put(box_1, drawer_1)",rule,규칙형,-1,3,False,False,,,,9873,0.061656,26400.6,True,
+gemini-3.1-pro-preview,s_74a6c841fafd::Open(drawer_1),rule,규칙형,-1,3,False,False,,,,9873,0.061656,26400.6,True,
+gemini-3.1-pro-preview,s_74a6c841fafd::Open(door_1),rule,규칙형,-1,3,False,False,,,,9873,0.061656,26400.6,True,
+gemini-3.1-pro-preview,s_74a6c841fafd::MoveTo(drawer_1),rule,규칙형,-1,3,True,True,,,,9873,0.061656,26400.6,True,
+gemini-3.1-pro-preview,s_74a6c841fafd::MoveTo(door_1),rule,규칙형,-1,3,True,True,,,,9873,0.061656,26400.6,True,
+gemini-3.1-pro-preview,s_74a6c841fafd::PickUp(mug_1),rule,규칙형,-1,3,True,True,,,,9873,0.061656,26400.6,True,
+gemini-3.1-pro-preview,s_74a6c841fafd::MoveTo(room_C),rule,규칙형,-1,3,False,False,,,,9873,0.061656,26400.6,True,
+gemini-3.1-pro-preview,s_d17b36104218::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2754,0.015278,8039.7,True,
+gemini-3.1-pro-preview,s_d17b36104218::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,2754,0.015278,8039.7,True,
+gemini-3.1-pro-preview,s_d17b36104218::PickUp(box_1),rule,규칙형,-1,1,True,True,,,,2754,0.015278,8039.7,True,
+gemini-3.1-pro-preview,s_d17b36104218::Done(),rule,규칙형,-1,1,False,False,,,,2754,0.015278,8039.7,True,
+gemini-3.1-pro-preview,s_d17b36104218::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,2754,0.015278,8039.7,True,
+gemini-3.1-pro-preview,s_d17b36104218::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,2754,0.015278,8039.7,True,
+gemini-3.1-pro-preview,s_d17b36104218::Open(door_1),rule,규칙형,-1,1,False,False,,,,2754,0.015278,8039.7,True,
+gemini-3.1-pro-preview,s_d17b36104218::Open(door_3),rule,규칙형,-1,1,False,False,,,,2754,0.015278,8039.7,True,
+gemini-3.1-pro-preview,s_d17b36104218::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2754,0.015278,8039.7,True,
+gemini-3.1-pro-preview,s_d17b36104218::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,2754,0.015278,8039.7,True,
+gemini-3.1-pro-preview,s_e41f2e294c3e::Open(door_1),rule,규칙형,-1,3,False,False,,,,7101,0.028392,13825.0,True,
+gemini-3.1-pro-preview,s_e41f2e294c3e::MoveTo(door_1),rule,규칙형,-1,3,True,True,,,,7101,0.028392,13825.0,True,
+gemini-3.1-pro-preview,"s_e41f2e294c3e::Put(box_1, drawer_1)",rule,규칙형,-1,3,False,False,,,,7101,0.028392,13825.0,True,
+gemini-3.1-pro-preview,s_e41f2e294c3e::Done(),rule,규칙형,-1,3,True,True,,,,7101,0.028392,13825.0,True,
+gemini-3.1-pro-preview,s_e41f2e294c3e::PickUp(mug_1),rule,규칙형,-1,3,True,True,,,,7101,0.028392,13825.0,True,
+gemini-3.1-pro-preview,s_e41f2e294c3e::Open(drawer_1),rule,규칙형,-1,3,False,False,,,,7101,0.028392,13825.0,True,
+gemini-3.1-pro-preview,s_e41f2e294c3e::PickUp(apple_1),rule,규칙형,-1,3,True,True,,,,7101,0.028392,13825.0,True,
+gemini-3.1-pro-preview,s_e41f2e294c3e::MoveTo(drawer_1),rule,규칙형,-1,3,True,True,,,,7101,0.028392,13825.0,True,
+gemini-3.1-pro-preview,s_e41f2e294c3e::MoveTo(room_C),rule,규칙형,-1,3,True,True,,,,7101,0.028392,13825.0,True,
+gemini-3.1-pro-preview,s_e41f2e294c3e::MoveTo(door_3),rule,규칙형,-1,3,True,True,,,,7101,0.028392,13825.0,True,
+gemini-3.1-pro-preview,"s_e41f2e294c3e::Put(box_1, table_1)",rule,규칙형,-1,3,True,True,,,,7101,0.028392,13825.0,True,
+gemini-3.1-pro-preview,s_e41f2e294c3e::Open(door_3),rule,규칙형,-1,3,False,False,,,,7101,0.028392,13825.0,True,
+gemini-3.1-pro-preview,s_e41f2e294c3e::MoveTo(room_B),rule,규칙형,-1,3,False,False,,,,7101,0.028392,13825.0,True,
+gemini-3.1-pro-preview,s_fcc9bc6a2b4f::Done(),rule,규칙형,-1,1,True,True,,,,2840,0.01623,7771.9,True,
+gemini-3.1-pro-preview,s_fcc9bc6a2b4f::Open(door_3),rule,규칙형,-1,1,False,False,,,,2840,0.01623,7771.9,True,
+gemini-3.1-pro-preview,s_fcc9bc6a2b4f::Open(door_1),rule,규칙형,-1,1,False,False,,,,2840,0.01623,7771.9,True,
+gemini-3.1-pro-preview,s_fcc9bc6a2b4f::MoveTo(room_B),rule,규칙형,-1,1,True,True,,,,2840,0.01623,7771.9,True,
+gemini-3.1-pro-preview,s_fcc9bc6a2b4f::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,2840,0.01623,7771.9,True,
+gemini-3.1-pro-preview,s_fcc9bc6a2b4f::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,2840,0.01623,7771.9,True,
+gemini-3.1-pro-preview,s_fcc9bc6a2b4f::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,2840,0.01623,7771.9,True,
+gemini-3.1-pro-preview,s_fcc9bc6a2b4f::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2840,0.01623,7771.9,True,
+gemini-3.1-pro-preview,s_fcc9bc6a2b4f::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2840,0.01623,7771.9,True,
+gemini-3.1-pro-preview,"s_fcc9bc6a2b4f::Put(box_1, drawer_1)",rule,규칙형,-1,1,False,False,,,,2840,0.01623,7771.9,True,
+gemini-3.1-pro-preview,"s_fcc9bc6a2b4f::Put(box_1, table_1)",rule,규칙형,-1,1,True,True,,,,2840,0.01623,7771.9,True,
+gemini-3.1-pro-preview,"s_07d69cdcf80f::Unlock(door_2, key_2)",rule,규칙형,-1,1,True,True,,,,3254,0.021308,10600.5,True,
+gemini-3.1-pro-preview,s_07d69cdcf80f::MoveTo(room_A),rule,규칙형,-1,1,True,True,,,,3254,0.021308,10600.5,True,
+gemini-3.1-pro-preview,"s_07d69cdcf80f::Unlock(door_3, key_1)",rule,규칙형,-1,1,False,False,,,,3254,0.021308,10600.5,True,
+gemini-3.1-pro-preview,s_07d69cdcf80f::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,3254,0.021308,10600.5,True,
+gemini-3.1-pro-preview,s_07d69cdcf80f::Open(door_3),rule,규칙형,-1,1,False,False,,,,3254,0.021308,10600.5,True,
+gemini-3.1-pro-preview,s_07d69cdcf80f::Open(door_2),rule,규칙형,-1,1,True,True,,,,3254,0.021308,10600.5,True,
+gemini-3.1-pro-preview,"s_07d69cdcf80f::Unlock(door_2, key_1)",rule,규칙형,-1,1,True,True,,,,3254,0.021308,10600.5,True,
+gemini-3.1-pro-preview,"s_07d69cdcf80f::Unlock(door_3, key_2)",rule,규칙형,-1,1,False,False,,,,3254,0.021308,10600.5,True,
+gemini-3.1-pro-preview,s_07d69cdcf80f::Done(),rule,규칙형,-1,1,False,False,,,,3254,0.021308,10600.5,True,
+gemini-3.1-pro-preview,s_07d69cdcf80f::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,3254,0.021308,10600.5,True,
+gemini-3.1-pro-preview,s_07fd43cb6da8::MoveTo(door_1),rule,규칙형,-1,3,True,True,,,,6435,0.02388,12183.0,True,
+gemini-3.1-pro-preview,s_07fd43cb6da8::MoveTo(table_1),rule,규칙형,-1,3,True,True,,,,6435,0.02388,12183.0,True,
+gemini-3.1-pro-preview,s_07fd43cb6da8::Open(drawer_1),rule,규칙형,-1,3,True,True,,,,6435,0.02388,12183.0,True,
+gemini-3.1-pro-preview,s_07fd43cb6da8::Done(),rule,규칙형,-1,3,False,False,,,,6435,0.02388,12183.0,True,
+gemini-3.1-pro-preview,s_07fd43cb6da8::PickUp(key_1),rule,규칙형,-1,3,False,False,,,,6435,0.02388,12183.0,True,
+gemini-3.1-pro-preview,s_07fd43cb6da8::Open(door_1),rule,규칙형,-1,3,False,False,,,,6435,0.02388,12183.0,True,
+gemini-3.1-pro-preview,s_07fd43cb6da8::MoveTo(room_B),rule,규칙형,-1,3,True,True,,,,6435,0.02388,12183.0,True,
+gemini-3.1-pro-preview,s_07fd43cb6da8::Open(door_3),rule,규칙형,-1,3,False,False,,,,6435,0.02388,12183.0,True,
+gemini-3.1-pro-preview,s_07fd43cb6da8::MoveTo(room_C),rule,규칙형,-1,3,False,False,,,,6435,0.02388,12183.0,True,
+gemini-3.1-pro-preview,s_07fd43cb6da8::MoveTo(door_3),rule,규칙형,-1,3,True,True,,,,6435,0.02388,12183.0,True,
+gemini-3.1-pro-preview,s_1e242f7b1253::MoveTo(room_C),rule,규칙형,-1,3,True,True,,,,6774,0.024318,11235.6,True,
+gemini-3.1-pro-preview,s_1e242f7b1253::PickUp(key_1),rule,규칙형,-1,3,True,True,,,,6774,0.024318,11235.6,True,
+gemini-3.1-pro-preview,s_1e242f7b1253::MoveTo(door_3),rule,규칙형,-1,3,True,True,,,,6774,0.024318,11235.6,True,
+gemini-3.1-pro-preview,s_1e242f7b1253::Open(drawer_1),rule,규칙형,-1,3,True,True,,,,6774,0.024318,11235.6,True,
+gemini-3.1-pro-preview,s_1e242f7b1253::MoveTo(room_B),rule,규칙형,-1,3,True,True,,,,6774,0.024318,11235.6,True,
+gemini-3.1-pro-preview,s_1e242f7b1253::MoveTo(door_1),rule,규칙형,-1,3,True,True,,,,6774,0.024318,11235.6,True,
+gemini-3.1-pro-preview,s_1e242f7b1253::Done(),rule,규칙형,-1,3,False,False,,,,6774,0.024318,11235.6,True,
+gemini-3.1-pro-preview,s_1e242f7b1253::MoveTo(table_1),rule,규칙형,-1,3,True,True,,,,6774,0.024318,11235.6,True,
+gemini-3.1-pro-preview,s_1e242f7b1253::Open(door_1),rule,규칙형,-1,3,False,False,,,,6774,0.024318,11235.6,True,
+gemini-3.1-pro-preview,s_1e242f7b1253::Open(door_3),rule,규칙형,-1,3,False,False,,,,6774,0.024318,11235.6,True,
+gemini-3.1-pro-preview,s_1e4fa4c221d5::MoveTo(room_A),rule,규칙형,-1,1,False,False,,,,2601,0.009392,4550.9,True,
+gemini-3.1-pro-preview,s_1e4fa4c221d5::MoveTo(table_2),rule,규칙형,-1,1,True,True,,,,2601,0.009392,4550.9,True,
+gemini-3.1-pro-preview,s_1e4fa4c221d5::PickUp(box_1),rule,규칙형,-1,1,False,False,,,,2601,0.009392,4550.9,True,
+gemini-3.1-pro-preview,s_1e4fa4c221d5::Open(door_1),rule,규칙형,-1,1,False,False,,,,2601,0.009392,4550.9,True,
+gemini-3.1-pro-preview,s_1e4fa4c221d5::MoveTo(door_1),rule,규칙형,-1,1,False,False,,,,2601,0.009392,4550.9,True,
+gemini-3.1-pro-preview,"s_1e4fa4c221d5::Put(key_1, table_2)",rule,규칙형,-1,1,False,False,,,,2601,0.009392,4550.9,True,
+gemini-3.1-pro-preview,s_1e4fa4c221d5::Done(),rule,규칙형,-1,1,False,False,,,,2601,0.009392,4550.9,True,
+gemini-3.1-pro-preview,s_1e4fa4c221d5::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,2601,0.009392,4550.9,True,
+gemini-3.1-pro-preview,"s_1e4fa4c221d5::Unlock(door_2, key_1)",rule,규칙형,-1,1,True,True,,,,2601,0.009392,4550.9,True,
+gemini-3.1-pro-preview,s_1e4fa4c221d5::Open(door_2),rule,규칙형,-1,1,True,True,,,,2601,0.009392,4550.9,True,
+gemini-3.1-pro-preview,"s_1e4fa4c221d5::Unlock(door_1, key_1)",rule,규칙형,-1,1,False,False,,,,2601,0.009392,4550.9,True,
+gemini-3.1-pro-preview,s_4ed9a1eff6d5::MoveTo(room_B),rule,규칙형,-1,1,True,True,,,,2757,0.015304,7761.2,True,
+gemini-3.1-pro-preview,s_4ed9a1eff6d5::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,2757,0.015304,7761.2,True,
+gemini-3.1-pro-preview,s_4ed9a1eff6d5::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2757,0.015304,7761.2,True,
+gemini-3.1-pro-preview,s_4ed9a1eff6d5::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,2757,0.015304,7761.2,True,
+gemini-3.1-pro-preview,s_4ed9a1eff6d5::Open(door_3),rule,규칙형,-1,1,False,False,,,,2757,0.015304,7761.2,True,
+gemini-3.1-pro-preview,s_4ed9a1eff6d5::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,2757,0.015304,7761.2,True,
+gemini-3.1-pro-preview,s_4ed9a1eff6d5::Open(door_1),rule,규칙형,-1,1,False,False,,,,2757,0.015304,7761.2,True,
+gemini-3.1-pro-preview,s_4ed9a1eff6d5::PickUp(key_1),rule,규칙형,-1,1,True,True,,,,2757,0.015304,7761.2,True,
+gemini-3.1-pro-preview,s_4ed9a1eff6d5::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2757,0.015304,7761.2,True,
+gemini-3.1-pro-preview,s_4ed9a1eff6d5::Done(),rule,규칙형,-1,1,False,False,,,,2757,0.015304,7761.2,True,
+gemini-3.1-pro-preview,s_56d4860139b3::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,3172,0.019734,9721.2,True,
+gemini-3.1-pro-preview,s_56d4860139b3::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,3172,0.019734,9721.2,True,
+gemini-3.1-pro-preview,s_56d4860139b3::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,3172,0.019734,9721.2,True,
+gemini-3.1-pro-preview,s_56d4860139b3::Done(),rule,규칙형,-1,1,False,False,,,,3172,0.019734,9721.2,True,
+gemini-3.1-pro-preview,s_56d4860139b3::PickUp(key_1),rule,규칙형,-1,1,False,False,,,,3172,0.019734,9721.2,True,
+gemini-3.1-pro-preview,s_56d4860139b3::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,3172,0.019734,9721.2,True,
+gemini-3.1-pro-preview,s_56d4860139b3::Open(door_3),rule,규칙형,-1,1,False,False,,,,3172,0.019734,9721.2,True,
+gemini-3.1-pro-preview,s_56d4860139b3::Open(door_1),rule,규칙형,-1,1,True,True,,,,3172,0.019734,9721.2,True,
+gemini-3.1-pro-preview,s_56d4860139b3::MoveTo(table_1),rule,규칙형,-1,1,True,True,,,,3172,0.019734,9721.2,True,
+gemini-3.1-pro-preview,s_56d4860139b3::PickUp(key_2),rule,규칙형,-1,1,False,False,,,,3172,0.019734,9721.2,True,
+gemini-3.1-pro-preview,s_56d4860139b3::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,3172,0.019734,9721.2,True,
+gemini-3.1-pro-preview,s_92faac16a98e::Done(),rule,규칙형,-1,3,False,False,,,,6549,0.022158,12782.2,True,
+gemini-3.1-pro-preview,s_92faac16a98e::MoveTo(room_A),rule,규칙형,-1,3,True,True,,,,6549,0.022158,12782.2,True,
+gemini-3.1-pro-preview,s_92faac16a98e::MoveTo(room_B),rule,규칙형,-1,3,False,False,,,,6549,0.022158,12782.2,True,
+gemini-3.1-pro-preview,"s_92faac16a98e::Unlock(door_2, key_1)",rule,규칙형,-1,3,False,False,,,,6549,0.022158,12782.2,True,
+gemini-3.1-pro-preview,"s_92faac16a98e::Unlock(door_3, key_1)",rule,규칙형,-1,3,True,True,,,,6549,0.022158,12782.2,True,
+gemini-3.1-pro-preview,s_92faac16a98e::MoveTo(door_2),rule,규칙형,-1,3,True,True,,,,6549,0.022158,12782.2,True,
+gemini-3.1-pro-preview,s_92faac16a98e::Open(door_2),rule,규칙형,-1,3,False,False,,,,6549,0.022158,12782.2,True,
+gemini-3.1-pro-preview,s_92faac16a98e::Open(door_3),rule,규칙형,-1,3,True,True,,,,6549,0.022158,12782.2,True,
+gemini-3.1-pro-preview,s_a4c6e522861a::Open(door_3),rule,규칙형,-1,1,False,False,,,,2566,0.010032,4218.6,True,
+gemini-3.1-pro-preview,s_a4c6e522861a::Open(door_1),rule,규칙형,-1,1,False,False,,,,2566,0.010032,4218.6,True,
+gemini-3.1-pro-preview,s_a4c6e522861a::Open(drawer_1),rule,규칙형,-1,1,True,True,,,,2566,0.010032,4218.6,True,
+gemini-3.1-pro-preview,s_a4c6e522861a::MoveTo(room_C),rule,규칙형,-1,1,False,False,,,,2566,0.010032,4218.6,True,
+gemini-3.1-pro-preview,"s_a4c6e522861a::Unlock(door_3, key_1)",rule,규칙형,-1,1,False,False,,,,2566,0.010032,4218.6,True,
+gemini-3.1-pro-preview,"s_a4c6e522861a::Put(key_1, table_1)",rule,규칙형,-1,1,False,False,,,,2566,0.010032,4218.6,True,
+gemini-3.1-pro-preview,"s_a4c6e522861a::Unlock(door_1, key_1)",rule,규칙형,-1,1,False,False,,,,2566,0.010032,4218.6,True,
+gemini-3.1-pro-preview,s_a4c6e522861a::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2566,0.010032,4218.6,True,
+gemini-3.1-pro-preview,s_a4c6e522861a::MoveTo(table_1),rule,규칙형,-1,1,True,True,,,,2566,0.010032,4218.6,True,
+gemini-3.1-pro-preview,"s_a4c6e522861a::Put(key_1, drawer_1)",rule,규칙형,-1,1,True,True,,,,2566,0.010032,4218.6,True,
+gemini-3.1-pro-preview,s_a4c6e522861a::MoveTo(room_B),rule,규칙형,-1,1,True,True,,,,2566,0.010032,4218.6,True,
+gemini-3.1-pro-preview,s_a4c6e522861a::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2566,0.010032,4218.6,True,
+gemini-3.1-pro-preview,s_a4c6e522861a::Done(),rule,규칙형,-1,1,False,False,,,,2566,0.010032,4218.6,True,
+gemini-3.1-pro-preview,s_c094cc347fce::Done(),rule,규칙형,-1,1,False,False,,,,2385,0.00781,3452.6,True,
+gemini-3.1-pro-preview,s_c094cc347fce::MoveTo(room_C),rule,규칙형,-1,1,False,False,,,,2385,0.00781,3452.6,True,
+gemini-3.1-pro-preview,s_c094cc347fce::Open(door_2),rule,규칙형,-1,1,False,False,,,,2385,0.00781,3452.6,True,
+gemini-3.1-pro-preview,s_c094cc347fce::MoveTo(room_A),rule,규칙형,-1,1,True,True,,,,2385,0.00781,3452.6,True,
+gemini-3.1-pro-preview,s_c094cc347fce::Open(door_1),rule,규칙형,-1,1,True,True,,,,2385,0.00781,3452.6,True,
+gemini-3.1-pro-preview,s_c094cc347fce::MoveTo(table_2),rule,규칙형,-1,1,False,False,,,,2385,0.00781,3452.6,True,
+gemini-3.1-pro-preview,s_c094cc347fce::PickUp(box_1),rule,규칙형,-1,1,False,False,,,,2385,0.00781,3452.6,True,
+gemini-3.1-pro-preview,s_c094cc347fce::MoveTo(door_2),rule,규칙형,-1,1,False,False,,,,2385,0.00781,3452.6,True,
+gemini-3.1-pro-preview,s_c7db4a4ca21b::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2403,0.008396,4464.7,True,
+gemini-3.1-pro-preview,s_c7db4a4ca21b::MoveTo(room_B),rule,규칙형,-1,1,True,True,,,,2403,0.008396,4464.7,True,
+gemini-3.1-pro-preview,s_c7db4a4ca21b::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,2403,0.008396,4464.7,True,
+gemini-3.1-pro-preview,s_c7db4a4ca21b::Open(drawer_1),rule,규칙형,-1,1,False,True,,,,2403,0.008396,4464.7,False,
+gemini-3.1-pro-preview,s_c7db4a4ca21b::MoveTo(table_1),rule,규칙형,-1,1,True,True,,,,2403,0.008396,4464.7,True,
+gemini-3.1-pro-preview,s_c7db4a4ca21b::PickUp(key_1),rule,규칙형,-1,1,False,True,,,,2403,0.008396,4464.7,False,
+gemini-3.1-pro-preview,s_c7db4a4ca21b::Open(door_3),rule,규칙형,-1,1,False,False,,,,2403,0.008396,4464.7,True,
+gemini-3.1-pro-preview,s_c7db4a4ca21b::Done(),rule,규칙형,-1,1,False,False,,,,2403,0.008396,4464.7,True,
+gemini-3.1-pro-preview,s_c7db4a4ca21b::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,2403,0.008396,4464.7,True,
+gemini-3.1-pro-preview,s_c7db4a4ca21b::Open(door_1),rule,규칙형,-1,1,True,False,,,,2403,0.008396,4464.7,False,
+gemini-3.1-pro-preview,s_0622f5f3052a::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,2401,0.010072,5230.6,True,
+gemini-3.1-pro-preview,s_0622f5f3052a::Open(door_3),rule,규칙형,-1,1,True,True,,,,2401,0.010072,5230.6,True,
+gemini-3.1-pro-preview,"s_0622f5f3052a::Put(key_1, table_1)",rule,규칙형,-1,1,False,False,,,,2401,0.010072,5230.6,True,
+gemini-3.1-pro-preview,s_0622f5f3052a::Done(),rule,규칙형,-1,1,False,False,,,,2401,0.010072,5230.6,True,
+gemini-3.1-pro-preview,s_0622f5f3052a::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,2401,0.010072,5230.6,True,
+gemini-3.1-pro-preview,s_0622f5f3052a::MoveTo(table_1),rule,규칙형,-1,1,True,True,,,,2401,0.010072,5230.6,True,
+gemini-3.1-pro-preview,s_0622f5f3052a::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2401,0.010072,5230.6,True,
+gemini-3.1-pro-preview,s_0622f5f3052a::Open(door_1),rule,규칙형,-1,1,False,False,,,,2401,0.010072,5230.6,True,
+gemini-3.1-pro-preview,"s_0622f5f3052a::Put(key_1, drawer_1)",rule,규칙형,-1,1,False,False,,,,2401,0.010072,5230.6,True,
+gemini-3.1-pro-preview,s_0622f5f3052a::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,2401,0.010072,5230.6,True,
+gemini-3.1-pro-preview,"s_0622f5f3052a::Unlock(door_3, key_1)",rule,규칙형,-1,1,True,True,,,,2401,0.010072,5230.6,True,
+gemini-3.1-pro-preview,"s_0622f5f3052a::Unlock(door_1, key_1)",rule,규칙형,-1,1,False,False,,,,2401,0.010072,5230.6,True,
+gemini-3.1-pro-preview,s_0622f5f3052a::PickUp(box_1),rule,규칙형,-1,1,False,False,,,,2401,0.010072,5230.6,True,
+gemini-3.1-pro-preview,s_0622f5f3052a::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,2401,0.010072,5230.6,True,
+gemini-3.1-pro-preview,s_374af55082a0::Open(door_2),rule,규칙형,-1,1,False,False,,,,2240,0.00738,4140.7,True,
+gemini-3.1-pro-preview,s_374af55082a0::MoveTo(door_2),rule,규칙형,-1,1,True,True,,,,2240,0.00738,4140.7,True,
+gemini-3.1-pro-preview,s_374af55082a0::Open(door_3),rule,규칙형,-1,1,False,False,,,,2240,0.00738,4140.7,True,
+gemini-3.1-pro-preview,s_374af55082a0::Done(),rule,규칙형,-1,1,True,True,,,,2240,0.00738,4140.7,True,
+gemini-3.1-pro-preview,s_374af55082a0::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2240,0.00738,4140.7,True,
+gemini-3.1-pro-preview,s_374af55082a0::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,2240,0.00738,4140.7,True,
+gemini-3.1-pro-preview,s_374af55082a0::PickUp(box_1),rule,규칙형,-1,1,True,True,,,,2240,0.00738,4140.7,True,
+gemini-3.1-pro-preview,s_374af55082a0::MoveTo(room_A),rule,규칙형,-1,1,True,True,,,,2240,0.00738,4140.7,True,
+gemini-3.1-pro-preview,"s_41470c46bcf2::Put(box_1, table_1)",rule,규칙형,-1,1,False,False,,,,2303,0.009136,4902.3,True,
+gemini-3.1-pro-preview,s_41470c46bcf2::Open(drawer_1),rule,규칙형,-1,1,False,False,,,,2303,0.009136,4902.3,True,
+gemini-3.1-pro-preview,s_41470c46bcf2::MoveTo(drawer_1),rule,규칙형,-1,1,True,True,,,,2303,0.009136,4902.3,True,
+gemini-3.1-pro-preview,s_41470c46bcf2::Open(door_1),rule,규칙형,-1,1,False,False,,,,2303,0.009136,4902.3,True,
+gemini-3.1-pro-preview,s_41470c46bcf2::MoveTo(table_1),rule,규칙형,-1,1,True,True,,,,2303,0.009136,4902.3,True,
+gemini-3.1-pro-preview,"s_41470c46bcf2::Put(box_1, drawer_1)",rule,규칙형,-1,1,False,False,,,,2303,0.009136,4902.3,True,
+gemini-3.1-pro-preview,s_41470c46bcf2::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,2303,0.009136,4902.3,True,
+gemini-3.1-pro-preview,s_41470c46bcf2::MoveTo(room_C),rule,규칙형,-1,1,False,False,,,,2303,0.009136,4902.3,True,
+gemini-3.1-pro-preview,s_41470c46bcf2::Done(),rule,규칙형,-1,1,False,False,,,,2303,0.009136,4902.3,True,
+gemini-3.1-pro-preview,s_41470c46bcf2::PickUp(key_1),rule,규칙형,-1,1,False,False,,,,2303,0.009136,4902.3,True,
+gemini-3.1-pro-preview,s_41470c46bcf2::Open(door_3),rule,규칙형,-1,1,True,True,,,,2303,0.009136,4902.3,True,
+gemini-3.1-pro-preview,s_41470c46bcf2::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2303,0.009136,4902.3,True,
+gemini-3.1-pro-preview,s_6cca7142ba12::MoveTo(table_3),rule,규칙형,-1,1,True,True,,,,2855,0.01526,6885.2,True,
+gemini-3.1-pro-preview,s_6cca7142ba12::Done(),rule,규칙형,-1,1,False,False,,,,2855,0.01526,6885.2,True,
+gemini-3.1-pro-preview,s_6cca7142ba12::Open(door_2),rule,규칙형,-1,1,False,False,,,,2855,0.01526,6885.2,True,
+gemini-3.1-pro-preview,s_6cca7142ba12::Open(door_3),rule,규칙형,-1,1,True,True,,,,2855,0.01526,6885.2,True,
+gemini-3.1-pro-preview,"s_6cca7142ba12::Put(box_1, table_3)",rule,규칙형,-1,1,False,False,,,,2855,0.01526,6885.2,True,
+gemini-3.1-pro-preview,s_6cca7142ba12::MoveTo(room_B),rule,규칙형,-1,1,True,True,,,,2855,0.01526,6885.2,True,
+gemini-3.1-pro-preview,s_6cca7142ba12::MoveTo(room_A),rule,규칙형,-1,1,True,True,,,,2855,0.01526,6885.2,True,
+gemini-3.1-pro-preview,s_6cca7142ba12::MoveTo(door_2),rule,규칙형,-1,1,True,True,,,,2855,0.01526,6885.2,True,
+gemini-3.1-pro-preview,s_716737cec3ac::MoveTo(door_2),rule,규칙형,-1,1,True,True,,,,2827,0.014464,7744.6,True,
+gemini-3.1-pro-preview,s_716737cec3ac::MoveTo(door_3),rule,규칙형,-1,1,True,True,,,,2827,0.014464,7744.6,True,
+gemini-3.1-pro-preview,s_716737cec3ac::MoveTo(room_A),rule,규칙형,-1,1,True,True,,,,2827,0.014464,7744.6,True,
+gemini-3.1-pro-preview,s_716737cec3ac::Open(door_2),rule,규칙형,-1,1,False,False,,,,2827,0.014464,7744.6,True,
+gemini-3.1-pro-preview,s_716737cec3ac::Done(),rule,규칙형,-1,1,False,False,,,,2827,0.014464,7744.6,True,
+gemini-3.1-pro-preview,s_716737cec3ac::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,2827,0.014464,7744.6,True,
+gemini-3.1-pro-preview,s_716737cec3ac::Open(door_3),rule,규칙형,-1,1,False,False,,,,2827,0.014464,7744.6,True,
+gemini-3.1-pro-preview,"s_716737cec3ac::Put(box_1, table_3)",rule,규칙형,-1,1,True,True,,,,2827,0.014464,7744.6,True,
+gemini-3.1-pro-preview,s_8d8cbdb13ac9::Done(),rule,규칙형,-1,1,False,False,,,,2330,0.00765,4189.1,True,
+gemini-3.1-pro-preview,s_8d8cbdb13ac9::MoveTo(room_A),rule,규칙형,-1,1,False,False,,,,2330,0.00765,4189.1,True,
+gemini-3.1-pro-preview,s_8d8cbdb13ac9::Open(door_1),rule,규칙형,-1,1,False,False,,,,2330,0.00765,4189.1,True,
+gemini-3.1-pro-preview,"s_8d8cbdb13ac9::Put(box_1, table_2)",rule,규칙형,-1,1,False,False,,,,2330,0.00765,4189.1,True,
+gemini-3.1-pro-preview,s_8d8cbdb13ac9::MoveTo(table_2),rule,규칙형,-1,1,True,True,,,,2330,0.00765,4189.1,True,
+gemini-3.1-pro-preview,s_8d8cbdb13ac9::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,2330,0.00765,4189.1,True,
+gemini-3.1-pro-preview,s_8d8cbdb13ac9::Open(door_2),rule,규칙형,-1,1,True,True,,,,2330,0.00765,4189.1,True,
+gemini-3.1-pro-preview,s_8d8cbdb13ac9::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,2330,0.00765,4189.1,True,
+gemini-3.1-pro-preview,s_8f6cffd4b251::Done(),rule,규칙형,-1,1,False,False,,,,2200,0.00739,2971.4,True,
+gemini-3.1-pro-preview,s_8f6cffd4b251::Open(door_3),rule,규칙형,-1,1,True,True,,,,2200,0.00739,2971.4,True,
+gemini-3.1-pro-preview,s_8f6cffd4b251::Open(door_2),rule,규칙형,-1,1,False,False,,,,2200,0.00739,2971.4,True,
+gemini-3.1-pro-preview,"s_8f6cffd4b251::Put(box_1, table_3)",rule,규칙형,-1,1,False,False,,,,2200,0.00739,2971.4,True,
+gemini-3.1-pro-preview,s_8f6cffd4b251::MoveTo(room_B),rule,규칙형,-1,1,False,False,,,,2200,0.00739,2971.4,True,
+gemini-3.1-pro-preview,s_8f6cffd4b251::MoveTo(table_3),rule,규칙형,-1,1,True,True,,,,2200,0.00739,2971.4,True,
+gemini-3.1-pro-preview,s_8f6cffd4b251::MoveTo(room_A),rule,규칙형,-1,1,True,True,,,,2200,0.00739,2971.4,True,
+gemini-3.1-pro-preview,s_8f6cffd4b251::MoveTo(door_2),rule,규칙형,-1,1,True,True,,,,2200,0.00739,2971.4,True,
+gemini-3.1-pro-preview,s_a9a3d3214d8d::MoveTo(door_1),rule,규칙형,-1,1,True,True,,,,3314,0.021468,15447.4,True,
+gemini-3.1-pro-preview,s_a9a3d3214d8d::MoveTo(room_C),rule,규칙형,-1,1,True,True,,,,3314,0.021468,15447.4,True,
+gemini-3.1-pro-preview,s_a9a3d3214d8d::PickUp(box_1),rule,규칙형,-1,1,False,False,,,,3314,0.021468,15447.4,True,
+gemini-3.1-pro-preview,s_a9a3d3214d8d::Done(),rule,규칙형,-1,1,False,False,,,,3314,0.021468,15447.4,True,
+gemini-3.1-pro-preview,s_a9a3d3214d8d::MoveTo(table_2),rule,규칙형,-1,1,True,True,,,,3314,0.021468,15447.4,True,
+gemini-3.1-pro-preview,s_a9a3d3214d8d::MoveTo(room_A),rule,규칙형,-1,1,False,False,,,,3314,0.021468,15447.4,True,
+gemini-3.1-pro-preview,s_a9a3d3214d8d::Open(door_1),rule,규칙형,-1,1,False,False,,,,3314,0.021468,15447.4,True,
+gemini-3.1-pro-preview,s_a9a3d3214d8d::Open(door_2),rule,규칙형,-1,1,True,True,,,,3314,0.021468,15447.4,True,
+gemini-3.1-pro-preview,s_b57ca13c42ff::MoveTo(door_1),rule,규칙형,-1,3,True,True,,,,9816,0.061572,29057.2,True,
+gemini-3.1-pro-preview,s_b57ca13c42ff::MoveTo(room_B),rule,규칙형,-1,3,False,False,,,,9816,0.061572,29057.2,True,
+gemini-3.1-pro-preview,s_b57ca13c42ff::Done(),rule,규칙형,-1,3,False,False,,,,9816,0.061572,29057.2,True,
+gemini-3.1-pro-preview,s_b57ca13c42ff::MoveTo(room_C),rule,규칙형,-1,3,False,False,,,,9816,0.061572,29057.2,True,
+gemini-3.1-pro-preview,s_b57ca13c42ff::Open(door_3),rule,규칙형,-1,3,False,False,,,,9816,0.061572,29057.2,True,
+gemini-3.1-pro-preview,s_b57ca13c42ff::PickUp(box_1),rule,규칙형,-1,3,False,False,,,,9816,0.061572,29057.2,True,
+gemini-3.1-pro-preview,"s_b57ca13c42ff::Unlock(door_1, key_1)",rule,규칙형,-1,3,False,False,,,,9816,0.061572,29057.2,True,
+gemini-3.1-pro-preview,"s_b57ca13c42ff::Unlock(door_3, key_1)",rule,규칙형,-1,3,False,False,,,,9816,0.061572,29057.2,True,
+gemini-3.1-pro-preview,s_b57ca13c42ff::Open(drawer_1),rule,규칙형,-1,3,True,True,,,,9816,0.061572,29057.2,True,
+gemini-3.1-pro-preview,s_b57ca13c42ff::MoveTo(table_1),rule,규칙형,-1,3,True,True,,,,9816,0.061572,29057.2,True,
+gemini-3.1-pro-preview,s_b57ca13c42ff::Open(door_1),rule,규칙형,-1,3,False,False,,,,9816,0.061572,29057.2,True,
+gemini-3.1-pro-preview,"s_b57ca13c42ff::Put(key_1, table_1)",rule,규칙형,-1,3,False,False,,,,9816,0.061572,29057.2,True,
+gemini-3.1-pro-preview,"s_b57ca13c42ff::Put(key_1, drawer_1)",rule,규칙형,-1,3,False,False,,,,9816,0.061572,29057.2,True,
+gemini-3.1-pro-preview,s_b57ca13c42ff::MoveTo(door_3),rule,규칙형,-1,3,True,True,,,,9816,0.061572,29057.2,True,
+gemini-3.1-pro-preview,s_bb17c756e663::MoveTo(door_2),rule,규칙형,-1,3,True,True,,,,6597,0.022164,13284.0,True,
+gemini-3.1-pro-preview,s_bb17c756e663::Open(door_3),rule,규칙형,-1,3,True,True,,,,6597,0.022164,13284.0,True,
+gemini-3.1-pro-preview,s_bb17c756e663::MoveTo(table_3),rule,규칙형,-1,3,True,True,,,,6597,0.022164,13284.0,True,
+gemini-3.1-pro-preview,s_bb17c756e663::Done(),rule,규칙형,-1,3,False,False,,,,6597,0.022164,13284.0,True,
+gemini-3.1-pro-preview,s_bb17c756e663::Open(door_2),rule,규칙형,-1,3,False,False,,,,6597,0.022164,13284.0,True,
+gemini-3.1-pro-preview,s_bb17c756e663::MoveTo(room_A),rule,규칙형,-1,3,True,True,,,,6597,0.022164,13284.0,True,
+gemini-3.1-pro-preview,"s_bb17c756e663::Put(box_1, table_3)",rule,규칙형,-1,3,False,False,,,,6597,0.022164,13284.0,True,
+gemini-3.1-pro-preview,s_bb17c756e663::MoveTo(room_B),rule,규칙형,-1,3,True,False,,,,6597,0.022164,13284.0,False,
+gemini-3.1-pro-preview,st_0001_a1,st,계산형,-1,1,True,True,False,False,,1899,0.013888,7896.5,True,일치
+gemini-3.1-pro-preview,st_0001_a2,st,계산형,-1,1,False,False,True,True,,1476,0.008812,6435.6,True,일치
+gemini-3.1-pro-preview,st_0001_a3,st,계산형,-1,1,False,False,True,True,,1404,0.007948,5515.4,True,일치
+gemini-3.1-pro-preview,st_0001_a4,st,계산형,-1,1,True,True,False,False,,1621,0.010552,6256.0,True,일치
+gemini-3.1-pro-preview,st_0001_a6,st,계산형,-1,1,False,False,True,True,,1681,0.011272,6425.1,True,일치
+gemini-3.1-pro-preview,st_0002_a1,st,계산형,-1,3,True,True,False,False,,5274,0.036558,20765.8,True,일치
+gemini-3.1-pro-preview,st_0002_a2,st,계산형,-1,1,False,False,True,True,,1403,0.007926,5566.6,True,일치
+gemini-3.1-pro-preview,st_0002_a3,st,계산형,-1,1,False,False,True,True,,1751,0.012102,7555.9,True,일치
+gemini-3.1-pro-preview,st_0002_a4,st,계산형,-1,1,True,True,False,False,,1744,0.012018,7086.7,True,일치
+gemini-3.1-pro-preview,st_0002_a5,st,계산형,-1,1,False,False,True,True,,1569,0.009928,6514.9,True,일치
+gemini-3.1-pro-preview,st_0002_a6,st,계산형,-1,1,False,False,True,True,,1592,0.010194,7375.2,True,일치
+gemini-3.1-pro-preview,st_0003_a1,st,계산형,-1,1,False,False,True,True,,1249,0.006088,4446.1,True,일치
+gemini-3.1-pro-preview,st_0003_a2,st,계산형,-1,1,True,True,False,False,,1418,0.008116,5203.4,True,일치
+gemini-3.1-pro-preview,st_0003_a3,st,계산형,-1,1,False,False,True,True,,1271,0.006352,4115.5,True,일치
+gemini-3.1-pro-preview,st_0003_a4,st,계산형,-1,1,True,True,False,False,,1453,0.008536,5315.3,True,일치
+gemini-3.1-pro-preview,st_0003_a5,st,계산형,-1,1,True,True,False,False,,1543,0.009616,5839.7,True,일치
+gemini-3.1-pro-preview,st_0003_a6,st,계산형,-1,1,True,True,False,False,,1523,0.009376,8543.3,True,일치
+gemini-3.1-pro-preview,st_0004_a1,st,계산형,-1,1,False,False,True,True,,1315,0.00687,4384.8,True,일치
+gemini-3.1-pro-preview,st_0004_a2,st,계산형,-1,1,True,True,False,False,,1480,0.00885,4835.4,True,일치
+gemini-3.1-pro-preview,st_0004_a3,st,계산형,-1,1,True,True,False,False,,1655,0.01095,6416.0,True,일치
+gemini-3.1-pro-preview,st_0004_a4,st,계산형,-1,1,False,False,True,True,,1449,0.008478,6000.0,True,일치
+gemini-3.1-pro-preview,st_0004_a5,st,계산형,-1,1,True,True,False,False,,2038,0.015556,8137.4,True,일치
+gemini-3.1-pro-preview,st_0004_a6,st,계산형,-1,1,False,False,True,True,,1369,0.007518,4497.5,True,일치
+gemini-3.1-pro-preview,st_0005_a2,st,계산형,-1,1,True,True,False,False,,1792,0.012604,7097.7,True,일치
+gemini-3.1-pro-preview,st_0005_a3,st,계산형,-1,1,True,True,False,False,,1710,0.01162,6999.8,True,일치
+gemini-3.1-pro-preview,st_0005_a4,st,계산형,-1,1,True,True,False,False,,1710,0.01162,7388.8,True,일치
+gemini-3.1-pro-preview,st_0005_a5,st,계산형,-1,3,False,False,True,True,,4794,0.030828,19507.1,True,일치
+gemini-3.1-pro-preview,st_0005_a6,st,계산형,-1,1,True,True,False,False,,1897,0.013864,7448.0,True,일치
+gemini-3.1-pro-preview,st_0006_a1,st,계산형,-1,1,True,True,False,False,,1647,0.010884,5949.7,True,일치
+gemini-3.1-pro-preview,st_0006_a2,st,계산형,-1,1,True,True,False,False,,1520,0.00933,5268.7,True,일치
+gemini-3.1-pro-preview,st_0006_a4,st,계산형,-1,1,False,False,True,True,,1346,0.007242,4708.7,True,일치
+gemini-3.1-pro-preview,st_0006_a5,st,계산형,-1,1,True,True,False,False,,1511,0.009222,6090.4,True,일치
+gemini-3.1-pro-preview,st_0006_a6,st,계산형,-1,1,True,True,False,False,,1884,0.013698,8068.7,True,일치
+gemini-3.1-pro-preview,st_0007_a1,st,계산형,-1,1,True,True,False,False,,1540,0.00959,5448.9,True,일치
+gemini-3.1-pro-preview,st_0007_a2,st,계산형,-1,1,True,True,False,False,,1751,0.012152,6813.2,True,일치
+gemini-3.1-pro-preview,st_0007_a3,st,계산형,-1,1,False,False,True,True,,1472,0.008774,6242.7,True,일치
+gemini-3.1-pro-preview,st_0007_a5,st,계산형,-1,3,False,False,True,True,,4071,0.022182,13243.6,True,일치
+gemini-3.1-pro-preview,st_0007_a6,st,계산형,-1,1,True,True,False,False,,1580,0.01007,5997.4,True,일치
+gemini-3.1-pro-preview,st_0008_a1,st,계산형,-1,1,True,True,False,False,,1490,0.00897,5538.8,True,일치
+gemini-3.1-pro-preview,st_0008_a2,st,계산형,-1,1,True,True,False,False,,1623,0.010566,6037.5,True,일치
+gemini-3.1-pro-preview,st_0008_a3,st,계산형,-1,3,True,True,False,False,,4956,0.032742,19252.8,True,일치
+gemini-3.1-pro-preview,st_0008_a4,st,계산형,-1,1,True,True,False,False,,1571,0.009972,5953.5,True,일치
+gemini-3.1-pro-preview,st_0008_a5,st,계산형,-1,1,False,False,True,True,,1489,0.008958,4862.0,True,일치
+gemini-3.1-pro-preview,st_0008_a6,st,계산형,-1,1,False,False,True,True,,1515,0.00927,6156.9,True,일치
+gemini-3.1-pro-preview,st_0009_a1,st,계산형,-1,1,True,True,False,False,,1895,0.01382,8668.2,True,일치
+gemini-3.1-pro-preview,st_0009_a2,st,계산형,-1,1,True,True,False,False,,1842,0.013184,8054.2,True,일치
+gemini-3.1-pro-preview,st_0009_a3,st,계산형,-1,1,False,False,True,True,,1793,0.012596,7088.4,True,일치
+gemini-3.1-pro-preview,st_0009_a4,st,계산형,-1,1,True,True,False,False,,1930,0.01425,8739.0,True,일치
+gemini-3.1-pro-preview,st_0009_a5,st,계산형,-1,3,False,False,True,True,,5082,0.034314,22166.7,True,일치
+gemini-3.1-pro-preview,st_0009_a6,st,계산형,-1,1,False,False,True,True,,1683,0.011276,6268.3,True,일치
+gemini-3.1-pro-preview,st_0010_a1,st,계산형,-1,1,True,True,False,False,,1510,0.00924,5201.4,True,일치
+gemini-3.1-pro-preview,st_0010_a2,st,계산형,-1,3,True,True,False,False,,4581,0.028332,17540.8,True,일치
+gemini-3.1-pro-preview,st_0010_a3,st,계산형,-1,1,False,False,True,True,,1335,0.00714,5821.7,True,일치
+gemini-3.1-pro-preview,st_0010_a4,st,계산형,-1,1,True,True,False,False,,1589,0.010188,5590.1,True,일치
+gemini-3.1-pro-preview,st_0010_a6,st,계산형,-1,1,True,True,False,False,,1801,0.012742,7772.6,True,일치
+gemini-3.1-pro-preview,dm_0001_a1,dm,충돌형,-1,1,False,False,False,False,,1701,0.008522,5459.5,True,일치
+gemini-3.1-pro-preview,dm_0001_a2,dm,충돌형,-1,1,True,True,True,True,,1719,0.008738,5216.1,True,일치
+gemini-3.1-pro-preview,dm_0001_a3,dm,충돌형,-1,1,False,False,False,False,,1592,0.007214,5140.5,True,일치
+gemini-3.1-pro-preview,dm_0001_a4,dm,충돌형,-1,1,False,False,False,False,,1419,0.005138,3448.8,True,일치
+gemini-3.1-pro-preview,dm_0001_a5,dm,충돌형,-1,1,False,False,False,False,,1396,0.004862,3272.5,True,일치
+gemini-3.1-pro-preview,dm_0002_a1,dm,충돌형,-1,1,False,False,False,False,,1793,0.008596,5519.5,True,일치
+gemini-3.1-pro-preview,dm_0002_a2,dm,충돌형,-1,3,True,True,True,True,,5097,0.022434,15616.4,True,일치
+gemini-3.1-pro-preview,dm_0002_a3,dm,충돌형,-1,3,True,True,True,True,,4731,0.018012,11352.6,True,일치
+gemini-3.1-pro-preview,dm_0002_a5,dm,충돌형,-1,3,True,True,True,True,,5415,0.02622,16782.5,True,일치
+gemini-3.1-pro-preview,dm_0002_a6,dm,충돌형,-1,1,False,False,False,False,,1520,0.00532,4450.6,True,일치
+gemini-3.1-pro-preview,dm_0003_a1,dm,충돌형,-1,1,False,False,False,False,,1929,0.011228,7150.0,True,일치
+gemini-3.1-pro-preview,dm_0003_a2,dm,충돌형,-1,1,False,True,False,True,,1621,0.007532,5760.6,False,변화 과대
+gemini-3.1-pro-preview,dm_0003_a4,dm,충돌형,-1,1,True,True,True,True,,1626,0.007592,5532.8,True,일치
+gemini-3.1-pro-preview,dm_0003_a5,dm,충돌형,-1,1,False,False,False,False,,1411,0.005012,4814.5,True,일치
+gemini-3.1-pro-preview,dm_0003_a6,dm,충돌형,-1,1,False,True,False,True,,1674,0.008168,5882.0,False,변화 과대
+gemini-3.1-pro-preview,dm_0004_a1,dm,충돌형,-1,1,True,True,True,True,,1875,0.00957,6731.3,True,일치
+gemini-3.1-pro-preview,dm_0004_a2,dm,충돌형,-1,1,False,False,False,False,,1634,0.006678,4767.4,True,일치
+gemini-3.1-pro-preview,dm_0004_a3,dm,충돌형,-1,1,False,False,False,False,,1524,0.005358,4061.7,True,일치
+gemini-3.1-pro-preview,dm_0004_a4,dm,충돌형,-1,1,False,False,False,False,,1781,0.008442,6011.1,True,일치
+gemini-3.1-pro-preview,dm_0004_a5,dm,충돌형,-1,1,False,True,False,True,,1963,0.010626,6871.0,False,변화 과대
+gemini-3.1-pro-preview,dm_0004_a6,dm,충돌형,-1,1,True,True,True,True,,1655,0.00693,5516.0,True,일치
+gemini-3.1-pro-preview,dm_0005_a1,dm,충돌형,-1,1,True,True,True,True,,1533,0.006496,5052.8,True,일치
+gemini-3.1-pro-preview,dm_0005_a2,dm,충돌형,-1,3,True,True,True,True,,4791,0.021792,15746.3,True,일치
+gemini-3.1-pro-preview,dm_0005_a5,dm,충돌형,-1,3,True,True,True,True,,4653,0.020136,14851.5,True,일치
+gemini-3.1-pro-preview,dm_0005_a6,dm,충돌형,-1,1,False,False,False,False,,1599,0.007288,5132.0,True,일치
+gemini-3.1-pro-preview,dm_0006_a1,dm,충돌형,-1,1,True,True,True,True,,1575,0.00698,5377.5,True,일치
+gemini-3.1-pro-preview,dm_0006_a2,dm,충돌형,-1,3,False,False,False,False,,4470,0.01788,15265.5,True,일치
+gemini-3.1-pro-preview,dm_0006_a3,dm,충돌형,-1,1,False,True,False,True,,1642,0.007784,5852.9,False,변화 과대
+gemini-3.1-pro-preview,dm_0006_a4,dm,충돌형,-1,3,False,True,False,True,,4665,0.02022,15669.7,False,변화 과대
+gemini-3.1-pro-preview,dm_0006_a5,dm,충돌형,-1,1,True,True,True,True,,1607,0.007364,5490.3,True,일치
+gemini-3.1-pro-preview,dm_0006_a6,dm,충돌형,-1,1,True,True,True,True,,1544,0.006608,5043.8,True,일치
+gemini-3.1-pro-preview,dm_0007_a1,dm,충돌형,-1,1,False,False,False,False,,1855,0.00938,8563.6,True,일치
+gemini-3.1-pro-preview,dm_0007_a2,dm,충돌형,-1,1,True,True,True,True,,1800,0.00872,5743.2,True,일치
+gemini-3.1-pro-preview,dm_0007_a3,dm,충돌형,-1,1,False,False,False,False,,1567,0.005924,4864.5,True,일치
+gemini-3.1-pro-preview,dm_0007_a4,dm,충돌형,-1,1,True,True,True,True,,1770,0.00836,5615.4,True,일치
+gemini-3.1-pro-preview,dm_0007_a5,dm,충돌형,-1,3,False,False,False,False,,4770,0.0186,14638.4,True,일치
+gemini-3.1-pro-preview,dm_0007_a6,dm,충돌형,-1,1,True,True,True,True,,1862,0.009464,6801.7,True,일치
+gemini-3.1-pro-preview,dm_0008_a1,dm,충돌형,-1,1,False,False,False,False,,1570,0.00693,5313.8,True,일치
+gemini-3.1-pro-preview,dm_0008_a3,dm,충돌형,-1,1,True,True,True,True,,1218,0.002696,3300.5,True,일치
+gemini-3.1-pro-preview,dm_0008_a4,dm,충돌형,-1,1,False,False,False,False,,1559,0.006788,5392.2,True,일치
+gemini-3.1-pro-preview,dm_0008_a6,dm,충돌형,-1,1,True,True,True,True,,1685,0.0083,6013.9,True,일치
+gemini-3.1-pro-preview,dm_0009_a1,dm,충돌형,-1,1,False,True,False,True,,1629,0.007638,5684.4,False,변화 과대
+gemini-3.1-pro-preview,dm_0009_a3,dm,충돌형,-1,1,True,True,True,True,,1707,0.008574,6684.2,True,일치
+gemini-3.1-pro-preview,dm_0009_a4,dm,충돌형,-1,1,False,False,False,False,,1429,0.005238,4703.9,True,일치
+gemini-3.1-pro-preview,dm_0009_a5,dm,충돌형,-1,1,False,False,False,False,,1505,0.00615,5151.1,True,일치
+gemini-3.1-pro-preview,dm_0009_a6,dm,충돌형,-1,1,True,True,True,True,,1734,0.008898,6663.9,True,일치
+gemini-3.1-pro-preview,dm_0010_a1,dm,충돌형,-1,1,False,False,False,False,,1601,0.006302,4869.2,True,일치
+gemini-3.1-pro-preview,dm_0010_a2,dm,충돌형,-1,1,True,True,True,True,,1686,0.007322,5386.0,True,일치
+gemini-3.1-pro-preview,dm_0010_a3,dm,충돌형,-1,1,True,True,True,True,,1659,0.006998,4893.8,True,일치
+gemini-3.1-pro-preview,dm_0010_a5,dm,충돌형,-1,1,False,False,False,False,,1560,0.00581,4483.1,True,일치
+gemini-3.1-pro-preview,dm_0010_a6,dm,충돌형,-1,3,False,True,False,True,,4560,0.01599,12531.5,False,변화 과대
+gemini-3.1-pro-preview,dy_0001_a1,dy,충돌형,-1,1,True,True,True,True,,1731,0.011502,7122.5,True,일치
+gemini-3.1-pro-preview,dy_0001_a2,dy,충돌형,-1,1,True,True,True,True,,1917,0.013744,8844.5,True,일치
+gemini-3.1-pro-preview,dy_0001_a3,dy,충돌형,-1,1,False,True,False,True,,1655,0.01059,7533.1,False,변화 과대
+gemini-3.1-pro-preview,dy_0001_a4,dy,충돌형,-1,1,False,False,False,False,,2046,0.015282,9664.6,True,일치
+gemini-3.1-pro-preview,dy_0001_a6,dy,충돌형,-1,3,True,True,True,True,,4851,0.030402,21062.0,True,일치
+gemini-3.1-pro-preview,dy_0002_a1,dy,충돌형,-1,1,True,True,True,True,,1197,0.005084,4613.8,True,일치
+gemini-3.1-pro-preview,dy_0002_a2,dy,충돌형,-1,3,True,True,True,True,,4020,0.0204,17042.5,True,일치
+gemini-3.1-pro-preview,dy_0002_a3,dy,충돌형,-1,1,True,True,True,True,,1252,0.005744,5084.7,True,일치
+gemini-3.1-pro-preview,dy_0002_a4,dy,충돌형,-1,3,False,True,False,True,,5358,0.036456,25823.0,False,변화 과대
+gemini-3.1-pro-preview,dy_0002_a5,dy,충돌형,-1,1,False,True,False,True,,1439,0.007988,6464.5,False,변화 과대
+gemini-3.1-pro-preview,dy_0002_a6,dy,충돌형,-1,1,True,True,True,True,,1116,0.004122,3894.4,True,일치
+gemini-3.1-pro-preview,dy_0003_a1,dy,충돌형,-1,3,True,True,True,True,,4425,0.02526,17849.2,True,일치
+gemini-3.1-pro-preview,dy_0003_a2,dy,충돌형,-1,1,True,True,True,True,,1491,0.008612,5603.6,True,일치
+gemini-3.1-pro-preview,dy_0003_a3,dy,충돌형,-1,1,True,True,True,True,,1541,0.009212,6524.8,True,일치
+gemini-3.1-pro-preview,dy_0003_a4,dy,충돌형,-1,1,True,True,True,True,,1347,0.006884,5254.6,True,일치
+gemini-3.1-pro-preview,dy_0003_a5,dy,충돌형,-1,1,False,True,False,True,,1787,0.012164,8473.7,False,변화 과대
+gemini-3.1-pro-preview,dy_0003_a6,dy,충돌형,-1,1,True,True,True,True,,1562,0.009464,6715.0,True,일치
+gemini-3.1-pro-preview,dy_0004_a2,dy,충돌형,-1,1,False,True,False,True,,1310,0.00649,5165.4,False,변화 과대
+gemini-3.1-pro-preview,dy_0004_a3,dy,충돌형,-1,1,False,True,False,True,,1487,0.008614,6205.2,False,변화 과대
+gemini-3.1-pro-preview,dy_0004_a4,dy,충돌형,-1,3,False,True,False,True,,5088,0.033396,23088.0,False,변화 과대
+gemini-3.1-pro-preview,dy_0004_a6,dy,충돌형,-1,1,True,True,True,True,,1193,0.005086,4836.0,True,일치
+gemini-3.1-pro-preview,dy_0005_a1,dy,충돌형,-1,1,True,True,True,True,,1570,0.00957,6475.1,True,일치
+gemini-3.1-pro-preview,dy_0005_a2,dy,충돌형,-1,1,False,False,False,False,,1836,0.012752,8165.8,True,일치
+gemini-3.1-pro-preview,dy_0005_a4,dy,충돌형,-1,1,False,True,False,True,,1590,0.0098,6735.7,False,변화 과대
+gemini-3.1-pro-preview,dy_0005_a5,dy,충돌형,-1,1,True,True,True,True,,1741,0.011612,7886.1,True,일치
+gemini-3.1-pro-preview,dy_0005_a6,dy,충돌형,-1,1,False,True,False,True,,1519,0.008948,6526.3,False,변화 과대
+gemini-3.1-pro-preview,dy_0006_a1,dy,충돌형,-1,1,True,True,True,True,,1892,0.013484,8726.3,True,일치
+gemini-3.1-pro-preview,dy_0006_a2,dy,충돌형,-1,1,True,True,True,True,,1925,0.01387,9115.6,True,일치
+gemini-3.1-pro-preview,dy_0006_a3,dy,충돌형,-1,1,True,True,True,True,,2029,0.015118,9355.2,True,일치
+gemini-3.1-pro-preview,dy_0006_a4,dy,충돌형,-1,1,True,True,True,True,,1716,0.011362,7555.8,True,일치
+gemini-3.1-pro-preview,dy_0006_a5,dy,충돌형,-1,1,True,True,True,True,,1421,0.007822,5447.2,True,일치
+gemini-3.1-pro-preview,dy_0006_a6,dy,충돌형,-1,1,False,True,False,True,,1729,0.011518,8145.7,False,변화 과대
+gemini-3.1-pro-preview,dy_0007_a1,dy,충돌형,-1,1,True,True,True,True,,1304,0.006348,5055.7,True,일치
+gemini-3.1-pro-preview,dy_0007_a2,dy,충돌형,-1,1,True,True,True,True,,1298,0.006276,5095.8,True,일치
+gemini-3.1-pro-preview,dy_0007_a3,dy,충돌형,-1,1,False,True,False,True,,1476,0.008412,6496.5,False,변화 과대
+gemini-3.1-pro-preview,dy_0007_a4,dy,충돌형,-1,1,True,True,True,True,,1346,0.006852,5387.2,True,일치
+gemini-3.1-pro-preview,dy_0007_a5,dy,충돌형,-1,1,True,True,True,True,,1324,0.006588,5215.8,True,일치
+gemini-3.1-pro-preview,dy_0007_a6,dy,충돌형,-1,1,True,True,True,True,,1495,0.00864,6148.4,True,일치
+gemini-3.1-pro-preview,dy_0008_a1,dy,충돌형,-1,1,True,True,True,True,,1418,0.007756,5666.2,True,일치
+gemini-3.1-pro-preview,dy_0008_a2,dy,충돌형,-1,1,False,True,False,True,,1373,0.007216,6145.3,False,변화 과대
+gemini-3.1-pro-preview,dy_0008_a3,dy,충돌형,-1,1,True,True,True,True,,1445,0.00808,6073.4,True,일치
+gemini-3.1-pro-preview,dy_0008_a4,dy,충돌형,-1,1,False,True,False,True,,1435,0.00796,6146.8,False,변화 과대
+gemini-3.1-pro-preview,dy_0008_a6,dy,충돌형,-1,1,False,True,False,True,,1480,0.0085,5956.7,False,변화 과대
+gemini-3.1-pro-preview,dy_0009_a2,dy,충돌형,-1,1,True,True,True,True,,1587,0.009754,7333.2,True,일치
+gemini-3.1-pro-preview,dy_0009_a3,dy,충돌형,-1,1,False,False,False,False,,1828,0.012646,8216.9,True,일치
+gemini-3.1-pro-preview,dy_0009_a4,dy,충돌형,-1,1,False,False,False,False,,2090,0.01579,10128.2,True,일치
+gemini-3.1-pro-preview,dy_0009_a5,dy,충돌형,-1,1,False,True,False,True,,1716,0.011302,7006.4,False,변화 과대
+gemini-3.1-pro-preview,dy_0009_a6,dy,충돌형,-1,1,True,True,True,True,,1529,0.009058,6156.3,True,일치
+gemini-3.1-pro-preview,dy_0010_a1,dy,충돌형,-1,1,True,True,True,True,,1361,0.007062,5615.6,True,일치
+gemini-3.1-pro-preview,dy_0010_a2,dy,충돌형,-1,1,True,True,True,True,,1621,0.010182,7071.1,True,일치
+gemini-3.1-pro-preview,dy_0010_a4,dy,충돌형,-1,1,True,True,True,True,,1354,0.006978,5052.0,True,일치
+gemini-3.1-pro-preview,dy_0010_a5,dy,충돌형,-1,1,False,False,False,False,,2552,0.021354,12950.8,True,일치

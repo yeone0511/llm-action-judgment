@@ -1,0 +1,13 @@
+﻿model,sample_id,sub_type,task_group,repeat,e_success,l_success,engine_outcome_changed,llm_outcome_changed,tokens,cost_usd,latency_ms,consistency(%),is_correct,h2_error_direction
+dummy,st_0001_a1,st,계산형,-1,False,False,True,True,0,,0.6,,True,일치
+dummy,st_0001_a2,st,계산형,-1,True,True,False,False,0,,0.4,,True,일치
+dummy,st_0002_a1,st,계산형,-1,True,True,False,False,0,,0.4,,True,일치
+dummy,st_0002_a2,st,계산형,-1,False,True,True,False,0,,0.3,,False,변화 과소
+dummy,dm_0007_a1,dm,충돌형,-1,False,False,False,False,0,,0.3,,True,일치
+dummy,dm_0007_a2,dm,충돌형,-1,True,True,True,True,0,,0.3,,True,일치
+dummy,dy_0001_a1,dy,충돌형,-1,False,False,False,False,0,,0.3,,True,일치
+dummy,dy_0001_a2,dy,충돌형,-1,True,True,True,True,0,,0.5,,True,일치
+dummy,dy_0002_a1,dy,충돌형,-1,True,True,True,True,0,,0.4,,True,일치
+dummy,dy_0002_a2,dy,충돌형,-1,False,False,False,False,0,,0.3,,True,일치
+dummy,dy_0003_a1,dy,충돌형,-1,False,True,False,True,0,,0.3,,False,변화 과대
+dummy,dy_0003_a2,dy,충돌형,-1,True,True,True,True,0,,0.3,,True,일치

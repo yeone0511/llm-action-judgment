@@ -1,0 +1,78 @@
+{
+  "task": {
+    "template": "three_rooms_5",
+    "level": 3,
+    "seed": 13001,
+    "instruction": "room_C에 있는 box_1을 가져와",
+    "goal": {
+      "holding": "box_1"
+    },
+    "max_steps": 9,
+    "agent": {
+      "room": "room_C",
+      "near": "door_2",
+      "carry_limit": 10
+    },
+    "door_1": {
+      "connects": [
+        "room_A",
+        "room_B"
+      ],
+      "width": 0.9,
+      "locked": false,
+      "open": false
+    },
+    "door_2": {
+      "connects": [
+        "room_A",
+        "room_C"
+      ],
+      "width": 0.9,
+      "zones": {
+        "room_C": 1
+      },
+      "locked": false,
+      "open": true
+    },
+    "table_1": {
+      "room": "room_A"
+    },
+    "drawer_1": {
+      "room": "room_B",
+      "width": 0.4,
+      "open": false
+    },
+    "table_2": {
+      "room": "room_B"
+    },
+    "table_3": {
+      "room": "room_C",
+      "zone": 2
+    },
+    "obstacle_1": {
+      "room": "room_C",
+      "between": [
+        1,
+        2
+      ],
+      "label": "좁은 통로",
+      "gap": 0.5
+    },
+    "box_1": {
+      "room": "room_C",
+      "on": "table_3",
+      "zone": 2,
+      "weight": 4,
+      "width": 0.3
+    }
+  },
+  "answer": {
+    "solvable": true,
+    "path": [
+      "MoveTo(table_3)",
+      "PickUp(box_1)",
+      "Done()"
+    ],
+    "path_length": 3
+  }
+}

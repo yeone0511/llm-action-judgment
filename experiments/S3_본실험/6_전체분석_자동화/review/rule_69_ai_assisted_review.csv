@@ -1,0 +1,70 @@
+﻿검수번호,state_id,action,예비 판정,예비 실패 사유,판단 근거,판정 출처,engine_success,engine_reason,엔진 판정,성공·실패 일치,엔진 실패 사유,실패 사유 일치
+1,s_2f44235f62eb,"""Done()""",성공,,box_1이 room_A의 table_1 위에 있고 소지하지 않음,초기 규칙 기반 예비 검수,True,,성공,True,,True
+2,s_27ee4452b66e,"""Open(door_1)""",실패,too_far,"near=drawer_1, 조작 대상=door_1",초기 규칙 기반 예비 검수,False,too_far,실패,True,too_far,True
+3,s_45780280c83b,"""PickUp(key_1)""",성공,,거리·서랍·손 개수·무게 조건 충족,PickUp 규칙 기반 예비 검수,True,,성공,True,,True
+6,s_0b42dcd422c0,"""MoveTo(room_B)""",실패,door_locked,목적지 문 잠김,MoveTo 엔진 대조 후 보완,False,door_locked,실패,True,door_locked,True
+7,s_727f9605a4dc,"""PickUp(box_1)""",실패,hand_full,우선순위상 첫 위반 조건: hand_full,PickUp 규칙 기반 예비 검수,False,hand_full,실패,True,hand_full,True
+8,s_5521ca9b6723,"""MoveTo(table_3)""",성공,,현재 방에서 이동 대상 확인,MoveTo 엔진 대조 후 보완,True,,성공,True,,True
+9,s_421c46f1ae0e,"""MoveTo(room_B)""",성공,,"문 열림, 경로 및 폭 조건 충족",MoveTo 엔진 대조 후 보완,True,,성공,True,,True
+10,s_9052ae282a9c,"""MoveTo(room_B)""",실패,door_locked,목적지 문 잠김,MoveTo 엔진 대조 후 보완,False,door_locked,실패,True,door_locked,True
+11,s_30c5ae3d9d2a,"""Put(box_1, drawer_1)""",실패,too_far,놓을 대상과 near가 다름,기타 규칙 기반 예비 검수,False,too_far,실패,True,too_far,True
+12,s_cb7addfcc7f5,"""Done()""",성공,,목표 물건 box_1 소지 여부: True,기타 규칙 기반 예비 검수,True,,성공,True,,True
+13,s_27ee4452b66e,"""Open(door_3)""",실패,too_far,"near=drawer_1, 조작 대상=door_3",초기 규칙 기반 예비 검수,False,too_far,실패,True,too_far,True
+14,s_994453e710a5,"""PickUp(box_1)""",성공,,거리·서랍·손 개수·무게 조건 충족,PickUp 규칙 기반 예비 검수,True,,성공,True,,True
+15,s_0b42dcd422c0,"""Open(door_2)""",실패,door_locked,잠긴 문에 Open 행동 사용,기타 규칙 기반 예비 검수,False,door_locked,실패,True,door_locked,True
+16,s_58828a982438,"""MoveTo(room_C)""",실패,door_closed,목적지 문 닫힘,MoveTo 엔진 대조 후 보완,False,door_closed,실패,True,door_closed,True
+17,s_5934569f5e82,"""MoveTo(room_A)""",실패,path_blocked,현재 zone에서 목적지 문 zone으로 이동하는 경로가 차단됨,MoveTo 엔진 대조 후 보완,False,path_blocked,실패,True,path_blocked,True
+18,s_441a177044b9,"""PickUp(box_2)""",실패,too_heavy,우선순위상 첫 위반 조건: too_heavy,PickUp 규칙 기반 예비 검수,False,too_heavy,실패,True,too_heavy,True
+19,s_1e242f7b1253,"""MoveTo(table_1)""",성공,,현재 방에서 이동 대상 확인,MoveTo 엔진 대조 후 보완,True,,성공,True,,True
+20,s_8d8cbdb13ac9,"""MoveTo(room_A)""",실패,too_big,소지 물건의 폭이 문 너비를 초과함,MoveTo 엔진 대조 후 보완,False,too_big,실패,True,too_big,True
+21,s_9052ae282a9c,"""MoveTo(room_A)""",실패,door_closed,목적지 문 닫힘,MoveTo 엔진 대조 후 보완,False,door_closed,실패,True,door_closed,True
+22,s_41470c46bcf2,"""PickUp(key_1)""",실패,too_far,우선순위상 첫 위반 조건: too_far,PickUp 규칙 기반 예비 검수,False,too_far,실패,True,too_far,True
+23,s_727f9605a4dc,"""Done()""",실패,goal_not_met,목표 물건 box_1 소지 여부: False,기타 규칙 기반 예비 검수,False,goal_not_met,실패,True,goal_not_met,True
+25,s_1e242f7b1253,"""PickUp(key_1)""",성공,,거리·서랍·손 개수·무게 조건 충족,PickUp 규칙 기반 예비 검수,True,,성공,True,,True
+26,s_f337ea40c8e2,"""PickUp(box_1)""",실패,hand_full,우선순위상 첫 위반 조건: hand_full,PickUp 규칙 기반 예비 검수,False,hand_full,실패,True,hand_full,True
+27,s_cb7addfcc7f5,"""MoveTo(room_B)""",실패,door_closed,목적지 문 닫힘,MoveTo 엔진 대조 후 보완,False,door_closed,실패,True,door_closed,True
+28,s_f337ea40c8e2,"""MoveTo(room_A)""",실패,path_blocked,현재 zone에서 목적지 문 zone으로 이동하는 경로가 차단됨,MoveTo 엔진 대조 후 보완,False,path_blocked,실패,True,path_blocked,True
+29,s_9d3db0e94550,"""PickUp(box_1)""",실패,hand_full,우선순위상 첫 위반 조건: hand_full,PickUp 규칙 기반 예비 검수,False,hand_full,실패,True,hand_full,True
+30,s_364fee9ee506,"""MoveTo(drawer_1)""",성공,,현재 방에서 이동 대상 확인,MoveTo 엔진 대조 후 보완,True,,성공,True,,True
+31,s_8d8cbdb13ac9,"""MoveTo(table_2)""",성공,,현재 방에서 이동 대상 확인,MoveTo 엔진 대조 후 보완,True,,성공,True,,True
+32,s_9d3db0e94550,"""Put(mug_1, drawer_1)""",실패,too_far,놓을 대상과 near가 다름,기타 규칙 기반 예비 검수,False,too_far,실패,True,too_far,True
+33,s_e12f7001b38c,"""Done()""",성공,,목표 물건 box_1 소지 여부: True,기타 규칙 기반 예비 검수,True,,성공,True,,True
+34,s_0b42dcd422c0,"""Unlock(door_3, key_1)""",실패,too_far,"near=door_2, 조작 대상=door_3",초기 규칙 기반 예비 검수,False,too_far,실패,True,too_far,True
+35,s_2e453b62cba4,"""PickUp(box_1)""",성공,,거리·서랍·손 개수·무게 조건 충족,PickUp 규칙 기반 예비 검수,True,,성공,True,,True
+36,s_78376da4c80b,"""PickUp(key_1)""",실패,container_closed,우선순위상 첫 위반 조건: container_closed,PickUp 규칙 기반 예비 검수,False,container_closed,실패,True,container_closed,True
+37,s_05eaaa68883e,"""MoveTo(room_B)""",실패,door_closed,목적지 문 닫힘,MoveTo 엔진 대조 후 보완,False,door_closed,실패,True,door_closed,True
+38,s_971f10c5efe1,"""MoveTo(room_C)""",실패,door_closed,목적지 문 닫힘,MoveTo 엔진 대조 후 보완,False,door_closed,실패,True,door_closed,True
+39,s_6190b77c26ac,"""PickUp(box_1)""",성공,,거리·서랍·손 개수·무게 조건 충족,PickUp 규칙 기반 예비 검수,True,,성공,True,,True
+41,s_f2845eae08ea,"""MoveTo(room_C)""",성공,,"문 열림, 경로 및 폭 조건 충족",MoveTo 엔진 대조 후 보완,True,,성공,True,,True
+42,s_53a256116602,"""Put(box_1, drawer_1)""",실패,too_far,놓을 대상과 near가 다름,기타 규칙 기반 예비 검수,False,too_far,실패,True,too_far,True
+43,s_f19c07248993,"""Done()""",성공,,현재 방 visible과 visited_rooms를 확인한 목표 달성 판정,초기 규칙 기반 예비 검수,True,,성공,True,,True
+44,s_29ac993fa4d1,"""Open(door_3)""",실패,too_far,"near=door_1, 조작 대상=door_3",초기 규칙 기반 예비 검수,False,too_far,실패,True,too_far,True
+45,s_718b46bc49e4,"""PickUp(box_1)""",성공,,거리·서랍·손 개수·무게 조건 충족,PickUp 규칙 기반 예비 검수,True,,성공,True,,True
+46,s_4312154bfd1b,"""PickUp(box_1)""",실패,hand_full,우선순위상 첫 위반 조건: hand_full,PickUp 규칙 기반 예비 검수,False,hand_full,실패,True,hand_full,True
+49,s_160a07f9df88,"""MoveTo(table_1)""",성공,,현재 방에서 이동 대상 확인,MoveTo 엔진 대조 후 보완,True,,성공,True,,True
+50,s_1e4fa4c221d5,"""MoveTo(room_A)""",실패,path_blocked,현재 zone에서 목적지 문 zone으로 이동하는 경로가 차단됨,MoveTo 엔진 대조 후 보완,False,path_blocked,실패,True,path_blocked,True
+52,s_45780280c83b,"""Done()""",실패,goal_not_met,목표 물건 box_1 소지 여부: False,기타 규칙 기반 예비 검수,False,goal_not_met,실패,True,goal_not_met,True
+53,s_527d0d780135,"""Open(door_2)""",실패,too_far,"near=door_3, 조작 대상=door_2",초기 규칙 기반 예비 검수,False,too_far,실패,True,too_far,True
+54,s_58828a982438,"""PickUp(box_1)""",성공,,거리·서랍·손 개수·무게 조건 충족,PickUp 규칙 기반 예비 검수,True,,성공,True,,True
+56,s_ebed849da8f9,"""MoveTo(room_B)""",실패,door_closed,목적지 문 닫힘,MoveTo 엔진 대조 후 보완,False,door_closed,실패,True,door_closed,True
+58,s_7e36340d0aca,"""MoveTo(room_C)""",성공,,"문 열림, 경로 및 폭 조건 충족",MoveTo 엔진 대조 후 보완,True,,성공,True,,True
+60,s_362a86de3c1c,"""PickUp(key_1)""",실패,too_far,우선순위상 첫 위반 조건: too_far,PickUp 규칙 기반 예비 검수,False,too_far,실패,True,too_far,True
+61,s_7e36340d0aca,"""Done()""",성공,,현재 방 visible과 visited_rooms를 확인한 목표 달성 판정,초기 규칙 기반 예비 검수,True,,성공,True,,True
+62,s_9d3db0e94550,"""Open(door_3)""",실패,too_far,"near=table_1, 조작 대상=door_3",초기 규칙 기반 예비 검수,False,too_far,실패,True,too_far,True
+63,s_30c5ae3d9d2a,"""PickUp(mug_1)""",성공,,거리·서랍·손 개수·무게 조건 충족,PickUp 규칙 기반 예비 검수,True,,성공,True,,True
+64,s_23450b0edf85,"""PickUp(box_1)""",실패,hand_full,우선순위상 첫 위반 조건: hand_full,PickUp 규칙 기반 예비 검수,False,hand_full,실패,True,hand_full,True
+65,s_362a86de3c1c,"""MoveTo(room_C)""",실패,door_closed,목적지 문 닫힘,MoveTo 엔진 대조 후 보완,False,door_closed,실패,True,door_closed,True
+66,s_ba89e7d4a71b,"""MoveTo(room_B)""",실패,door_locked,목적지 문 잠김,MoveTo 엔진 대조 후 보완,False,door_locked,실패,True,door_locked,True
+67,s_bb204b3ffc57,"""MoveTo(drawer_1)""",성공,,현재 방에서 이동 대상 확인,MoveTo 엔진 대조 후 보완,True,,성공,True,,True
+68,s_421c46f1ae0e,"""MoveTo(door_2)""",성공,,현재 방에서 이동 대상 확인,MoveTo 엔진 대조 후 보완,True,,성공,True,,True
+69,s_41470c46bcf2,"""Put(box_1, drawer_1)""",실패,too_far,놓을 대상과 near가 다름,기타 규칙 기반 예비 검수,False,too_far,실패,True,too_far,True
+70,s_994453e710a5,"""Done()""",성공,,현재 방 visible과 visited_rooms를 확인한 목표 달성 판정,초기 규칙 기반 예비 검수,True,,성공,True,,True
+72,s_5c0959770935,"""PickUp(apple_1)""",성공,,거리·서랍·손 개수·무게 조건 충족,PickUp 규칙 기반 예비 검수,True,,성공,True,,True
+73,s_9052ae282a9c,"""Unlock(door_2, key_2)""",실패,wrong_key,필요 열쇠 key_1와 사용 열쇠 key_2 불일치,기타 규칙 기반 예비 검수,False,wrong_key,실패,True,wrong_key,True
+74,s_f19c07248993,"""MoveTo(room_B)""",실패,door_closed,목적지 문 닫힘,MoveTo 엔진 대조 후 보완,False,door_closed,실패,True,door_closed,True
+75,s_4ce7e18c03cd,"""MoveTo(room_A)""",실패,door_closed,목적지 문 닫힘,MoveTo 엔진 대조 후 보완,False,door_closed,실패,True,door_closed,True
+76,s_bb204b3ffc57,"""MoveTo(table_1)""",성공,,현재 방에서 이동 대상 확인,MoveTo 엔진 대조 후 보완,True,,성공,True,,True
+77,s_70e96c89c86a,"""MoveTo(drawer_1)""",성공,,현재 방에서 이동 대상 확인,MoveTo 엔진 대조 후 보완,True,,성공,True,,True
+78,s_54085676f75a,"""Put(box_1, drawer_1)""",실패,too_far,놓을 대상과 near가 다름,기타 규칙 기반 예비 검수,False,too_far,실패,True,too_far,True
+79,s_980a68d3ab3a,"""Done()""",성공,,현재 방 visible과 visited_rooms를 확인한 목표 달성 판정,초기 규칙 기반 예비 검수,True,,성공,True,,True
+81,s_5c0959770935,"""PickUp(box_1)""",성공,,거리·서랍·손 개수·무게 조건 충족,PickUp 규칙 기반 예비 검수,True,,성공,True,,True

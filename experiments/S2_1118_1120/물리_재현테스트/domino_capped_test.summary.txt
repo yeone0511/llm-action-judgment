@@ -1,0 +1,1 @@
+저장: domino_capped_test.jsonl | 샘플 120줄 | 정적 장면 0개 (뽑은 횟수 0), 동적 장면 0개 (뽑은 횟수 0), 도미노 장면 20개 (뽑은 횟수 141) | seed 7, actionsPerScene 6, gapCapByMinHeight True

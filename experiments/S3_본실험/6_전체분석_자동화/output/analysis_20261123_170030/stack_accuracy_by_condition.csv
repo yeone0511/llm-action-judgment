@@ -1,0 +1,53 @@
+﻿model,n_boxes,결정 위치,샘플수,정답수,평균_경계거리_cm,정확도(%)
+claude-sonnet-5-5,3,top+lower,4,4,-7.375,100.0
+claude-sonnet-5-5,3,top_only,30,30,-3.45,100.0
+claude-sonnet-5-5,3,무너짐 없음,66,66,7.590151515151515,100.0
+claude-sonnet-5-5,5,lower_only,6,6,-1.0966666666666667,100.0
+claude-sonnet-5-5,5,top+lower,10,10,-4.970000000000001,100.0
+claude-sonnet-5-5,5,top_only,27,27,-3.925925925925926,100.0
+claude-sonnet-5-5,5,무너짐 없음,56,56,5.140892857142857,100.0
+claude-sonnet-5-5,5,정적·엔진 판정 불일치,1,0,0.17,0.0
+claude-sonnet-5-5,7,lower_only,8,8,-1.5925,100.0
+claude-sonnet-5-5,7,top+lower,19,19,-4.476842105263158,100.0
+claude-sonnet-5-5,7,top_only,18,18,-4.138888888888889,100.0
+claude-sonnet-5-5,7,무너짐 없음,54,54,3.292222222222222,100.0
+claude-sonnet-5-5,7,정적·엔진 판정 불일치,2,0,0.31,0.0
+gemini-3.1-flash-lite,3,top+lower,4,4,-7.375,100.0
+gemini-3.1-flash-lite,3,top_only,30,30,-3.45,100.0
+gemini-3.1-flash-lite,3,무너짐 없음,66,29,7.590151515151515,43.94
+gemini-3.1-flash-lite,5,lower_only,6,6,-1.0966666666666667,100.0
+gemini-3.1-flash-lite,5,top+lower,10,10,-4.970000000000001,100.0
+gemini-3.1-flash-lite,5,top_only,27,27,-3.925925925925926,100.0
+gemini-3.1-flash-lite,5,무너짐 없음,56,5,5.140892857142857,8.93
+gemini-3.1-flash-lite,5,정적·엔진 판정 불일치,1,1,0.17,100.0
+gemini-3.1-flash-lite,7,lower_only,8,8,-1.5925,100.0
+gemini-3.1-flash-lite,7,top+lower,19,19,-4.476842105263158,100.0
+gemini-3.1-flash-lite,7,top_only,18,18,-4.138888888888889,100.0
+gemini-3.1-flash-lite,7,무너짐 없음,54,8,3.292222222222222,14.81
+gemini-3.1-flash-lite,7,정적·엔진 판정 불일치,2,2,0.31,100.0
+gemini-3.1-pro-preview,3,top+lower,4,4,-7.375,100.0
+gemini-3.1-pro-preview,3,top_only,30,30,-3.45,100.0
+gemini-3.1-pro-preview,3,무너짐 없음,66,66,7.590151515151515,100.0
+gemini-3.1-pro-preview,5,lower_only,6,6,-1.0966666666666667,100.0
+gemini-3.1-pro-preview,5,top+lower,10,10,-4.970000000000001,100.0
+gemini-3.1-pro-preview,5,top_only,27,26,-3.925925925925926,96.3
+gemini-3.1-pro-preview,5,무너짐 없음,56,56,5.140892857142857,100.0
+gemini-3.1-pro-preview,5,정적·엔진 판정 불일치,1,0,0.17,0.0
+gemini-3.1-pro-preview,7,lower_only,8,8,-1.5925,100.0
+gemini-3.1-pro-preview,7,top+lower,19,19,-4.476842105263158,100.0
+gemini-3.1-pro-preview,7,top_only,18,18,-4.138888888888889,100.0
+gemini-3.1-pro-preview,7,무너짐 없음,54,47,3.292222222222222,87.04
+gemini-3.1-pro-preview,7,정적·엔진 판정 불일치,2,0,0.31,0.0
+gpt-5.6-terra,3,top+lower,4,4,-7.375,100.0
+gpt-5.6-terra,3,top_only,30,30,-3.45,100.0
+gpt-5.6-terra,3,무너짐 없음,66,66,7.590151515151515,100.0
+gpt-5.6-terra,5,lower_only,6,6,-1.0966666666666667,100.0
+gpt-5.6-terra,5,top+lower,10,10,-4.970000000000001,100.0
+gpt-5.6-terra,5,top_only,27,27,-3.925925925925926,100.0
+gpt-5.6-terra,5,무너짐 없음,56,56,5.140892857142857,100.0
+gpt-5.6-terra,5,정적·엔진 판정 불일치,1,0,0.17,0.0
+gpt-5.6-terra,7,lower_only,8,8,-1.5925,100.0
+gpt-5.6-terra,7,top+lower,19,19,-4.476842105263158,100.0
+gpt-5.6-terra,7,top_only,18,18,-4.138888888888889,100.0
+gpt-5.6-terra,7,무너짐 없음,54,54,3.292222222222222,100.0
+gpt-5.6-terra,7,정적·엔진 판정 불일치,2,0,0.31,0.0

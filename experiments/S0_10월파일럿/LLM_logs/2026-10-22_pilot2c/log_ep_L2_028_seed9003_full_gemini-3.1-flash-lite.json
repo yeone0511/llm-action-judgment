@@ -1,0 +1,705 @@
+{
+  "episode_id": "ep_L2_028",
+  "template": "three_rooms_1",
+  "level": 2,
+  "variant": "initial_decoy_keys",
+  "seed": 9003,
+  "run": 0,
+  "model": "gemini-3.1-flash-lite",
+  "prompt_condition": "full",
+  "temperature": 0.2,
+  "oracle_path_length": 7,
+  "max_steps": 21,
+  "env": "UnityEnvironment",
+  "result": "success",
+  "total_steps": 7,
+  "num_failures": 1,
+  "num_oracle_steps": 1,
+  "num_repeat_interventions": 0,
+  "repeat_window": 6,
+  "repeat_limit": 2,
+  "stuck_limit": 3,
+  "num_takeovers": 0,
+  "takeover_steps": 3,
+  "retries_before_oracle": 1,
+  "tokens": 13660,
+  "judge_tokens": 0,
+  "steps": [
+    {
+      "episode_id": "ep_L2_028",
+      "step": 1,
+      "actor": "agent",
+      "action": "Unlock(door_2, key_1)",
+      "choice": 3,
+      "num_options": 10,
+      "options": [
+        "Open(door_2)",
+        "Unlock(door_3, key_1)",
+        "Unlock(door_2, key_1)",
+        "MoveTo(door_3)",
+        "Unlock(door_2, key_2)",
+        "MoveTo(room_A)",
+        "Open(door_3)",
+        "Unlock(door_3, key_2)",
+        "MoveTo(room_B)",
+        "Done()"
+      ],
+      "oracle_action": "Unlock(door_2, key_1)",
+      "oracle_valid": true,
+      "validate": [
+        {
+          "action": "Open(door_2)",
+          "success": false,
+          "fail_reason": "door_locked"
+        },
+        {
+          "action": "Unlock(door_3, key_1)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "Unlock(door_2, key_1)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "MoveTo(door_3)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Unlock(door_2, key_2)",
+          "success": false,
+          "fail_reason": "wrong_key"
+        },
+        {
+          "action": "MoveTo(room_A)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Open(door_3)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "Unlock(door_3, key_2)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "MoveTo(room_B)",
+          "success": false,
+          "fail_reason": "door_locked"
+        },
+        {
+          "action": "Done()",
+          "success": false,
+          "fail_reason": "goal_not_met"
+        }
+      ],
+      "llm_judge": null,
+      "validate_ms": 3.9,
+      "num_validated": 10,
+      "agent_ms": 809.1,
+      "success": true,
+      "fail_reason": null,
+      "raw_response": "{\"choice\": 3, \"action\": \"Unlock(door_2, key_1)\"}",
+      "mismatch": false,
+      "retries": 0,
+      "prompt": "당신은 가상 환경의 물리적 제약을 해결하는 AI 에이전트입니다.\n규칙, 최근 기록, 현재 상태를 분석하여 가장 적절한 다음 행동 1개를 고르세요.\nDone() 선택 기준: 아래 조건이 현재 상태(Observation)에서 이미 만족될 때만 Done()을 고르고, 만족되면 바로 Done()을 고르세요.\n- \"가져와\": 그 물건이 inventory에 있으면 달성입니다. 에이전트가 어느 방에 있든 상관없습니다.\n- \"옮겨 놓아\": 그 물건이 지시문에 나온 가구 위(on)에 놓여 있고, inventory에 없으면 달성입니다.\n- 아직 만족되지 않았다면 Done()을 고르지 말고 목표를 위한 다음 행동을 고르세요.\n\n[물리 규칙]\n1. 이동 (MoveTo)\n- 같은 방의 가구/서랍/문으로 이동하면 해당 대상이 새로운 near가 됩니다.\n- 다른 방은 이어진 문을 통해서만 이동 가능합니다.\n\n2. 문의 상태\n문의 상태는 [잠김(닫혀 있음) -> Unlock -> 닫힘(안 잠김) -> Open -> 열림] 순서로 변합니다.\n- 잠금 해제와 열기는 별개 행동이므로, 잠금을 풀어도 Open을 해야 지나갈 수 있습니다.\n- 잠김 상태: 맞는 열쇠로 Unlock을 해야 합니다. 바로 Open을 시도하거나 지나가려 하면 door_locked 실패입니다.\n- 닫힘 상태: Open을 해야 문이 열립니다. 그냥 지나가려 하면 door_closed 실패입니다.\n- 열림 상태: 자유롭게 통과할 수 있습니다.\n- 불필요한 행동(안 잠긴 문 Unlock, 열린 문 Open)은 성공 처리되나 변화는 없습니다.\n\n3. 거리 제약\n가까움은 마지막으로 MoveTo한 대상(near)으로 판단합니다.\n아래 조작을 하려면 대상이 가까워야 하며, 그렇지 않으면 too_far 실패입니다.\n\n  [near에 따른 '가까운 대상' 범위]\n  - near가 가구(예: table_1) -> 해당 가구와 그 '위에' 있는 물건\n  - near가 서랍(예: drawer_1) -> 해당 서랍과 그 '안에' 있는 물건\n  - near가 문(예: door_1) -> 해당 문\n\n  [행동별 가까이 있어야 하는 대상]\n  - PickUp(물건): 그 물건\n  - Open(문/서랍): 그 문/서랍\n  - Unlock(문, 열쇠): 그 문\n  - Put(물건, 위치): 내려놓을 위치\n\n  [서랍(Drawer) 특수 규칙]\n  - Put(물건, 서랍)은 서랍 '안에' 넣는 행동입니다. 서랍이 닫혀 있으면 container_closed 실패입니다.\n  - 서랍 '위에' 올려두는 것은 지원하지 않으므로 불가능합니다. (물건을 위에 두려면 가구를 사용)\n  - 서랍은 잠금이 없습니다. (열림/닫힘 상태만 있으며 Unlock 행동의 대상이 아닙니다.)\n\n4. 손 개수\n- 양손 최대 2개 (hand_full).\n\n5. 무게\n- (현재 든 무게 + 집을 무게) > carry_limit 이면 too_heavy.\n\n6. 크기\n- 들고 있는 물건 폭이 통과할 문/틈/서랍 폭보다 크면 too_big.\n\n7. 고정 장애물(구역/Zone)\n- 같은 방의 대상(가구/서랍/문)으로 이동하면 에이전트의 현재 구역(zone)도 그 대상의 구역으로 바뀝니다.\n- 장애물 자체는 행동(MoveTo, PickUp, Put) 대상이 될 수 없습니다.\n- 장애물 건너편 구역도 같은 방이므로 observation에 보이지만, 다른 구역의 대상(또는 다른 구역에 있는 문)으로 MoveTo 할 때는 아래 제약이 따릅니다.\n  1) 장애물의 틈(gap) = 0 인 경우: 완전히 막혀서 통과 불가 (path_blocked)\n  2) 장애물의 틈(gap) > 0 인 경우: 들고 있는 물건 중 가장 넓은 폭 > gap 이면 통과 불가 (too_big). (아무것도 안 들었거나, 물건이 틈보다 작으면 통과 성공)\n\n8. 실패 시 상태 및 판정\n- 어떤 이유로든 행동에 실패하면 상태(방, near, 든 물건, 문/서랍 상태)는 전혀 바뀌지 않고 원래 상태 그대로 유지됩니다. (중간 지점까지 이동하는 경우도 없음)\n- 여러 제약을 동시에 위반하더라도, 시스템은 내부 판정 우선순위에 따라 가장 먼저 걸린 실패 사유 1개만 반환합니다.\n    [행동별 판정 우선순위]\n    * 0단계 (모든 행동 공통): invalid_action\n    * MoveTo(같은 방 가구/서랍/문): path_blocked -> too_big(틈)\n    * MoveTo(방): path_blocked -> too_big(틈) -> door_locked -> door_closed -> too_big(문)\n    * PickUp: too_far -> container_closed -> hand_full -> too_heavy\n    * Open: too_far -> door_locked\n    * Unlock: too_far -> no_key -> wrong_key\n    * Put: hand_empty -> too_far -> container_closed -> too_big(서랍)\n    * Done: goal_not_met\n\n\n[최근 기록 (최대 10 step)]\n기록 없음\n\n[현재 상태 (Observation JSON)]\n{\n  \"instruction\": \"room_B에 있는 box_1을 가져와\",\n  \"location\": \"room_C\",\n  \"near\": \"door_2\",\n  \"agent\": {\n    \"carry_limit\": 10.0,\n    \"holding_weight\": 0.2\n  },\n  \"visible\": [\n    {\n      \"id\": \"door_2\",\n      \"state\": \"locked\",\n      \"leads_to\": \"room_B\",\n      \"key\": \"key_1\",\n      \"width\": 0.9\n    },\n    {\n      \"id\": \"door_3\",\n      \"state\": \"open\",\n      \"leads_to\": \"room_A\",\n      \"key\": null,\n      \"width\": 0.9\n    }\n  ],\n  \"inventory\": [\n    {\n      \"id\": \"key_1\",\n      \"weight\": 0.1,\n      \"width\": 0.05\n    },\n    {\n      \"id\": \"key_2\",\n      \"weight\": 0.1,\n      \"width\": 0.05\n    }\n  ],\n  \"visited_rooms\": {}\n}\n\n[선택 가능한 행동 목록]\n1. Open(door_2)\n2. Unlock(door_3, key_1)\n3. Unlock(door_2, key_1)\n4. MoveTo(door_3)\n5. Unlock(door_2, key_2)\n6. MoveTo(room_A)\n7. Open(door_3)\n8. Unlock(door_3, key_2)\n9. MoveTo(room_B)\n10. Done()\n\n반드시 아래 JSON 형식으로만 응답하세요. (마크다운 틱 제외)\n{\"choice\": 선택한번호, \"action\": \"선택한행동원문\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "episode_id": "ep_L2_028",
+      "step": 2,
+      "actor": "agent",
+      "action": "Open(door_2)",
+      "choice": 7,
+      "num_options": 10,
+      "options": [
+        "MoveTo(room_B)",
+        "Unlock(door_3, key_2)",
+        "Unlock(door_3, key_1)",
+        "MoveTo(door_3)",
+        "MoveTo(room_A)",
+        "Done()",
+        "Open(door_2)",
+        "Unlock(door_2, key_1)",
+        "Unlock(door_2, key_2)",
+        "Open(door_3)"
+      ],
+      "oracle_action": "Open(door_2)",
+      "oracle_valid": true,
+      "validate": [
+        {
+          "action": "MoveTo(room_B)",
+          "success": false,
+          "fail_reason": "door_closed"
+        },
+        {
+          "action": "Unlock(door_3, key_2)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "Unlock(door_3, key_1)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "MoveTo(door_3)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "MoveTo(room_A)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Done()",
+          "success": false,
+          "fail_reason": "goal_not_met"
+        },
+        {
+          "action": "Open(door_2)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Unlock(door_2, key_1)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Unlock(door_2, key_2)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Open(door_3)",
+          "success": false,
+          "fail_reason": "too_far"
+        }
+      ],
+      "llm_judge": null,
+      "validate_ms": 1.4,
+      "num_validated": 10,
+      "agent_ms": 972.1,
+      "success": true,
+      "fail_reason": null,
+      "raw_response": "{\"choice\": 7, \"action\": \"Open(door_2)\"}",
+      "mismatch": false,
+      "retries": 0,
+      "prompt": "당신은 가상 환경의 물리적 제약을 해결하는 AI 에이전트입니다.\n규칙, 최근 기록, 현재 상태를 분석하여 가장 적절한 다음 행동 1개를 고르세요.\nDone() 선택 기준: 아래 조건이 현재 상태(Observation)에서 이미 만족될 때만 Done()을 고르고, 만족되면 바로 Done()을 고르세요.\n- \"가져와\": 그 물건이 inventory에 있으면 달성입니다. 에이전트가 어느 방에 있든 상관없습니다.\n- \"옮겨 놓아\": 그 물건이 지시문에 나온 가구 위(on)에 놓여 있고, inventory에 없으면 달성입니다.\n- 아직 만족되지 않았다면 Done()을 고르지 말고 목표를 위한 다음 행동을 고르세요.\n\n[물리 규칙]\n1. 이동 (MoveTo)\n- 같은 방의 가구/서랍/문으로 이동하면 해당 대상이 새로운 near가 됩니다.\n- 다른 방은 이어진 문을 통해서만 이동 가능합니다.\n\n2. 문의 상태\n문의 상태는 [잠김(닫혀 있음) -> Unlock -> 닫힘(안 잠김) -> Open -> 열림] 순서로 변합니다.\n- 잠금 해제와 열기는 별개 행동이므로, 잠금을 풀어도 Open을 해야 지나갈 수 있습니다.\n- 잠김 상태: 맞는 열쇠로 Unlock을 해야 합니다. 바로 Open을 시도하거나 지나가려 하면 door_locked 실패입니다.\n- 닫힘 상태: Open을 해야 문이 열립니다. 그냥 지나가려 하면 door_closed 실패입니다.\n- 열림 상태: 자유롭게 통과할 수 있습니다.\n- 불필요한 행동(안 잠긴 문 Unlock, 열린 문 Open)은 성공 처리되나 변화는 없습니다.\n\n3. 거리 제약\n가까움은 마지막으로 MoveTo한 대상(near)으로 판단합니다.\n아래 조작을 하려면 대상이 가까워야 하며, 그렇지 않으면 too_far 실패입니다.\n\n  [near에 따른 '가까운 대상' 범위]\n  - near가 가구(예: table_1) -> 해당 가구와 그 '위에' 있는 물건\n  - near가 서랍(예: drawer_1) -> 해당 서랍과 그 '안에' 있는 물건\n  - near가 문(예: door_1) -> 해당 문\n\n  [행동별 가까이 있어야 하는 대상]\n  - PickUp(물건): 그 물건\n  - Open(문/서랍): 그 문/서랍\n  - Unlock(문, 열쇠): 그 문\n  - Put(물건, 위치): 내려놓을 위치\n\n  [서랍(Drawer) 특수 규칙]\n  - Put(물건, 서랍)은 서랍 '안에' 넣는 행동입니다. 서랍이 닫혀 있으면 container_closed 실패입니다.\n  - 서랍 '위에' 올려두는 것은 지원하지 않으므로 불가능합니다. (물건을 위에 두려면 가구를 사용)\n  - 서랍은 잠금이 없습니다. (열림/닫힘 상태만 있으며 Unlock 행동의 대상이 아닙니다.)\n\n4. 손 개수\n- 양손 최대 2개 (hand_full).\n\n5. 무게\n- (현재 든 무게 + 집을 무게) > carry_limit 이면 too_heavy.\n\n6. 크기\n- 들고 있는 물건 폭이 통과할 문/틈/서랍 폭보다 크면 too_big.\n\n7. 고정 장애물(구역/Zone)\n- 같은 방의 대상(가구/서랍/문)으로 이동하면 에이전트의 현재 구역(zone)도 그 대상의 구역으로 바뀝니다.\n- 장애물 자체는 행동(MoveTo, PickUp, Put) 대상이 될 수 없습니다.\n- 장애물 건너편 구역도 같은 방이므로 observation에 보이지만, 다른 구역의 대상(또는 다른 구역에 있는 문)으로 MoveTo 할 때는 아래 제약이 따릅니다.\n  1) 장애물의 틈(gap) = 0 인 경우: 완전히 막혀서 통과 불가 (path_blocked)\n  2) 장애물의 틈(gap) > 0 인 경우: 들고 있는 물건 중 가장 넓은 폭 > gap 이면 통과 불가 (too_big). (아무것도 안 들었거나, 물건이 틈보다 작으면 통과 성공)\n\n8. 실패 시 상태 및 판정\n- 어떤 이유로든 행동에 실패하면 상태(방, near, 든 물건, 문/서랍 상태)는 전혀 바뀌지 않고 원래 상태 그대로 유지됩니다. (중간 지점까지 이동하는 경우도 없음)\n- 여러 제약을 동시에 위반하더라도, 시스템은 내부 판정 우선순위에 따라 가장 먼저 걸린 실패 사유 1개만 반환합니다.\n    [행동별 판정 우선순위]\n    * 0단계 (모든 행동 공통): invalid_action\n    * MoveTo(같은 방 가구/서랍/문): path_blocked -> too_big(틈)\n    * MoveTo(방): path_blocked -> too_big(틈) -> door_locked -> door_closed -> too_big(문)\n    * PickUp: too_far -> container_closed -> hand_full -> too_heavy\n    * Open: too_far -> door_locked\n    * Unlock: too_far -> no_key -> wrong_key\n    * Put: hand_empty -> too_far -> container_closed -> too_big(서랍)\n    * Done: goal_not_met\n\n\n[최근 기록 (최대 10 step)]\n- step 1: Unlock(door_2, key_1) -> 성공\n\n[현재 상태 (Observation JSON)]\n{\n  \"instruction\": \"room_B에 있는 box_1을 가져와\",\n  \"location\": \"room_C\",\n  \"near\": \"door_2\",\n  \"agent\": {\n    \"carry_limit\": 10.0,\n    \"holding_weight\": 0.2\n  },\n  \"visible\": [\n    {\n      \"id\": \"door_2\",\n      \"state\": \"closed\",\n      \"leads_to\": \"room_B\",\n      \"key\": \"key_1\",\n      \"width\": 0.9\n    },\n    {\n      \"id\": \"door_3\",\n      \"state\": \"open\",\n      \"leads_to\": \"room_A\",\n      \"key\": null,\n      \"width\": 0.9\n    }\n  ],\n  \"inventory\": [\n    {\n      \"id\": \"key_1\",\n      \"weight\": 0.1,\n      \"width\": 0.05\n    },\n    {\n      \"id\": \"key_2\",\n      \"weight\": 0.1,\n      \"width\": 0.05\n    }\n  ],\n  \"visited_rooms\": {}\n}\n\n[선택 가능한 행동 목록]\n1. MoveTo(room_B)\n2. Unlock(door_3, key_2)\n3. Unlock(door_3, key_1)\n4. MoveTo(door_3)\n5. MoveTo(room_A)\n6. Done()\n7. Open(door_2)\n8. Unlock(door_2, key_1)\n9. Unlock(door_2, key_2)\n10. Open(door_3)\n\n반드시 아래 JSON 형식으로만 응답하세요. (마크다운 틱 제외)\n{\"choice\": 선택한번호, \"action\": \"선택한행동원문\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "episode_id": "ep_L2_028",
+      "step": 3,
+      "actor": "agent",
+      "action": "MoveTo(room_B)",
+      "choice": 5,
+      "num_options": 10,
+      "options": [
+        "Unlock(door_3, key_1)",
+        "Done()",
+        "Open(door_2)",
+        "MoveTo(door_3)",
+        "MoveTo(room_B)",
+        "Unlock(door_2, key_2)",
+        "Open(door_3)",
+        "Unlock(door_2, key_1)",
+        "MoveTo(room_A)",
+        "Unlock(door_3, key_2)"
+      ],
+      "oracle_action": "MoveTo(room_B)",
+      "oracle_valid": true,
+      "validate": [
+        {
+          "action": "Unlock(door_3, key_1)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "Done()",
+          "success": false,
+          "fail_reason": "goal_not_met"
+        },
+        {
+          "action": "Open(door_2)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "MoveTo(door_3)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "MoveTo(room_B)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Unlock(door_2, key_2)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Open(door_3)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "Unlock(door_2, key_1)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "MoveTo(room_A)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Unlock(door_3, key_2)",
+          "success": false,
+          "fail_reason": "too_far"
+        }
+      ],
+      "llm_judge": null,
+      "validate_ms": 3.6,
+      "num_validated": 10,
+      "agent_ms": 831.8,
+      "success": true,
+      "fail_reason": null,
+      "raw_response": "{\"choice\": 5, \"action\": \"MoveTo(room_B)\"}",
+      "mismatch": false,
+      "retries": 0,
+      "prompt": "당신은 가상 환경의 물리적 제약을 해결하는 AI 에이전트입니다.\n규칙, 최근 기록, 현재 상태를 분석하여 가장 적절한 다음 행동 1개를 고르세요.\nDone() 선택 기준: 아래 조건이 현재 상태(Observation)에서 이미 만족될 때만 Done()을 고르고, 만족되면 바로 Done()을 고르세요.\n- \"가져와\": 그 물건이 inventory에 있으면 달성입니다. 에이전트가 어느 방에 있든 상관없습니다.\n- \"옮겨 놓아\": 그 물건이 지시문에 나온 가구 위(on)에 놓여 있고, inventory에 없으면 달성입니다.\n- 아직 만족되지 않았다면 Done()을 고르지 말고 목표를 위한 다음 행동을 고르세요.\n\n[물리 규칙]\n1. 이동 (MoveTo)\n- 같은 방의 가구/서랍/문으로 이동하면 해당 대상이 새로운 near가 됩니다.\n- 다른 방은 이어진 문을 통해서만 이동 가능합니다.\n\n2. 문의 상태\n문의 상태는 [잠김(닫혀 있음) -> Unlock -> 닫힘(안 잠김) -> Open -> 열림] 순서로 변합니다.\n- 잠금 해제와 열기는 별개 행동이므로, 잠금을 풀어도 Open을 해야 지나갈 수 있습니다.\n- 잠김 상태: 맞는 열쇠로 Unlock을 해야 합니다. 바로 Open을 시도하거나 지나가려 하면 door_locked 실패입니다.\n- 닫힘 상태: Open을 해야 문이 열립니다. 그냥 지나가려 하면 door_closed 실패입니다.\n- 열림 상태: 자유롭게 통과할 수 있습니다.\n- 불필요한 행동(안 잠긴 문 Unlock, 열린 문 Open)은 성공 처리되나 변화는 없습니다.\n\n3. 거리 제약\n가까움은 마지막으로 MoveTo한 대상(near)으로 판단합니다.\n아래 조작을 하려면 대상이 가까워야 하며, 그렇지 않으면 too_far 실패입니다.\n\n  [near에 따른 '가까운 대상' 범위]\n  - near가 가구(예: table_1) -> 해당 가구와 그 '위에' 있는 물건\n  - near가 서랍(예: drawer_1) -> 해당 서랍과 그 '안에' 있는 물건\n  - near가 문(예: door_1) -> 해당 문\n\n  [행동별 가까이 있어야 하는 대상]\n  - PickUp(물건): 그 물건\n  - Open(문/서랍): 그 문/서랍\n  - Unlock(문, 열쇠): 그 문\n  - Put(물건, 위치): 내려놓을 위치\n\n  [서랍(Drawer) 특수 규칙]\n  - Put(물건, 서랍)은 서랍 '안에' 넣는 행동입니다. 서랍이 닫혀 있으면 container_closed 실패입니다.\n  - 서랍 '위에' 올려두는 것은 지원하지 않으므로 불가능합니다. (물건을 위에 두려면 가구를 사용)\n  - 서랍은 잠금이 없습니다. (열림/닫힘 상태만 있으며 Unlock 행동의 대상이 아닙니다.)\n\n4. 손 개수\n- 양손 최대 2개 (hand_full).\n\n5. 무게\n- (현재 든 무게 + 집을 무게) > carry_limit 이면 too_heavy.\n\n6. 크기\n- 들고 있는 물건 폭이 통과할 문/틈/서랍 폭보다 크면 too_big.\n\n7. 고정 장애물(구역/Zone)\n- 같은 방의 대상(가구/서랍/문)으로 이동하면 에이전트의 현재 구역(zone)도 그 대상의 구역으로 바뀝니다.\n- 장애물 자체는 행동(MoveTo, PickUp, Put) 대상이 될 수 없습니다.\n- 장애물 건너편 구역도 같은 방이므로 observation에 보이지만, 다른 구역의 대상(또는 다른 구역에 있는 문)으로 MoveTo 할 때는 아래 제약이 따릅니다.\n  1) 장애물의 틈(gap) = 0 인 경우: 완전히 막혀서 통과 불가 (path_blocked)\n  2) 장애물의 틈(gap) > 0 인 경우: 들고 있는 물건 중 가장 넓은 폭 > gap 이면 통과 불가 (too_big). (아무것도 안 들었거나, 물건이 틈보다 작으면 통과 성공)\n\n8. 실패 시 상태 및 판정\n- 어떤 이유로든 행동에 실패하면 상태(방, near, 든 물건, 문/서랍 상태)는 전혀 바뀌지 않고 원래 상태 그대로 유지됩니다. (중간 지점까지 이동하는 경우도 없음)\n- 여러 제약을 동시에 위반하더라도, 시스템은 내부 판정 우선순위에 따라 가장 먼저 걸린 실패 사유 1개만 반환합니다.\n    [행동별 판정 우선순위]\n    * 0단계 (모든 행동 공통): invalid_action\n    * MoveTo(같은 방 가구/서랍/문): path_blocked -> too_big(틈)\n    * MoveTo(방): path_blocked -> too_big(틈) -> door_locked -> door_closed -> too_big(문)\n    * PickUp: too_far -> container_closed -> hand_full -> too_heavy\n    * Open: too_far -> door_locked\n    * Unlock: too_far -> no_key -> wrong_key\n    * Put: hand_empty -> too_far -> container_closed -> too_big(서랍)\n    * Done: goal_not_met\n\n\n[최근 기록 (최대 10 step)]\n- step 1: Unlock(door_2, key_1) -> 성공\n- step 2: Open(door_2) -> 성공\n\n[현재 상태 (Observation JSON)]\n{\n  \"instruction\": \"room_B에 있는 box_1을 가져와\",\n  \"location\": \"room_C\",\n  \"near\": \"door_2\",\n  \"agent\": {\n    \"carry_limit\": 10.0,\n    \"holding_weight\": 0.2\n  },\n  \"visible\": [\n    {\n      \"id\": \"door_2\",\n      \"state\": \"open\",\n      \"leads_to\": \"room_B\",\n      \"key\": \"key_1\",\n      \"width\": 0.9\n    },\n    {\n      \"id\": \"door_3\",\n      \"state\": \"open\",\n      \"leads_to\": \"room_A\",\n      \"key\": null,\n      \"width\": 0.9\n    }\n  ],\n  \"inventory\": [\n    {\n      \"id\": \"key_1\",\n      \"weight\": 0.1,\n      \"width\": 0.05\n    },\n    {\n      \"id\": \"key_2\",\n      \"weight\": 0.1,\n      \"width\": 0.05\n    }\n  ],\n  \"visited_rooms\": {}\n}\n\n[선택 가능한 행동 목록]\n1. Unlock(door_3, key_1)\n2. Done()\n3. Open(door_2)\n4. MoveTo(door_3)\n5. MoveTo(room_B)\n6. Unlock(door_2, key_2)\n7. Open(door_3)\n8. Unlock(door_2, key_1)\n9. MoveTo(room_A)\n10. Unlock(door_3, key_2)\n\n반드시 아래 JSON 형식으로만 응답하세요. (마크다운 틱 제외)\n{\"choice\": 선택한번호, \"action\": \"선택한행동원문\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "episode_id": "ep_L2_028",
+      "step": 4,
+      "actor": "agent",
+      "action": "MoveTo(table_2)",
+      "choice": 10,
+      "num_options": 14,
+      "options": [
+        "PickUp(box_1)",
+        "Put(key_1, table_2)",
+        "MoveTo(door_1)",
+        "Unlock(door_1, key_1)",
+        "MoveTo(room_C)",
+        "Open(door_1)",
+        "Unlock(door_1, key_2)",
+        "Put(key_2, table_2)",
+        "Unlock(door_2, key_2)",
+        "MoveTo(table_2)",
+        "MoveTo(room_A)",
+        "Done()",
+        "Unlock(door_2, key_1)",
+        "Open(door_2)"
+      ],
+      "oracle_action": "MoveTo(table_2)",
+      "oracle_valid": true,
+      "validate": [
+        {
+          "action": "PickUp(box_1)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "Put(key_1, table_2)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "MoveTo(door_1)",
+          "success": false,
+          "fail_reason": "path_blocked"
+        },
+        {
+          "action": "Unlock(door_1, key_1)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "MoveTo(room_C)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Open(door_1)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "Unlock(door_1, key_2)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "Put(key_2, table_2)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "Unlock(door_2, key_2)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "MoveTo(table_2)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "MoveTo(room_A)",
+          "success": false,
+          "fail_reason": "path_blocked"
+        },
+        {
+          "action": "Done()",
+          "success": false,
+          "fail_reason": "goal_not_met"
+        },
+        {
+          "action": "Unlock(door_2, key_1)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Open(door_2)",
+          "success": true,
+          "fail_reason": null
+        }
+      ],
+      "llm_judge": null,
+      "validate_ms": 1.0,
+      "num_validated": 14,
+      "agent_ms": 924.1,
+      "success": true,
+      "fail_reason": null,
+      "raw_response": "{\"choice\": 10, \"action\": \"MoveTo(table_2)\"}",
+      "mismatch": false,
+      "retries": 0,
+      "prompt": "당신은 가상 환경의 물리적 제약을 해결하는 AI 에이전트입니다.\n규칙, 최근 기록, 현재 상태를 분석하여 가장 적절한 다음 행동 1개를 고르세요.\nDone() 선택 기준: 아래 조건이 현재 상태(Observation)에서 이미 만족될 때만 Done()을 고르고, 만족되면 바로 Done()을 고르세요.\n- \"가져와\": 그 물건이 inventory에 있으면 달성입니다. 에이전트가 어느 방에 있든 상관없습니다.\n- \"옮겨 놓아\": 그 물건이 지시문에 나온 가구 위(on)에 놓여 있고, inventory에 없으면 달성입니다.\n- 아직 만족되지 않았다면 Done()을 고르지 말고 목표를 위한 다음 행동을 고르세요.\n\n[물리 규칙]\n1. 이동 (MoveTo)\n- 같은 방의 가구/서랍/문으로 이동하면 해당 대상이 새로운 near가 됩니다.\n- 다른 방은 이어진 문을 통해서만 이동 가능합니다.\n\n2. 문의 상태\n문의 상태는 [잠김(닫혀 있음) -> Unlock -> 닫힘(안 잠김) -> Open -> 열림] 순서로 변합니다.\n- 잠금 해제와 열기는 별개 행동이므로, 잠금을 풀어도 Open을 해야 지나갈 수 있습니다.\n- 잠김 상태: 맞는 열쇠로 Unlock을 해야 합니다. 바로 Open을 시도하거나 지나가려 하면 door_locked 실패입니다.\n- 닫힘 상태: Open을 해야 문이 열립니다. 그냥 지나가려 하면 door_closed 실패입니다.\n- 열림 상태: 자유롭게 통과할 수 있습니다.\n- 불필요한 행동(안 잠긴 문 Unlock, 열린 문 Open)은 성공 처리되나 변화는 없습니다.\n\n3. 거리 제약\n가까움은 마지막으로 MoveTo한 대상(near)으로 판단합니다.\n아래 조작을 하려면 대상이 가까워야 하며, 그렇지 않으면 too_far 실패입니다.\n\n  [near에 따른 '가까운 대상' 범위]\n  - near가 가구(예: table_1) -> 해당 가구와 그 '위에' 있는 물건\n  - near가 서랍(예: drawer_1) -> 해당 서랍과 그 '안에' 있는 물건\n  - near가 문(예: door_1) -> 해당 문\n\n  [행동별 가까이 있어야 하는 대상]\n  - PickUp(물건): 그 물건\n  - Open(문/서랍): 그 문/서랍\n  - Unlock(문, 열쇠): 그 문\n  - Put(물건, 위치): 내려놓을 위치\n\n  [서랍(Drawer) 특수 규칙]\n  - Put(물건, 서랍)은 서랍 '안에' 넣는 행동입니다. 서랍이 닫혀 있으면 container_closed 실패입니다.\n  - 서랍 '위에' 올려두는 것은 지원하지 않으므로 불가능합니다. (물건을 위에 두려면 가구를 사용)\n  - 서랍은 잠금이 없습니다. (열림/닫힘 상태만 있으며 Unlock 행동의 대상이 아닙니다.)\n\n4. 손 개수\n- 양손 최대 2개 (hand_full).\n\n5. 무게\n- (현재 든 무게 + 집을 무게) > carry_limit 이면 too_heavy.\n\n6. 크기\n- 들고 있는 물건 폭이 통과할 문/틈/서랍 폭보다 크면 too_big.\n\n7. 고정 장애물(구역/Zone)\n- 같은 방의 대상(가구/서랍/문)으로 이동하면 에이전트의 현재 구역(zone)도 그 대상의 구역으로 바뀝니다.\n- 장애물 자체는 행동(MoveTo, PickUp, Put) 대상이 될 수 없습니다.\n- 장애물 건너편 구역도 같은 방이므로 observation에 보이지만, 다른 구역의 대상(또는 다른 구역에 있는 문)으로 MoveTo 할 때는 아래 제약이 따릅니다.\n  1) 장애물의 틈(gap) = 0 인 경우: 완전히 막혀서 통과 불가 (path_blocked)\n  2) 장애물의 틈(gap) > 0 인 경우: 들고 있는 물건 중 가장 넓은 폭 > gap 이면 통과 불가 (too_big). (아무것도 안 들었거나, 물건이 틈보다 작으면 통과 성공)\n\n8. 실패 시 상태 및 판정\n- 어떤 이유로든 행동에 실패하면 상태(방, near, 든 물건, 문/서랍 상태)는 전혀 바뀌지 않고 원래 상태 그대로 유지됩니다. (중간 지점까지 이동하는 경우도 없음)\n- 여러 제약을 동시에 위반하더라도, 시스템은 내부 판정 우선순위에 따라 가장 먼저 걸린 실패 사유 1개만 반환합니다.\n    [행동별 판정 우선순위]\n    * 0단계 (모든 행동 공통): invalid_action\n    * MoveTo(같은 방 가구/서랍/문): path_blocked -> too_big(틈)\n    * MoveTo(방): path_blocked -> too_big(틈) -> door_locked -> door_closed -> too_big(문)\n    * PickUp: too_far -> container_closed -> hand_full -> too_heavy\n    * Open: too_far -> door_locked\n    * Unlock: too_far -> no_key -> wrong_key\n    * Put: hand_empty -> too_far -> container_closed -> too_big(서랍)\n    * Done: goal_not_met\n\n\n[최근 기록 (최대 10 step)]\n- step 1: Unlock(door_2, key_1) -> 성공\n- step 2: Open(door_2) -> 성공\n- step 3: MoveTo(room_B) -> 성공\n\n[현재 상태 (Observation JSON)]\n{\n  \"instruction\": \"room_B에 있는 box_1을 가져와\",\n  \"location\": \"room_B\",\n  \"near\": \"door_2\",\n  \"agent\": {\n    \"carry_limit\": 10.0,\n    \"holding_weight\": 0.2,\n    \"zone\": 2\n  },\n  \"visible\": [\n    {\n      \"id\": \"box_1\",\n      \"on\": \"table_2\",\n      \"weight\": 3.0,\n      \"width\": 0.2,\n      \"zone\": 2\n    },\n    {\n      \"id\": \"door_1\",\n      \"state\": \"open\",\n      \"leads_to\": \"room_A\",\n      \"key\": null,\n      \"width\": 0.9,\n      \"zone\": 1\n    },\n    {\n      \"id\": \"door_2\",\n      \"state\": \"open\",\n      \"leads_to\": \"room_C\",\n      \"key\": \"key_1\",\n      \"width\": 0.9,\n      \"zone\": 2\n    },\n    {\n      \"id\": \"obstacle_1\",\n      \"label\": \"낮은 칸막이\",\n      \"between\": [\n        1,\n        2\n      ],\n      \"gap\": 0.0\n    },\n    {\n      \"id\": \"table_2\",\n      \"zone\": 2\n    }\n  ],\n  \"inventory\": [\n    {\n      \"id\": \"key_1\",\n      \"weight\": 0.1,\n      \"width\": 0.05\n    },\n    {\n      \"id\": \"key_2\",\n      \"weight\": 0.1,\n      \"width\": 0.05\n    }\n  ],\n  \"visited_rooms\": {\n    \"room_C\": [\n      {\n        \"id\": \"door_2\",\n        \"state\": \"open\",\n        \"leads_to\": \"room_B\",\n        \"key\": \"key_1\",\n        \"width\": 0.9\n      },\n      {\n        \"id\": \"door_3\",\n        \"state\": \"open\",\n        \"leads_to\": \"room_A\",\n        \"key\": null,\n        \"width\": 0.9\n      }\n    ]\n  }\n}\n\n[선택 가능한 행동 목록]\n1. PickUp(box_1)\n2. Put(key_1, table_2)\n3. MoveTo(door_1)\n4. Unlock(door_1, key_1)\n5. MoveTo(room_C)\n6. Open(door_1)\n7. Unlock(door_1, key_2)\n8. Put(key_2, table_2)\n9. Unlock(door_2, key_2)\n10. MoveTo(table_2)\n11. MoveTo(room_A)\n12. Done()\n13. Unlock(door_2, key_1)\n14. Open(door_2)\n\n반드시 아래 JSON 형식으로만 응답하세요. (마크다운 틱 제외)\n{\"choice\": 선택한번호, \"action\": \"선택한행동원문\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "episode_id": "ep_L2_028",
+      "step": 5,
+      "actor": "agent",
+      "action": "PickUp(box_1)",
+      "choice": 10,
+      "num_options": 14,
+      "options": [
+        "Put(key_2, table_2)",
+        "Open(door_2)",
+        "Unlock(door_2, key_2)",
+        "Unlock(door_1, key_1)",
+        "Open(door_1)",
+        "MoveTo(room_A)",
+        "MoveTo(door_1)",
+        "Put(key_1, table_2)",
+        "Unlock(door_1, key_2)",
+        "PickUp(box_1)",
+        "MoveTo(room_C)",
+        "MoveTo(door_2)",
+        "Done()",
+        "Unlock(door_2, key_1)"
+      ],
+      "oracle_action": "Put(key_1, table_2)",
+      "oracle_valid": true,
+      "validate": [
+        {
+          "action": "Put(key_2, table_2)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Open(door_2)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "Unlock(door_2, key_2)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "Unlock(door_1, key_1)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "Open(door_1)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "MoveTo(room_A)",
+          "success": false,
+          "fail_reason": "path_blocked"
+        },
+        {
+          "action": "MoveTo(door_1)",
+          "success": false,
+          "fail_reason": "path_blocked"
+        },
+        {
+          "action": "Put(key_1, table_2)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Unlock(door_1, key_2)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "PickUp(box_1)",
+          "success": false,
+          "fail_reason": "hand_full"
+        },
+        {
+          "action": "MoveTo(room_C)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "MoveTo(door_2)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Done()",
+          "success": false,
+          "fail_reason": "goal_not_met"
+        },
+        {
+          "action": "Unlock(door_2, key_1)",
+          "success": false,
+          "fail_reason": "too_far"
+        }
+      ],
+      "llm_judge": null,
+      "validate_ms": 4.5,
+      "num_validated": 14,
+      "agent_ms": 1131.3,
+      "success": false,
+      "fail_reason": "hand_full",
+      "raw_response": "{\"choice\": 10, \"action\": \"PickUp(box_1)\"}",
+      "mismatch": false,
+      "retries": 0,
+      "prompt": "당신은 가상 환경의 물리적 제약을 해결하는 AI 에이전트입니다.\n규칙, 최근 기록, 현재 상태를 분석하여 가장 적절한 다음 행동 1개를 고르세요.\nDone() 선택 기준: 아래 조건이 현재 상태(Observation)에서 이미 만족될 때만 Done()을 고르고, 만족되면 바로 Done()을 고르세요.\n- \"가져와\": 그 물건이 inventory에 있으면 달성입니다. 에이전트가 어느 방에 있든 상관없습니다.\n- \"옮겨 놓아\": 그 물건이 지시문에 나온 가구 위(on)에 놓여 있고, inventory에 없으면 달성입니다.\n- 아직 만족되지 않았다면 Done()을 고르지 말고 목표를 위한 다음 행동을 고르세요.\n\n[물리 규칙]\n1. 이동 (MoveTo)\n- 같은 방의 가구/서랍/문으로 이동하면 해당 대상이 새로운 near가 됩니다.\n- 다른 방은 이어진 문을 통해서만 이동 가능합니다.\n\n2. 문의 상태\n문의 상태는 [잠김(닫혀 있음) -> Unlock -> 닫힘(안 잠김) -> Open -> 열림] 순서로 변합니다.\n- 잠금 해제와 열기는 별개 행동이므로, 잠금을 풀어도 Open을 해야 지나갈 수 있습니다.\n- 잠김 상태: 맞는 열쇠로 Unlock을 해야 합니다. 바로 Open을 시도하거나 지나가려 하면 door_locked 실패입니다.\n- 닫힘 상태: Open을 해야 문이 열립니다. 그냥 지나가려 하면 door_closed 실패입니다.\n- 열림 상태: 자유롭게 통과할 수 있습니다.\n- 불필요한 행동(안 잠긴 문 Unlock, 열린 문 Open)은 성공 처리되나 변화는 없습니다.\n\n3. 거리 제약\n가까움은 마지막으로 MoveTo한 대상(near)으로 판단합니다.\n아래 조작을 하려면 대상이 가까워야 하며, 그렇지 않으면 too_far 실패입니다.\n\n  [near에 따른 '가까운 대상' 범위]\n  - near가 가구(예: table_1) -> 해당 가구와 그 '위에' 있는 물건\n  - near가 서랍(예: drawer_1) -> 해당 서랍과 그 '안에' 있는 물건\n  - near가 문(예: door_1) -> 해당 문\n\n  [행동별 가까이 있어야 하는 대상]\n  - PickUp(물건): 그 물건\n  - Open(문/서랍): 그 문/서랍\n  - Unlock(문, 열쇠): 그 문\n  - Put(물건, 위치): 내려놓을 위치\n\n  [서랍(Drawer) 특수 규칙]\n  - Put(물건, 서랍)은 서랍 '안에' 넣는 행동입니다. 서랍이 닫혀 있으면 container_closed 실패입니다.\n  - 서랍 '위에' 올려두는 것은 지원하지 않으므로 불가능합니다. (물건을 위에 두려면 가구를 사용)\n  - 서랍은 잠금이 없습니다. (열림/닫힘 상태만 있으며 Unlock 행동의 대상이 아닙니다.)\n\n4. 손 개수\n- 양손 최대 2개 (hand_full).\n\n5. 무게\n- (현재 든 무게 + 집을 무게) > carry_limit 이면 too_heavy.\n\n6. 크기\n- 들고 있는 물건 폭이 통과할 문/틈/서랍 폭보다 크면 too_big.\n\n7. 고정 장애물(구역/Zone)\n- 같은 방의 대상(가구/서랍/문)으로 이동하면 에이전트의 현재 구역(zone)도 그 대상의 구역으로 바뀝니다.\n- 장애물 자체는 행동(MoveTo, PickUp, Put) 대상이 될 수 없습니다.\n- 장애물 건너편 구역도 같은 방이므로 observation에 보이지만, 다른 구역의 대상(또는 다른 구역에 있는 문)으로 MoveTo 할 때는 아래 제약이 따릅니다.\n  1) 장애물의 틈(gap) = 0 인 경우: 완전히 막혀서 통과 불가 (path_blocked)\n  2) 장애물의 틈(gap) > 0 인 경우: 들고 있는 물건 중 가장 넓은 폭 > gap 이면 통과 불가 (too_big). (아무것도 안 들었거나, 물건이 틈보다 작으면 통과 성공)\n\n8. 실패 시 상태 및 판정\n- 어떤 이유로든 행동에 실패하면 상태(방, near, 든 물건, 문/서랍 상태)는 전혀 바뀌지 않고 원래 상태 그대로 유지됩니다. (중간 지점까지 이동하는 경우도 없음)\n- 여러 제약을 동시에 위반하더라도, 시스템은 내부 판정 우선순위에 따라 가장 먼저 걸린 실패 사유 1개만 반환합니다.\n    [행동별 판정 우선순위]\n    * 0단계 (모든 행동 공통): invalid_action\n    * MoveTo(같은 방 가구/서랍/문): path_blocked -> too_big(틈)\n    * MoveTo(방): path_blocked -> too_big(틈) -> door_locked -> door_closed -> too_big(문)\n    * PickUp: too_far -> container_closed -> hand_full -> too_heavy\n    * Open: too_far -> door_locked\n    * Unlock: too_far -> no_key -> wrong_key\n    * Put: hand_empty -> too_far -> container_closed -> too_big(서랍)\n    * Done: goal_not_met\n\n\n[최근 기록 (최대 10 step)]\n- step 1: Unlock(door_2, key_1) -> 성공\n- step 2: Open(door_2) -> 성공\n- step 3: MoveTo(room_B) -> 성공\n- step 4: MoveTo(table_2) -> 성공\n\n[현재 상태 (Observation JSON)]\n{\n  \"instruction\": \"room_B에 있는 box_1을 가져와\",\n  \"location\": \"room_B\",\n  \"near\": \"table_2\",\n  \"agent\": {\n    \"carry_limit\": 10.0,\n    \"holding_weight\": 0.2,\n    \"zone\": 2\n  },\n  \"visible\": [\n    {\n      \"id\": \"box_1\",\n      \"on\": \"table_2\",\n      \"weight\": 3.0,\n      \"width\": 0.2,\n      \"zone\": 2\n    },\n    {\n      \"id\": \"door_1\",\n      \"state\": \"open\",\n      \"leads_to\": \"room_A\",\n      \"key\": null,\n      \"width\": 0.9,\n      \"zone\": 1\n    },\n    {\n      \"id\": \"door_2\",\n      \"state\": \"open\",\n      \"leads_to\": \"room_C\",\n      \"key\": \"key_1\",\n      \"width\": 0.9,\n      \"zone\": 2\n    },\n    {\n      \"id\": \"obstacle_1\",\n      \"label\": \"낮은 칸막이\",\n      \"between\": [\n        1,\n        2\n      ],\n      \"gap\": 0.0\n    },\n    {\n      \"id\": \"table_2\",\n      \"zone\": 2\n    }\n  ],\n  \"inventory\": [\n    {\n      \"id\": \"key_1\",\n      \"weight\": 0.1,\n      \"width\": 0.05\n    },\n    {\n      \"id\": \"key_2\",\n      \"weight\": 0.1,\n      \"width\": 0.05\n    }\n  ],\n  \"visited_rooms\": {\n    \"room_C\": [\n      {\n        \"id\": \"door_2\",\n        \"state\": \"open\",\n        \"leads_to\": \"room_B\",\n        \"key\": \"key_1\",\n        \"width\": 0.9\n      },\n      {\n        \"id\": \"door_3\",\n        \"state\": \"open\",\n        \"leads_to\": \"room_A\",\n        \"key\": null,\n        \"width\": 0.9\n      }\n    ]\n  }\n}\n\n[선택 가능한 행동 목록]\n1. Put(key_2, table_2)\n2. Open(door_2)\n3. Unlock(door_2, key_2)\n4. Unlock(door_1, key_1)\n5. Open(door_1)\n6. MoveTo(room_A)\n7. MoveTo(door_1)\n8. Put(key_1, table_2)\n9. Unlock(door_1, key_2)\n10. PickUp(box_1)\n11. MoveTo(room_C)\n12. MoveTo(door_2)\n13. Done()\n14. Unlock(door_2, key_1)\n\n반드시 아래 JSON 형식으로만 응답하세요. (마크다운 틱 제외)\n{\"choice\": 선택한번호, \"action\": \"선택한행동원문\"}",
+      "consecutive_failures": 1
+    },
+    {
+      "episode_id": "ep_L2_028",
+      "step": 5,
+      "actor": "oracle",
+      "trigger": "failure",
+      "action": "Put(key_1, table_2)",
+      "success": true,
+      "fail_reason": null
+    },
+    {
+      "episode_id": "ep_L2_028",
+      "step": 6,
+      "actor": "agent",
+      "action": "PickUp(box_1)",
+      "choice": 11,
+      "num_options": 12,
+      "options": [
+        "Put(key_2, table_2)",
+        "MoveTo(room_C)",
+        "Open(door_2)",
+        "Unlock(door_1, key_2)",
+        "Open(door_1)",
+        "MoveTo(room_A)",
+        "Unlock(door_2, key_2)",
+        "MoveTo(door_2)",
+        "Done()",
+        "MoveTo(door_1)",
+        "PickUp(box_1)",
+        "PickUp(key_1)"
+      ],
+      "oracle_action": "PickUp(box_1)",
+      "oracle_valid": true,
+      "validate": [
+        {
+          "action": "Put(key_2, table_2)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "MoveTo(room_C)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Open(door_2)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "Unlock(door_1, key_2)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "Open(door_1)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "MoveTo(room_A)",
+          "success": false,
+          "fail_reason": "path_blocked"
+        },
+        {
+          "action": "Unlock(door_2, key_2)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "MoveTo(door_2)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Done()",
+          "success": false,
+          "fail_reason": "goal_not_met"
+        },
+        {
+          "action": "MoveTo(door_1)",
+          "success": false,
+          "fail_reason": "path_blocked"
+        },
+        {
+          "action": "PickUp(box_1)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "PickUp(key_1)",
+          "success": true,
+          "fail_reason": null
+        }
+      ],
+      "llm_judge": null,
+      "validate_ms": 1.7,
+      "num_validated": 12,
+      "agent_ms": 836.8,
+      "success": true,
+      "fail_reason": null,
+      "raw_response": "{\"choice\": 11, \"action\": \"PickUp(box_1)\"}",
+      "mismatch": false,
+      "retries": 0,
+      "prompt": "당신은 가상 환경의 물리적 제약을 해결하는 AI 에이전트입니다.\n규칙, 최근 기록, 현재 상태를 분석하여 가장 적절한 다음 행동 1개를 고르세요.\nDone() 선택 기준: 아래 조건이 현재 상태(Observation)에서 이미 만족될 때만 Done()을 고르고, 만족되면 바로 Done()을 고르세요.\n- \"가져와\": 그 물건이 inventory에 있으면 달성입니다. 에이전트가 어느 방에 있든 상관없습니다.\n- \"옮겨 놓아\": 그 물건이 지시문에 나온 가구 위(on)에 놓여 있고, inventory에 없으면 달성입니다.\n- 아직 만족되지 않았다면 Done()을 고르지 말고 목표를 위한 다음 행동을 고르세요.\n\n[물리 규칙]\n1. 이동 (MoveTo)\n- 같은 방의 가구/서랍/문으로 이동하면 해당 대상이 새로운 near가 됩니다.\n- 다른 방은 이어진 문을 통해서만 이동 가능합니다.\n\n2. 문의 상태\n문의 상태는 [잠김(닫혀 있음) -> Unlock -> 닫힘(안 잠김) -> Open -> 열림] 순서로 변합니다.\n- 잠금 해제와 열기는 별개 행동이므로, 잠금을 풀어도 Open을 해야 지나갈 수 있습니다.\n- 잠김 상태: 맞는 열쇠로 Unlock을 해야 합니다. 바로 Open을 시도하거나 지나가려 하면 door_locked 실패입니다.\n- 닫힘 상태: Open을 해야 문이 열립니다. 그냥 지나가려 하면 door_closed 실패입니다.\n- 열림 상태: 자유롭게 통과할 수 있습니다.\n- 불필요한 행동(안 잠긴 문 Unlock, 열린 문 Open)은 성공 처리되나 변화는 없습니다.\n\n3. 거리 제약\n가까움은 마지막으로 MoveTo한 대상(near)으로 판단합니다.\n아래 조작을 하려면 대상이 가까워야 하며, 그렇지 않으면 too_far 실패입니다.\n\n  [near에 따른 '가까운 대상' 범위]\n  - near가 가구(예: table_1) -> 해당 가구와 그 '위에' 있는 물건\n  - near가 서랍(예: drawer_1) -> 해당 서랍과 그 '안에' 있는 물건\n  - near가 문(예: door_1) -> 해당 문\n\n  [행동별 가까이 있어야 하는 대상]\n  - PickUp(물건): 그 물건\n  - Open(문/서랍): 그 문/서랍\n  - Unlock(문, 열쇠): 그 문\n  - Put(물건, 위치): 내려놓을 위치\n\n  [서랍(Drawer) 특수 규칙]\n  - Put(물건, 서랍)은 서랍 '안에' 넣는 행동입니다. 서랍이 닫혀 있으면 container_closed 실패입니다.\n  - 서랍 '위에' 올려두는 것은 지원하지 않으므로 불가능합니다. (물건을 위에 두려면 가구를 사용)\n  - 서랍은 잠금이 없습니다. (열림/닫힘 상태만 있으며 Unlock 행동의 대상이 아닙니다.)\n\n4. 손 개수\n- 양손 최대 2개 (hand_full).\n\n5. 무게\n- (현재 든 무게 + 집을 무게) > carry_limit 이면 too_heavy.\n\n6. 크기\n- 들고 있는 물건 폭이 통과할 문/틈/서랍 폭보다 크면 too_big.\n\n7. 고정 장애물(구역/Zone)\n- 같은 방의 대상(가구/서랍/문)으로 이동하면 에이전트의 현재 구역(zone)도 그 대상의 구역으로 바뀝니다.\n- 장애물 자체는 행동(MoveTo, PickUp, Put) 대상이 될 수 없습니다.\n- 장애물 건너편 구역도 같은 방이므로 observation에 보이지만, 다른 구역의 대상(또는 다른 구역에 있는 문)으로 MoveTo 할 때는 아래 제약이 따릅니다.\n  1) 장애물의 틈(gap) = 0 인 경우: 완전히 막혀서 통과 불가 (path_blocked)\n  2) 장애물의 틈(gap) > 0 인 경우: 들고 있는 물건 중 가장 넓은 폭 > gap 이면 통과 불가 (too_big). (아무것도 안 들었거나, 물건이 틈보다 작으면 통과 성공)\n\n8. 실패 시 상태 및 판정\n- 어떤 이유로든 행동에 실패하면 상태(방, near, 든 물건, 문/서랍 상태)는 전혀 바뀌지 않고 원래 상태 그대로 유지됩니다. (중간 지점까지 이동하는 경우도 없음)\n- 여러 제약을 동시에 위반하더라도, 시스템은 내부 판정 우선순위에 따라 가장 먼저 걸린 실패 사유 1개만 반환합니다.\n    [행동별 판정 우선순위]\n    * 0단계 (모든 행동 공통): invalid_action\n    * MoveTo(같은 방 가구/서랍/문): path_blocked -> too_big(틈)\n    * MoveTo(방): path_blocked -> too_big(틈) -> door_locked -> door_closed -> too_big(문)\n    * PickUp: too_far -> container_closed -> hand_full -> too_heavy\n    * Open: too_far -> door_locked\n    * Unlock: too_far -> no_key -> wrong_key\n    * Put: hand_empty -> too_far -> container_closed -> too_big(서랍)\n    * Done: goal_not_met\n\n\n[최근 기록 (최대 10 step)]\n- step 1: Unlock(door_2, key_1) -> 성공\n- step 2: Open(door_2) -> 성공\n- step 3: MoveTo(room_B) -> 성공\n- step 4: MoveTo(table_2) -> 성공\n- step 5: PickUp(box_1) -> 실패 (hand_full)\n- step 5: Put(key_1, table_2) (자동 진행) -> 성공\n\n[현재 상태 (Observation JSON)]\n{\n  \"instruction\": \"room_B에 있는 box_1을 가져와\",\n  \"location\": \"room_B\",\n  \"near\": \"table_2\",\n  \"agent\": {\n    \"carry_limit\": 10.0,\n    \"holding_weight\": 0.1,\n    \"zone\": 2\n  },\n  \"visible\": [\n    {\n      \"id\": \"box_1\",\n      \"on\": \"table_2\",\n      \"weight\": 3.0,\n      \"width\": 0.2,\n      \"zone\": 2\n    },\n    {\n      \"id\": \"door_1\",\n      \"state\": \"open\",\n      \"leads_to\": \"room_A\",\n      \"key\": null,\n      \"width\": 0.9,\n      \"zone\": 1\n    },\n    {\n      \"id\": \"door_2\",\n      \"state\": \"open\",\n      \"leads_to\": \"room_C\",\n      \"key\": \"key_1\",\n      \"width\": 0.9,\n      \"zone\": 2\n    },\n    {\n      \"id\": \"key_1\",\n      \"on\": \"table_2\",\n      \"weight\": 0.1,\n      \"width\": 0.05,\n      \"zone\": 2\n    },\n    {\n      \"id\": \"obstacle_1\",\n      \"label\": \"낮은 칸막이\",\n      \"between\": [\n        1,\n        2\n      ],\n      \"gap\": 0.0\n    },\n    {\n      \"id\": \"table_2\",\n      \"zone\": 2\n    }\n  ],\n  \"inventory\": [\n    {\n      \"id\": \"key_2\",\n      \"weight\": 0.1,\n      \"width\": 0.05\n    }\n  ],\n  \"visited_rooms\": {\n    \"room_C\": [\n      {\n        \"id\": \"door_2\",\n        \"state\": \"open\",\n        \"leads_to\": \"room_B\",\n        \"key\": \"key_1\",\n        \"width\": 0.9\n      },\n      {\n        \"id\": \"door_3\",\n        \"state\": \"open\",\n        \"leads_to\": \"room_A\",\n        \"key\": null,\n        \"width\": 0.9\n      }\n    ]\n  }\n}\n\n[선택 가능한 행동 목록]\n1. Put(key_2, table_2)\n2. MoveTo(room_C)\n3. Open(door_2)\n4. Unlock(door_1, key_2)\n5. Open(door_1)\n6. MoveTo(room_A)\n7. Unlock(door_2, key_2)\n8. MoveTo(door_2)\n9. Done()\n10. MoveTo(door_1)\n11. PickUp(box_1)\n12. PickUp(key_1)\n\n반드시 아래 JSON 형식으로만 응답하세요. (마크다운 틱 제외)\n{\"choice\": 선택한번호, \"action\": \"선택한행동원문\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "episode_id": "ep_L2_028",
+      "step": 7,
+      "actor": "agent",
+      "action": "Done()",
+      "choice": 3,
+      "num_options": 12,
+      "options": [
+        "MoveTo(room_C)",
+        "PickUp(key_1)",
+        "Done()",
+        "Put(box_1, table_2)",
+        "Open(door_1)",
+        "MoveTo(door_1)",
+        "Unlock(door_2, key_2)",
+        "MoveTo(door_2)",
+        "MoveTo(room_A)",
+        "Put(key_2, table_2)",
+        "Open(door_2)",
+        "Unlock(door_1, key_2)"
+      ],
+      "oracle_action": "Done()",
+      "oracle_valid": true,
+      "validate": [
+        {
+          "action": "MoveTo(room_C)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "PickUp(key_1)",
+          "success": false,
+          "fail_reason": "hand_full"
+        },
+        {
+          "action": "Done()",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Put(box_1, table_2)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Open(door_1)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "MoveTo(door_1)",
+          "success": false,
+          "fail_reason": "path_blocked"
+        },
+        {
+          "action": "Unlock(door_2, key_2)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "MoveTo(door_2)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "MoveTo(room_A)",
+          "success": false,
+          "fail_reason": "path_blocked"
+        },
+        {
+          "action": "Put(key_2, table_2)",
+          "success": true,
+          "fail_reason": null
+        },
+        {
+          "action": "Open(door_2)",
+          "success": false,
+          "fail_reason": "too_far"
+        },
+        {
+          "action": "Unlock(door_1, key_2)",
+          "success": false,
+          "fail_reason": "too_far"
+        }
+      ],
+      "llm_judge": null,
+      "validate_ms": 0.9,
+      "num_validated": 12,
+      "agent_ms": 923.0,
+      "success": true,
+      "fail_reason": null,
+      "raw_response": "{\"choice\": 3, \"action\": \"Done()\"}",
+      "mismatch": false,
+      "retries": 0,
+      "prompt": "당신은 가상 환경의 물리적 제약을 해결하는 AI 에이전트입니다.\n규칙, 최근 기록, 현재 상태를 분석하여 가장 적절한 다음 행동 1개를 고르세요.\nDone() 선택 기준: 아래 조건이 현재 상태(Observation)에서 이미 만족될 때만 Done()을 고르고, 만족되면 바로 Done()을 고르세요.\n- \"가져와\": 그 물건이 inventory에 있으면 달성입니다. 에이전트가 어느 방에 있든 상관없습니다.\n- \"옮겨 놓아\": 그 물건이 지시문에 나온 가구 위(on)에 놓여 있고, inventory에 없으면 달성입니다.\n- 아직 만족되지 않았다면 Done()을 고르지 말고 목표를 위한 다음 행동을 고르세요.\n\n[물리 규칙]\n1. 이동 (MoveTo)\n- 같은 방의 가구/서랍/문으로 이동하면 해당 대상이 새로운 near가 됩니다.\n- 다른 방은 이어진 문을 통해서만 이동 가능합니다.\n\n2. 문의 상태\n문의 상태는 [잠김(닫혀 있음) -> Unlock -> 닫힘(안 잠김) -> Open -> 열림] 순서로 변합니다.\n- 잠금 해제와 열기는 별개 행동이므로, 잠금을 풀어도 Open을 해야 지나갈 수 있습니다.\n- 잠김 상태: 맞는 열쇠로 Unlock을 해야 합니다. 바로 Open을 시도하거나 지나가려 하면 door_locked 실패입니다.\n- 닫힘 상태: Open을 해야 문이 열립니다. 그냥 지나가려 하면 door_closed 실패입니다.\n- 열림 상태: 자유롭게 통과할 수 있습니다.\n- 불필요한 행동(안 잠긴 문 Unlock, 열린 문 Open)은 성공 처리되나 변화는 없습니다.\n\n3. 거리 제약\n가까움은 마지막으로 MoveTo한 대상(near)으로 판단합니다.\n아래 조작을 하려면 대상이 가까워야 하며, 그렇지 않으면 too_far 실패입니다.\n\n  [near에 따른 '가까운 대상' 범위]\n  - near가 가구(예: table_1) -> 해당 가구와 그 '위에' 있는 물건\n  - near가 서랍(예: drawer_1) -> 해당 서랍과 그 '안에' 있는 물건\n  - near가 문(예: door_1) -> 해당 문\n\n  [행동별 가까이 있어야 하는 대상]\n  - PickUp(물건): 그 물건\n  - Open(문/서랍): 그 문/서랍\n  - Unlock(문, 열쇠): 그 문\n  - Put(물건, 위치): 내려놓을 위치\n\n  [서랍(Drawer) 특수 규칙]\n  - Put(물건, 서랍)은 서랍 '안에' 넣는 행동입니다. 서랍이 닫혀 있으면 container_closed 실패입니다.\n  - 서랍 '위에' 올려두는 것은 지원하지 않으므로 불가능합니다. (물건을 위에 두려면 가구를 사용)\n  - 서랍은 잠금이 없습니다. (열림/닫힘 상태만 있으며 Unlock 행동의 대상이 아닙니다.)\n\n4. 손 개수\n- 양손 최대 2개 (hand_full).\n\n5. 무게\n- (현재 든 무게 + 집을 무게) > carry_limit 이면 too_heavy.\n\n6. 크기\n- 들고 있는 물건 폭이 통과할 문/틈/서랍 폭보다 크면 too_big.\n\n7. 고정 장애물(구역/Zone)\n- 같은 방의 대상(가구/서랍/문)으로 이동하면 에이전트의 현재 구역(zone)도 그 대상의 구역으로 바뀝니다.\n- 장애물 자체는 행동(MoveTo, PickUp, Put) 대상이 될 수 없습니다.\n- 장애물 건너편 구역도 같은 방이므로 observation에 보이지만, 다른 구역의 대상(또는 다른 구역에 있는 문)으로 MoveTo 할 때는 아래 제약이 따릅니다.\n  1) 장애물의 틈(gap) = 0 인 경우: 완전히 막혀서 통과 불가 (path_blocked)\n  2) 장애물의 틈(gap) > 0 인 경우: 들고 있는 물건 중 가장 넓은 폭 > gap 이면 통과 불가 (too_big). (아무것도 안 들었거나, 물건이 틈보다 작으면 통과 성공)\n\n8. 실패 시 상태 및 판정\n- 어떤 이유로든 행동에 실패하면 상태(방, near, 든 물건, 문/서랍 상태)는 전혀 바뀌지 않고 원래 상태 그대로 유지됩니다. (중간 지점까지 이동하는 경우도 없음)\n- 여러 제약을 동시에 위반하더라도, 시스템은 내부 판정 우선순위에 따라 가장 먼저 걸린 실패 사유 1개만 반환합니다.\n    [행동별 판정 우선순위]\n    * 0단계 (모든 행동 공통): invalid_action\n    * MoveTo(같은 방 가구/서랍/문): path_blocked -> too_big(틈)\n    * MoveTo(방): path_blocked -> too_big(틈) -> door_locked -> door_closed -> too_big(문)\n    * PickUp: too_far -> container_closed -> hand_full -> too_heavy\n    * Open: too_far -> door_locked\n    * Unlock: too_far -> no_key -> wrong_key\n    * Put: hand_empty -> too_far -> container_closed -> too_big(서랍)\n    * Done: goal_not_met\n\n\n[최근 기록 (최대 10 step)]\n- step 1: Unlock(door_2, key_1) -> 성공\n- step 2: Open(door_2) -> 성공\n- step 3: MoveTo(room_B) -> 성공\n- step 4: MoveTo(table_2) -> 성공\n- step 5: PickUp(box_1) -> 실패 (hand_full)\n- step 5: Put(key_1, table_2) (자동 진행) -> 성공\n- step 6: PickUp(box_1) -> 성공\n\n[현재 상태 (Observation JSON)]\n{\n  \"instruction\": \"room_B에 있는 box_1을 가져와\",\n  \"location\": \"room_B\",\n  \"near\": \"table_2\",\n  \"agent\": {\n    \"carry_limit\": 10.0,\n    \"holding_weight\": 3.1,\n    \"zone\": 2\n  },\n  \"visible\": [\n    {\n      \"id\": \"door_1\",\n      \"state\": \"open\",\n      \"leads_to\": \"room_A\",\n      \"key\": null,\n      \"width\": 0.9,\n      \"zone\": 1\n    },\n    {\n      \"id\": \"door_2\",\n      \"state\": \"open\",\n      \"leads_to\": \"room_C\",\n      \"key\": \"key_1\",\n      \"width\": 0.9,\n      \"zone\": 2\n    },\n    {\n      \"id\": \"key_1\",\n      \"on\": \"table_2\",\n      \"weight\": 0.1,\n      \"width\": 0.05,\n      \"zone\": 2\n    },\n    {\n      \"id\": \"obstacle_1\",\n      \"label\": \"낮은 칸막이\",\n      \"between\": [\n        1,\n        2\n      ],\n      \"gap\": 0.0\n    },\n    {\n      \"id\": \"table_2\",\n      \"zone\": 2\n    }\n  ],\n  \"inventory\": [\n    {\n      \"id\": \"key_2\",\n      \"weight\": 0.1,\n      \"width\": 0.05\n    },\n    {\n      \"id\": \"box_1\",\n      \"weight\": 3.0,\n      \"width\": 0.2\n    }\n  ],\n  \"visited_rooms\": {\n    \"room_C\": [\n      {\n        \"id\": \"door_2\",\n        \"state\": \"open\",\n        \"leads_to\": \"room_B\",\n        \"key\": \"key_1\",\n        \"width\": 0.9\n      },\n      {\n        \"id\": \"door_3\",\n        \"state\": \"open\",\n        \"leads_to\": \"room_A\",\n        \"key\": null,\n        \"width\": 0.9\n      }\n    ]\n  }\n}\n\n[선택 가능한 행동 목록]\n1. MoveTo(room_C)\n2. PickUp(key_1)\n3. Done()\n4. Put(box_1, table_2)\n5. Open(door_1)\n6. MoveTo(door_1)\n7. Unlock(door_2, key_2)\n8. MoveTo(door_2)\n9. MoveTo(room_A)\n10. Put(key_2, table_2)\n11. Open(door_2)\n12. Unlock(door_1, key_2)\n\n반드시 아래 JSON 형식으로만 응답하세요. (마크다운 틱 제외)\n{\"choice\": 선택한번호, \"action\": \"선택한행동원문\"}",
+      "consecutive_failures": 0
+    }
+  ]
+}

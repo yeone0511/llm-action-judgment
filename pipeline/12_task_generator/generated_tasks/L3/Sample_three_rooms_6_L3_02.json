@@ -1,0 +1,83 @@
+{
+  "task": {
+    "template": "three_rooms_6",
+    "level": 3,
+    "seed": 14002,
+    "instruction": "room_A에 있는 box_1을 table_1에 놓아",
+    "goal": {
+      "on": [
+        "box_1",
+        "table_1"
+      ]
+    },
+    "max_steps": 18,
+    "agent": {
+      "room": "room_A",
+      "near": "door_3",
+      "carry_limit": 10,
+      "holding": [
+        "box_1"
+      ]
+    },
+    "door_1": {
+      "connects": [
+        "room_A",
+        "room_B"
+      ],
+      "width": 0.9,
+      "zones": {
+        "room_A": 2
+      },
+      "locked": false,
+      "open": true
+    },
+    "door_2": {
+      "connects": [
+        "room_B",
+        "room_C"
+      ],
+      "width": 0.9,
+      "locked": false,
+      "open": true
+    },
+    "door_3": {
+      "connects": [
+        "room_A",
+        "room_C"
+      ],
+      "width": 0.9,
+      "zones": {
+        "room_A": 1
+      },
+      "locked": false,
+      "open": true
+    },
+    "table_1": {
+      "room": "room_A",
+      "zone": 2
+    },
+    "drawer_1": {
+      "room": "room_B",
+      "width": 0.4,
+      "open": false
+    },
+    "table_2": {
+      "room": "room_C"
+    },
+    "obstacle_1": {
+      "room": "room_A",
+      "between": [
+        1,
+        2
+      ],
+      "label": "이동식 진열대",
+      "gap": 0.6
+    },
+    "box_1": {
+      "room": "room_A",
+      "held": true,
+      "weight": 6,
+      "width": 0.8
+    }
+  }
+}

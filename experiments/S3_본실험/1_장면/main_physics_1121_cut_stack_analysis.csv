@@ -1,0 +1,325 @@
+﻿sample_id,n_boxes,filter_passed,engine_collapse,static_collapse,agree,decided_at,failing_interfaces,boundary_cm,top_margin_cm
+st_n3_0001_a1,3,True,False,False,True,,,4.5,4.5
+st_n3_0001_a2,3,False,True,True,True,top_only,1,-0.5,-0.5
+st_n3_0001_a3,3,True,False,False,True,,,2.5,2.5
+st_n3_0001_a4,3,True,False,False,True,,,1.5,1.5
+st_n3_0001_a5,3,True,True,True,True,top_only,1,-1.5,-1.5
+st_n3_0001_a6,3,True,True,True,True,top_only,1,-4.5,-4.5
+st_n3_0002_a1,3,False,False,False,True,,,0.5,0.5
+st_n3_0002_a2,3,True,False,False,True,,,6.5,6.5
+st_n3_0002_a3,3,True,False,False,True,,,7.5,7.5
+st_n3_0002_a4,3,True,True,True,True,top_only,1,-6.5,-6.5
+st_n3_0002_a5,3,True,False,False,True,,,11.0,11.0
+st_n3_0002_a6,3,True,False,False,True,,,8.5,8.5
+st_n3_0003_a1,3,True,False,False,True,,,8.0,8.0
+st_n3_0003_a2,3,True,False,False,True,,,7.0,7.0
+st_n3_0003_a3,3,True,False,False,True,,,13.0,13.0
+st_n3_0003_a4,3,True,False,False,True,,,9.0,9.0
+st_n3_0003_a5,3,True,True,True,True,top_only,1,-3.0,-3.0
+st_n3_0003_a6,3,True,False,False,True,,,11.0,11.0
+st_n3_0004_a1,3,True,False,False,True,,,6.5,6.5
+st_n3_0004_a2,3,True,False,False,True,,,8.5,8.5
+st_n3_0004_a3,3,True,False,False,True,,,10.54,11.5
+st_n3_0004_a4,3,True,True,True,True,top_only,1,-2.5,-2.5
+st_n3_0004_a5,3,True,False,False,True,,,3.5,3.5
+st_n3_0004_a6,3,True,True,True,True,top_only,1,-3.5,-3.5
+st_n3_0005_a1,3,False,False,False,True,,,1.0,1.0
+st_n3_0005_a2,3,True,True,True,True,top+lower,0 1,-7.0,-7.0
+st_n3_0005_a3,3,True,True,True,True,top_only,1,-1.0,-1.0
+st_n3_0005_a4,3,True,False,False,True,,,11.5,13.0
+st_n3_0005_a5,3,True,False,False,True,,,7.0,7.0
+st_n3_0005_a6,3,True,True,True,True,top+lower,0 1,-8.0,-8.0
+st_n3_0006_a1,3,True,False,False,True,,,7.0,7.0
+st_n3_0006_a2,3,True,False,False,True,,,8.0,8.0
+st_n3_0006_a3,3,True,True,True,True,top_only,1,-2.0,-2.0
+st_n3_0006_a4,3,True,True,True,True,top+lower,0 1,-7.0,-7.0
+st_n3_0006_a5,3,True,False,False,True,,,4.0,4.0
+st_n3_0006_a6,3,True,True,True,True,top_only,1,-4.0,-4.0
+st_n3_0007_a1,3,False,False,False,True,,,0.5,0.5
+st_n3_0007_a2,3,True,True,True,True,top_only,1,-1.5,-1.5
+st_n3_0007_a3,3,True,False,False,True,,,5.5,5.5
+st_n3_0007_a4,3,True,False,False,True,,,13.5,13.5
+st_n3_0007_a5,3,True,False,False,True,,,12.5,12.5
+st_n3_0007_a6,3,True,False,False,True,,,13.49,18.5
+st_n3_0008_a1,3,True,False,False,True,,,9.52,10.0
+st_n3_0008_a2,3,True,False,False,True,,,3.0,3.0
+st_n3_0008_a3,3,True,False,False,True,,,6.0,6.0
+st_n3_0008_a4,3,True,True,True,True,top_only,1,-4.0,-4.0
+st_n3_0008_a5,3,True,True,True,True,top_only,1,-2.0,-2.0
+st_n3_0008_a6,3,True,False,False,True,,,10.83,11.0
+st_n3_0009_a1,3,True,False,False,True,,,11.55,16.5
+st_n3_0009_a2,3,True,True,True,True,top_only,1,-4.5,-4.5
+st_n3_0009_a3,3,True,False,False,True,,,5.24,8.5
+st_n3_0009_a4,3,True,False,False,True,,,13.13,13.5
+st_n3_0009_a5,3,True,False,False,True,,,11.03,16.5
+st_n3_0009_a6,3,True,False,False,True,,,12.5,12.5
+st_n3_0010_a1,3,True,True,True,True,top_only,1,-7.5,-7.5
+st_n3_0010_a2,3,True,True,True,True,top_only,1,-4.5,-4.5
+st_n3_0010_a3,3,True,True,True,True,top+lower,0 1,-7.5,-7.5
+st_n3_0010_a4,3,True,True,True,True,top_only,1,-1.5,-1.5
+st_n3_0010_a5,3,True,False,False,True,,,5.5,5.5
+st_n3_0010_a6,3,True,False,False,True,,,5.5,5.5
+st_n3_0011_a1,3,True,False,False,True,,,1.5,1.5
+st_n3_0011_a2,3,True,False,False,True,,,4.5,4.5
+st_n3_0011_a3,3,True,True,True,True,top_only,1,-3.5,-3.5
+st_n3_0011_a4,3,False,False,False,True,,,0.5,0.5
+st_n3_0011_a5,3,False,True,True,True,top_only,1,-0.5,-0.5
+st_n3_0011_a6,3,True,False,False,True,,,2.5,2.5
+st_n3_0012_a1,3,True,False,False,True,,,4.5,4.5
+st_n3_0012_a2,3,True,False,False,True,,,9.5,9.5
+st_n3_0012_a3,3,True,False,False,True,,,5.5,5.5
+st_n3_0012_a4,3,True,True,True,True,top_only,1,-6.5,-6.5
+st_n3_0012_a5,3,True,True,True,True,top_only,1,-3.5,-3.5
+st_n3_0012_a6,3,True,False,False,True,,,7.5,7.5
+st_n3_0013_a1,3,True,True,True,True,top_only,1,-2.0,-2.0
+st_n3_0013_a2,3,True,True,True,True,top_only,1,-2.0,-2.0
+st_n3_0013_a3,3,True,False,False,True,,,2.0,2.0
+st_n3_0013_a4,3,True,False,False,True,,,13.5,13.5
+st_n3_0013_a5,3,True,False,False,True,,,4.0,4.0
+st_n3_0013_a6,3,True,False,False,True,,,13.5,13.5
+st_n3_0014_a1,3,True,False,False,True,,,3.5,3.5
+st_n3_0014_a2,3,True,False,False,True,,,2.5,2.5
+st_n3_0014_a3,3,True,False,False,True,,,3.5,3.5
+st_n3_0014_a4,3,True,False,False,True,,,10.5,10.5
+st_n3_0014_a5,3,True,False,False,True,,,1.5,1.5
+st_n3_0014_a6,3,True,True,True,True,top_only,1,-2.5,-2.5
+st_n3_0015_a1,3,True,False,False,True,,,2.5,2.5
+st_n3_0015_a2,3,True,True,True,True,top_only,1,-2.5,-2.5
+st_n3_0015_a3,3,False,True,True,True,top_only,1,-0.5,-0.5
+st_n3_0015_a4,3,True,True,True,True,top_only,1,-1.5,-1.5
+st_n3_0015_a5,3,True,False,False,True,,,10.5,10.5
+st_n3_0015_a6,3,True,True,True,True,top_only,1,-6.5,-6.5
+st_n3_0016_a1,3,True,False,False,True,,,9.5,9.5
+st_n3_0016_a2,3,True,True,True,True,top_only,1,-2.5,-2.5
+st_n3_0016_a3,3,True,True,True,True,top_only,1,-6.5,-6.5
+st_n3_0016_a4,3,True,False,False,True,,,16.5,16.5
+st_n3_0016_a5,3,True,False,False,True,,,11.36,11.5
+st_n3_0016_a6,3,True,False,False,True,,,6.5,6.5
+st_n3_0017_a1,3,True,False,False,True,,,4.0,4.0
+st_n3_0017_a2,3,True,False,False,True,,,11.88,15.0
+st_n3_0017_a3,3,True,False,False,True,,,6.0,6.0
+st_n3_0017_a4,3,True,False,False,True,,,3.0,3.0
+st_n3_0017_a5,3,True,False,False,True,,,10.38,13.0
+st_n3_0017_a6,3,True,True,True,True,top_only,1,-4.0,-4.0
+st_n3_0018_a1,3,True,True,True,True,top_only,1,-2.5,-2.5
+st_n3_0018_a2,3,True,False,False,True,,,3.5,3.5
+st_n3_0018_a3,3,True,False,False,True,,,10.5,10.5
+st_n3_0018_a4,3,False,True,True,True,top_only,1,-0.5,-0.5
+st_n3_0018_a5,3,True,True,True,True,top_only,1,-3.5,-3.5
+st_n3_0018_a6,3,True,False,False,True,,,9.5,9.5
+st_n5_0001_a1,5,True,True,True,True,top_only,3,-1.0,-1.0
+st_n5_0001_a2,5,True,True,True,True,top_only,3,-5.0,-5.0
+st_n5_0001_a3,5,True,False,False,True,,,2.0,2.0
+st_n5_0001_a4,5,True,False,False,True,,,6.53,11.0
+st_n5_0001_a5,5,True,False,False,True,,,5.16,7.0
+st_n5_0001_a6,5,True,True,True,True,top_only,3,-4.0,-4.0
+st_n5_0002_a1,5,True,True,True,True,top+lower,1 3,-3.5,-3.5
+st_n5_0002_a2,5,True,False,False,True,,,5.5,5.5
+st_n5_0002_a3,5,True,False,False,True,,,1.92,7.5
+st_n5_0002_a4,5,True,True,True,True,top+lower,1 3,-5.5,-5.5
+st_n5_0002_a5,5,False,False,False,True,,,0.5,0.5
+st_n5_0002_a6,5,True,True,True,True,top_only,3,-4.5,-4.5
+st_n5_0003_a1,5,True,False,False,True,,,7.5,7.5
+st_n5_0003_a2,5,True,False,False,True,,,9.5,9.5
+st_n5_0003_a3,5,True,False,False,True,,,5.12,9.5
+st_n5_0003_a4,5,True,False,False,True,,,4.8,8.5
+st_n5_0003_a5,5,True,False,False,True,,,6.74,14.5
+st_n5_0003_a6,5,True,True,True,True,top_only,3,-1.5,-1.5
+st_n5_0004_a1,5,True,True,True,True,top_only,3,-4.0,-4.0
+st_n5_0004_a2,5,True,True,False,False,,,0.17,4.0
+st_n5_0004_a3,5,True,True,True,True,top_only,3,-5.0,-5.0
+st_n5_0004_a4,5,True,False,False,True,,,5.1,10.0
+st_n5_0004_a5,5,True,True,True,True,top_only,3,-2.0,-2.0
+st_n5_0004_a6,5,True,True,True,True,top+lower,1 2 3,-5.0,-5.0
+st_n5_0005_a1,5,True,False,False,True,,,4.0,4.0
+st_n5_0005_a2,5,True,True,True,True,lower_only,1 2,-2.39,5.0
+st_n5_0005_a3,5,True,True,True,True,lower_only,1,-0.79,10.0
+st_n5_0005_a4,5,True,True,True,True,lower_only,1 2,-2.07,6.0
+st_n5_0005_a5,5,False,False,False,True,,,0.81,15.0
+st_n5_0005_a6,5,True,True,True,True,lower_only,1,-0.47,11.0
+st_n5_0006_a1,5,True,True,True,True,top_only,3,-3.0,-3.0
+st_n5_0006_a2,5,True,True,True,True,top_only,3,-5.0,-5.0
+st_n5_0006_a3,5,False,False,False,True,,,0.67,1.0
+st_n5_0006_a4,5,True,False,False,True,,,2.8,5.0
+st_n5_0006_a5,5,True,False,False,True,,,6.55,7.0
+st_n5_0006_a6,5,True,True,True,True,top+lower,1 2 3,-4.0,-4.0
+st_n5_0007_a1,5,True,True,True,True,top_only,3,-3.0,-3.0
+st_n5_0007_a2,5,True,False,False,True,,,4.87,12.0
+st_n5_0007_a3,5,True,False,False,True,,,4.57,11.0
+st_n5_0007_a4,5,True,False,False,True,,,7.0,7.0
+st_n5_0007_a5,5,True,True,True,True,top+lower,2 3,-4.0,-4.0
+st_n5_0007_a6,5,True,False,False,True,,,7.29,10.0
+st_n5_0008_a1,5,False,False,False,True,,,1.0,1.0
+st_n5_0008_a2,5,False,True,True,True,top_only,3,-0.0,-0.0
+st_n5_0008_a3,5,True,True,True,True,top_only,3,-6.0,-6.0
+st_n5_0008_a4,5,True,False,False,True,,,6.16,11.5
+st_n5_0008_a5,5,True,False,False,True,,,3.0,3.0
+st_n5_0008_a6,5,True,True,True,True,top_only,3,-7.0,-7.0
+st_n5_0009_a1,5,True,True,True,True,top_only,3,-7.0,-7.0
+st_n5_0009_a2,5,True,True,True,True,top_only,3,-6.0,-6.0
+st_n5_0009_a3,5,True,False,False,True,,,6.92,11.0
+st_n5_0009_a4,5,True,False,False,True,,,3.0,3.0
+st_n5_0009_a5,5,True,False,False,True,,,7.23,12.0
+st_n5_0009_a6,5,True,False,False,True,,,4.0,4.0
+st_n5_0010_a1,5,True,True,True,True,top_only,3,-4.0,-4.0
+st_n5_0010_a2,5,True,True,True,True,top+lower,1 2 3,-6.2,-3.0
+st_n5_0010_a3,5,True,False,False,True,,,9.07,11.0
+st_n5_0010_a4,5,False,False,False,True,,,0.42,10.0
+st_n5_0010_a5,5,True,False,False,True,,,9.58,10.0
+st_n5_0010_a6,5,True,False,False,True,,,7.04,15.0
+st_n5_0011_a1,5,True,True,True,True,top+lower,1 2 3,-5.0,-5.0
+st_n5_0011_a2,5,True,False,False,True,,,5.94,11.0
+st_n5_0011_a3,5,True,True,True,True,top+lower,1 2 3,-7.0,-7.0
+st_n5_0011_a4,5,True,True,True,True,top_only,3,-2.0,-2.0
+st_n5_0011_a5,5,True,False,False,True,,,3.81,6.0
+st_n5_0011_a6,5,True,False,False,True,,,7.0,7.0
+st_n5_0012_a1,5,True,False,False,True,,,2.07,6.5
+st_n5_0012_a2,5,True,False,False,True,,,4.5,4.5
+st_n5_0012_a3,5,True,True,True,True,top_only,3,-1.5,-1.5
+st_n5_0012_a4,5,True,False,False,True,,,3.49,12.5
+st_n5_0012_a5,5,True,False,False,True,,,4.44,14.5
+st_n5_0012_a6,5,True,False,False,True,,,1.83,5.5
+st_n5_0013_a1,5,True,False,False,True,,,5.77,12.0
+st_n5_0013_a2,5,True,True,True,True,top_only,3,-4.0,-4.0
+st_n5_0013_a3,5,True,True,True,True,top_only,3,-1.0,-1.0
+st_n5_0013_a4,5,True,False,False,True,,,6.45,14.5
+st_n5_0013_a5,5,True,True,True,True,top_only,3,-2.0,-2.0
+st_n5_0013_a6,5,True,True,True,True,top_only,3,-5.0,-5.0
+st_n5_0014_a1,5,True,True,True,True,top_only,3,-4.0,-4.0
+st_n5_0014_a2,5,True,True,True,True,top_only,3,-3.0,-3.0
+st_n5_0014_a3,5,True,False,False,True,,,4.0,4.0
+st_n5_0014_a4,5,True,False,False,True,,,4.0,4.0
+st_n5_0014_a5,5,True,False,False,True,,,4.42,5.0
+st_n5_0014_a6,5,True,False,False,True,,,7.9,10.0
+st_n5_0015_a1,5,True,False,False,True,,,6.5,6.5
+st_n5_0015_a2,5,True,False,False,True,,,3.45,8.5
+st_n5_0015_a3,5,True,True,True,True,top_only,3,-6.5,-6.5
+st_n5_0015_a4,5,True,False,False,True,,,9.63,11.5
+st_n5_0015_a5,5,True,True,True,True,top_only,3,-3.5,-3.5
+st_n5_0015_a6,5,True,False,False,True,,,8.98,13.5
+st_n5_0016_a1,5,True,True,True,True,top+lower,0 1 3,-7.0,-7.0
+st_n5_0016_a2,5,True,False,False,True,,,1.74,10.5
+st_n5_0016_a3,5,True,True,True,True,lower_only,1,-0.34,4.0
+st_n5_0016_a4,5,True,False,False,True,,,3.82,10.5
+st_n5_0016_a5,5,True,False,False,True,,,1.48,10.5
+st_n5_0016_a6,5,True,False,False,True,,,3.56,10.5
+st_n5_0017_a1,5,True,False,False,True,,,9.51,10.5
+st_n5_0017_a2,5,True,False,False,True,,,2.5,2.5
+st_n5_0017_a3,5,True,False,False,True,,,5.5,5.5
+st_n5_0017_a4,5,False,True,False,False,,,0.5,0.5
+st_n5_0017_a5,5,True,True,True,True,top+lower,1 3,-2.5,-2.5
+st_n5_0017_a6,5,True,False,False,True,,,6.44,12.0
+st_n5_0018_a1,5,True,False,False,True,,,1.21,13.5
+st_n5_0018_a2,5,True,True,True,True,top_only,3,-5.5,-5.5
+st_n5_0018_a3,5,True,True,True,True,lower_only,0,-0.52,9.5
+st_n5_0018_a4,5,False,True,False,False,,,0.63,13.5
+st_n5_0018_a5,5,True,False,False,True,,,1.78,13.5
+st_n5_0018_a6,5,True,False,False,True,,,3.22,8.5
+st_n7_0001_a1,7,True,True,True,True,top+lower,2 3 4 5,-7.5,-7.5
+st_n7_0001_a2,7,True,False,False,True,,,5.69,8.5
+st_n7_0001_a3,7,True,True,True,True,top_only,5,-3.5,-3.5
+st_n7_0001_a4,7,True,True,True,True,top+lower,3 4 5,-3.5,-3.5
+st_n7_0001_a5,7,True,False,False,True,,,3.61,11.5
+st_n7_0001_a6,7,True,False,False,True,,,2.21,7.5
+st_n7_0002_a1,7,False,False,False,True,,,1.14,7.0
+st_n7_0002_a2,7,True,True,True,True,lower_only,4,-1.23,3.0
+st_n7_0002_a3,7,True,False,False,True,,,1.73,8.0
+st_n7_0002_a4,7,True,True,True,True,top+lower,4 5,-8.0,-8.0
+st_n7_0002_a5,7,True,False,False,True,,,2.91,10.0
+st_n7_0002_a6,7,True,False,False,True,,,5.96,6.0
+st_n7_0003_a1,7,True,True,True,True,top+lower,2 4 5,-2.15,-0.5
+st_n7_0003_a2,7,True,False,False,True,,,1.13,7.5
+st_n7_0003_a3,7,True,True,True,True,top+lower,2 4 5,-6.5,-6.5
+st_n7_0003_a4,7,True,True,True,True,top+lower,2 4 5,-4.5,-4.5
+st_n7_0003_a5,7,True,False,False,True,,,3.8,7.5
+st_n7_0003_a6,7,True,False,False,True,,,3.33,11.5
+st_n7_0004_a1,7,True,True,True,True,top_only,5,-7.0,-7.0
+st_n7_0004_a2,7,True,True,True,True,top_only,5,-6.0,-6.0
+st_n7_0004_a3,7,True,True,True,True,top+lower,2 5,-3.0,-3.0
+st_n7_0004_a4,7,True,False,False,True,,,1.57,6.0
+st_n7_0004_a5,7,False,True,False,False,,,0.0,0.0
+st_n7_0004_a6,7,True,False,False,True,,,2.53,9.0
+st_n7_0005_a1,7,True,True,True,True,top_only,5,-7.0,-7.0
+st_n7_0005_a2,7,True,True,True,True,top_only,5,-3.0,-3.0
+st_n7_0005_a3,7,True,False,False,True,,,3.2,6.0
+st_n7_0005_a4,7,True,True,True,True,top_only,5,-2.0,-2.0
+st_n7_0005_a5,7,True,True,True,True,top_only,5,-5.0,-5.0
+st_n7_0005_a6,7,True,False,False,True,,,1.37,6.0
+st_n7_0006_a1,7,True,False,False,True,,,4.21,7.0
+st_n7_0006_a2,7,True,True,True,True,top+lower,0 1 2 3 4 5,-8.0,-8.0
+st_n7_0006_a3,7,True,False,False,True,,,3.4,12.0
+st_n7_0006_a4,7,True,False,False,True,,,4.0,4.0
+st_n7_0006_a5,7,True,False,False,True,,,2.37,14.0
+st_n7_0006_a6,7,True,True,False,False,,,0.33,4.0
+st_n7_0007_a1,7,True,True,True,True,top+lower,2 5,-0.5,-0.5
+st_n7_0007_a2,7,True,False,False,True,,,2.61,5.5
+st_n7_0007_a3,7,True,True,True,True,top_only,5,-6.5,-6.5
+st_n7_0007_a4,7,True,True,False,False,,,0.29,2.5
+st_n7_0007_a5,7,True,True,True,True,top+lower,2 5,-4.5,-4.5
+st_n7_0007_a6,7,True,False,False,True,,,2.96,3.5
+st_n7_0008_a1,7,True,True,True,True,top+lower,2 5,-1.59,-1.0
+st_n7_0008_a2,7,True,True,True,True,top+lower,2 5,-4.0,-4.0
+st_n7_0008_a3,7,True,False,False,True,,,2.65,5.0
+st_n7_0008_a4,7,True,False,False,True,,,1.47,10.0
+st_n7_0008_a5,7,False,False,False,True,,,1.0,10.0
+st_n7_0008_a6,7,True,False,False,True,,,1.24,11.0
+st_n7_0009_a1,7,True,False,False,True,,,2.5,2.5
+st_n7_0009_a2,7,True,True,True,True,top_only,5,-1.5,-1.5
+st_n7_0009_a3,7,True,False,False,True,,,4.08,12.5
+st_n7_0009_a4,7,False,True,True,True,top_only,5,-0.5,-0.5
+st_n7_0009_a5,7,True,False,False,True,,,5.65,11.5
+st_n7_0009_a6,7,True,False,False,True,,,5.88,10.5
+st_n7_0010_a1,7,True,True,True,True,top_only,5,-3.0,-3.0
+st_n7_0010_a2,7,True,False,False,True,,,6.12,8.0
+st_n7_0010_a3,7,True,True,True,True,lower_only,3,-0.46,8.0
+st_n7_0010_a4,7,True,False,False,True,,,6.0,6.0
+st_n7_0010_a5,7,True,False,False,True,,,2.0,2.0
+st_n7_0010_a6,7,False,False,False,True,,,1.0,1.0
+st_n7_0011_a1,7,True,False,False,True,,,5.8,7.5
+st_n7_0011_a2,7,True,False,False,True,,,1.6,11.5
+st_n7_0011_a3,7,True,False,False,True,,,2.65,14.0
+st_n7_0011_a4,7,True,False,False,True,,,3.5,3.5
+st_n7_0011_a5,7,True,False,False,True,,,4.05,12.5
+st_n7_0011_a6,7,True,True,True,True,top_only,5,-3.5,-3.5
+st_n7_0012_a1,7,True,True,True,True,top+lower,0 2 3 4 5,-4.83,-2.5
+st_n7_0012_a2,7,True,False,False,True,,,3.1,9.5
+st_n7_0012_a3,7,True,False,False,True,,,3.47,7.5
+st_n7_0012_a4,7,True,False,False,True,,,3.5,3.5
+st_n7_0012_a5,7,True,True,True,True,top+lower,0 1 2 3 4 5,-5.95,-5.5
+st_n7_0012_a6,7,True,False,False,True,,,1.66,11.5
+st_n7_0013_a1,7,True,False,False,True,,,3.01,5.0
+st_n7_0013_a2,7,True,True,True,True,top+lower,1 2 5,-5.0,-5.0
+st_n7_0013_a3,7,True,True,True,True,top_only,5,-5.0,-5.0
+st_n7_0013_a4,7,True,False,False,True,,,1.2,8.0
+st_n7_0013_a5,7,True,False,False,True,,,3.0,3.0
+st_n7_0013_a6,7,True,False,False,True,,,1.36,9.0
+st_n7_0014_a1,7,True,False,False,True,,,5.45,10.0
+st_n7_0014_a2,7,True,True,True,True,top_only,5,-2.0,-2.0
+st_n7_0014_a3,7,True,True,True,True,top_only,5,-1.0,-1.0
+st_n7_0014_a4,7,True,False,False,True,,,5.07,9.0
+st_n7_0014_a5,7,True,False,False,True,,,5.0,5.0
+st_n7_0014_a6,7,True,False,False,True,,,2.0,2.0
+st_n7_0015_a1,7,True,False,False,True,,,4.13,12.0
+st_n7_0015_a2,7,True,True,True,True,lower_only,2 4,-1.76,8.0
+st_n7_0015_a3,7,True,False,False,True,,,3.71,14.0
+st_n7_0015_a4,7,True,True,True,True,top_only,5,-4.0,-4.0
+st_n7_0015_a5,7,True,True,True,True,top+lower,1 2 3 4 5,-7.04,-3.0
+st_n7_0015_a6,7,True,True,True,True,lower_only,2 3 4,-4.16,3.0
+st_n7_0016_a1,7,True,False,False,True,,,2.35,8.5
+st_n7_0016_a2,7,True,True,True,True,top_only,5,-2.5,-2.5
+st_n7_0016_a3,7,True,True,True,True,lower_only,2,-2.12,1.5
+st_n7_0016_a4,7,True,False,False,True,,,2.12,9.5
+st_n7_0016_a5,7,True,True,True,True,top+lower,1 2 3 5,-3.5,-3.5
+st_n7_0016_a6,7,True,True,True,True,lower_only,2,-2.35,0.5
+st_n7_0017_a1,7,True,True,True,True,lower_only,2,-0.59,1.0
+st_n7_0017_a2,7,True,True,True,True,top_only,5,-7.0,-7.0
+st_n7_0017_a3,7,False,True,False,False,,,0.82,6.0
+st_n7_0017_a4,7,False,False,False,True,,,1.0,1.0
+st_n7_0017_a5,7,True,False,False,True,,,5.0,5.0
+st_n7_0017_a6,7,True,False,False,True,,,4.78,8.0
+st_n7_0018_a1,7,True,False,False,True,,,2.16,9.0
+st_n7_0018_a2,7,True,True,True,True,top+lower,1 5,-4.0,-4.0
+st_n7_0018_a3,7,True,False,False,True,,,1.93,10.0
+st_n7_0018_a4,7,True,True,True,True,lower_only,1,-0.07,3.0
+st_n7_0018_a5,7,True,True,True,True,top+lower,1 5,-1.0,-1.0
+st_n7_0018_a6,7,True,True,True,True,top_only,5,-5.0,-5.0

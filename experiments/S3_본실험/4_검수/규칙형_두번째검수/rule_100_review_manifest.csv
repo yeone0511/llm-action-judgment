@@ -1,0 +1,101 @@
+﻿state_id,level,action,selection_seed
+s_007b97e1b025,1,Open(door_3),20261123
+s_05eaaa68883e,1,Open(door_2),20261123
+s_07b69f28bf06,1,MoveTo(room_B),20261123
+s_23450b0edf85,1,MoveTo(drawer_1),20261123
+s_27ee4452b66e,1,PickUp(box_1),20261123
+s_2e453b62cba4,1,MoveTo(door_3),20261123
+s_30c5ae3d9d2a,1,PickUp(apple_1),20261123
+s_364fee9ee506,1,Open(door_3),20261123
+s_4312154bfd1b,1,Open(door_3),20261123
+s_5028a38120a1,1,MoveTo(drawer_1),20261123
+s_527d0d780135,1,MoveTo(door_2),20261123
+s_58828a982438,1,Open(door_2),20261123
+s_58c8cfbf172f,1,MoveTo(door_1),20261123
+s_5c0959770935,1,MoveTo(door_3),20261123
+s_718b46bc49e4,1,Open(door_3),20261123
+s_7f6abc9918be,1,MoveTo(table_1),20261123
+s_971f10c5efe1,1,MoveTo(door_3),20261123
+s_9d3db0e94550,1,"Put(apple_1, table_1)",20261123
+s_a00420ec2444,1,MoveTo(door_1),20261123
+s_ad1d1eddd548,1,MoveTo(room_C),20261123
+s_be9324b38a10,1,MoveTo(room_A),20261123
+s_cb7addfcc7f5,1,Open(drawer_1),20261123
+s_d5922020b767,1,Open(door_1),20261123
+s_dd57f097ea67,1,MoveTo(door_3),20261123
+s_dfd162cdf1fc,1,MoveTo(door_1),20261123
+s_e0ee9c073299,1,MoveTo(room_C),20261123
+s_e12f7001b38c,1,MoveTo(door_1),20261123
+s_e41f2e294c3e,1,Open(drawer_1),20261123
+s_e7ed2d6c538b,1,"Put(box_1, table_1)",20261123
+s_f43b01a1bc4e,1,Open(door_3),20261123
+s_f84a61d03aaa,1,MoveTo(room_B),20261123
+s_fc477173fa08,1,MoveTo(room_C),20261123
+s_ff77e881f9db,1,Open(drawer_1),20261123
+s_0b42dcd422c0,2,Open(door_3),20261123
+s_160a07f9df88,2,MoveTo(drawer_1),20261123
+s_1a01a792cf1d,2,MoveTo(room_B),20261123
+s_1e0042178ba9,2,"Unlock(door_2, key_2)",20261123
+s_1e242f7b1253,2,Open(door_3),20261123
+s_1e4fa4c221d5,2,PickUp(box_1),20261123
+s_1e937b14a669,2,Open(door_3),20261123
+s_29ac993fa4d1,2,Open(door_1),20261123
+s_45780280c83b,2,"Unlock(door_1, key_2)",20261123
+s_4e893caf18a3,2,Open(door_2),20261123
+s_4ed9a1eff6d5,2,Open(door_3),20261123
+s_5934569f5e82,2,PickUp(key_1),20261123
+s_6190b77c26ac,2,MoveTo(door_1),20261123
+s_63b792c7e22f,2,PickUp(key_1),20261123
+s_6d1495520c52,2,"Unlock(door_1, key_1)",20261123
+s_70e96c89c86a,2,PickUp(key_1),20261123
+s_71ca4501dbc2,2,MoveTo(table_1),20261123
+s_727f9605a4dc,2,Open(door_1),20261123
+s_760cf895b3f9,2,MoveTo(room_B),20261123
+s_78376da4c80b,2,MoveTo(room_B),20261123
+s_9052ae282a9c,2,MoveTo(door_3),20261123
+s_a41e78ce14cc,2,Open(door_1),20261123
+s_a4c6e522861a,2,"Unlock(door_1, key_1)",20261123
+s_ad98331fea0b,2,PickUp(box_1),20261123
+s_b708d1926bf8,2,Open(door_2),20261123
+s_ba89e7d4a71b,2,"Unlock(door_2, key_1)",20261123
+s_bb204b3ffc57,2,MoveTo(room_C),20261123
+s_c6286dc601b9,2,MoveTo(table_1),20261123
+s_db02b3e117b4,2,MoveTo(door_3),20261123
+s_e70c139ee7ee,2,Open(door_3),20261123
+s_ebed849da8f9,2,Open(drawer_1),20261123
+s_f2845eae08ea,2,PickUp(key_1),20261123
+s_f337ea40c8e2,2,"Unlock(door_2, key_2)",20261123
+s_1bc9163fde0d,3,PickUp(key_1),20261123
+s_2ea89d14bb06,3,"Put(key_1, table_1)",20261123
+s_2f44235f62eb,3,MoveTo(room_C),20261123
+s_362a86de3c1c,3,MoveTo(room_B),20261123
+s_388815b49246,3,MoveTo(room_A),20261123
+s_41470c46bcf2,3,"Put(box_1, table_1)",20261123
+s_421c46f1ae0e,3,Open(door_3),20261123
+s_4251e9834826,3,MoveTo(room_C),20261123
+s_441a177044b9,3,Open(drawer_1),20261123
+s_4ce7e18c03cd,3,Open(door_1),20261123
+s_53a256116602,3,MoveTo(room_B),20261123
+s_54085676f75a,3,Open(door_3),20261123
+s_5521ca9b6723,3,Open(door_3),20261123
+s_58d634441e9b,3,MoveTo(door_1),20261123
+s_687082e6a3e8,3,MoveTo(door_2),20261123
+s_6a00bee38ae2,3,MoveTo(table_1),20261123
+s_7a52612db50d,3,Open(door_2),20261123
+s_7e36340d0aca,3,MoveTo(door_2),20261123
+s_8d8cbdb13ac9,3,Open(door_2),20261123
+s_980a68d3ab3a,3,MoveTo(room_C),20261123
+s_98655c44e745,3,Open(door_1),20261123
+s_994453e710a5,3,MoveTo(room_B),20261123
+s_9dee6f9524ce,3,Open(door_1),20261123
+s_9f42d111375b,3,MoveTo(door_2),20261123
+s_a04f35fe3b51,3,Open(door_2),20261123
+s_a2b3655dcfe1,3,Open(door_3),20261123
+s_a65dca4155f1,3,Open(door_3),20261123
+s_aef53a8cd92d,3,MoveTo(room_A),20261123
+s_cae790560aaf,3,MoveTo(table_1),20261123
+s_daf6a5778079,3,PickUp(box_1),20261123
+s_ea44462e53f9,3,MoveTo(room_A),20261123
+s_f19c07248993,3,Open(door_3),20261123
+s_f8dfacd4df98,3,MoveTo(room_B),20261123
+s_ff1ad78324f0,3,PickUp(box_1),20261123

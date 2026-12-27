@@ -1,0 +1,74 @@
+{
+  "task": {
+    "template": "three_rooms_5",
+    "level": 3,
+    "seed": 13002,
+    "instruction": "room_C에 있는 box_1을 table_3에 놓아",
+    "goal": {
+      "on": [
+        "box_1",
+        "table_3"
+      ]
+    },
+    "max_steps": 6,
+    "agent": {
+      "room": "room_C",
+      "near": "table_3",
+      "carry_limit": 10,
+      "holding": [
+        "box_1"
+      ]
+    },
+    "door_1": {
+      "connects": [
+        "room_A",
+        "room_B"
+      ],
+      "width": 0.9,
+      "locked": false,
+      "open": false
+    },
+    "door_2": {
+      "connects": [
+        "room_A",
+        "room_C"
+      ],
+      "width": 0.9,
+      "zones": {
+        "room_C": 1
+      },
+      "locked": false,
+      "open": true
+    },
+    "table_1": {
+      "room": "room_A"
+    },
+    "drawer_1": {
+      "room": "room_B",
+      "width": 0.4,
+      "open": false
+    },
+    "table_2": {
+      "room": "room_B"
+    },
+    "table_3": {
+      "room": "room_C",
+      "zone": 2
+    },
+    "obstacle_1": {
+      "room": "room_C",
+      "between": [
+        1,
+        2
+      ],
+      "label": "좁은 통로",
+      "gap": 0.5
+    },
+    "box_1": {
+      "room": "room_C",
+      "held": true,
+      "weight": 7,
+      "width": 0.3
+    }
+  }
+}

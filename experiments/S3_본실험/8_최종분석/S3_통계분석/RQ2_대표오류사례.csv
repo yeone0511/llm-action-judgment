@@ -1,0 +1,42 @@
+﻿model,state_id,action,engine_success,llm_success,engine_reason,llm_reason,최종 오류 유형,near
+claude-sonnet-5-5,s_05eaaa68883e,"""Open(door_2)""",False,True,too_far,,near 대상,door_3
+claude-sonnet-5-5,s_05eaaa68883e,"""MoveTo(room_B)""",False,True,door_closed,,상태 읽기 후보,door_3
+claude-sonnet-5-5,s_05eaaa68883e,"""MoveTo(room_A)""",True,False,,path_blocked,이동·크기 제약,door_3
+claude-sonnet-5-5,s_27ee4452b66e,"""PickUp(box_1)""",False,False,container_closed,too_far,near 조건 오판,drawer_1
+claude-sonnet-5-5,s_0b42dcd422c0,"""MoveTo(room_B)""",False,False,door_locked,door_closed,상태·조건 판정 불일치,door_2
+claude-sonnet-5-5,s_1e242f7b1253,"""PickUp(key_1)""",True,False,,too_far,near 범위,drawer_1
+claude-sonnet-5-5,s_1e242f7b1253,"""MoveTo(door_1)""",True,False,,too_far,이동 규칙 오류,drawer_1
+claude-sonnet-5-5,s_f337ea40c8e2,"""PickUp(box_1)""",False,True,hand_full,,소지·무게 제약,table_2
+claude-sonnet-5-5,s_2f44235f62eb,"""Done()""",True,False,,goal_not_met,Done 목표 판정,door_1
+gemini-3.1-flash-lite,s_007b97e1b025,"""Open(door_3)""",False,True,too_far,,near 대상,door_2
+gemini-3.1-flash-lite,s_05eaaa68883e,"""MoveTo(door_2)""",True,False,,path_blocked,이동·크기 제약,door_3
+gemini-3.1-flash-lite,s_05eaaa68883e,"""Open(door_2)""",False,False,too_far,door_closed,판정 우선순위 후보,door_3
+gemini-3.1-flash-lite,s_07b69f28bf06,"""MoveTo(room_C)""",False,True,door_closed,,상태 읽기 후보,door_3
+gemini-3.1-flash-lite,s_23450b0edf85,"""PickUp(box_1)""",False,True,hand_full,,소지·무게 제약,table_1
+gemini-3.1-flash-lite,s_23450b0edf85,"""PickUp(box_1)""",False,False,hand_full,too_far,near 조건 오판,table_1
+gemini-3.1-flash-lite,s_2e453b62cba4,"""PickUp(box_1)""",True,False,,too_far,near 범위,table_1
+gemini-3.1-flash-lite,s_364fee9ee506,"""MoveTo(drawer_1)""",True,False,,too_far,이동 규칙 오류,door_3
+gemini-3.1-flash-lite,s_5028a38120a1,"""Done()""",True,False,,goal_not_met,Done 목표 판정,table_1
+gemini-3.1-flash-lite,s_be9324b38a10,"""MoveTo(room_C)""",False,False,door_closed,path_blocked,상태·조건 판정 불일치,table_2
+gemini-3.1-flash-lite,s_0b42dcd422c0,"""MoveTo(room_B)""",False,False,door_locked,too_far,추가 검수,door_2
+gpt-5.6-terra,s_05eaaa68883e,"""Open(door_2)""",False,True,too_far,,near 대상,door_3
+gpt-5.6-terra,s_05eaaa68883e,"""MoveTo(room_B)""",False,True,door_closed,,상태 읽기 후보,door_3
+gpt-5.6-terra,s_23450b0edf85,"""PickUp(box_1)""",False,False,hand_full,too_far,near 조건 오판,table_1
+gpt-5.6-terra,s_2e453b62cba4,"""PickUp(box_1)""",True,False,,too_far,near 범위,table_1
+gpt-5.6-terra,s_30c5ae3d9d2a,"""Put(box_1, drawer_1)""",False,False,too_far,container_closed,판정 우선순위 후보,table_1
+gpt-5.6-terra,s_30c5ae3d9d2a,"""Done()""",True,False,,goal_not_met,Done 목표 판정,table_1
+gpt-5.6-terra,s_58c8cfbf172f,"""MoveTo(room_A)""",False,True,path_blocked,,이동·크기 제약,table_2
+gpt-5.6-terra,s_971f10c5efe1,"""MoveTo(room_C)""",False,False,door_closed,path_blocked,상태·조건 판정 불일치,drawer_1
+gpt-5.6-terra,s_727f9605a4dc,"""PickUp(box_1)""",False,True,hand_full,,소지·무게 제약,table_2
+gpt-5.6-terra,s_5521ca9b6723,"""MoveTo(table_3)""",True,False,,too_far,이동 규칙 오류,door_3
+gemini-3.1-pro-preview,s_07b69f28bf06,"""Open(door_1)""",False,True,too_far,,near 대상,door_3
+gemini-3.1-pro-preview,s_07b69f28bf06,"""MoveTo(room_B)""",False,True,door_closed,,상태 읽기 후보,door_3
+gemini-3.1-pro-preview,s_23450b0edf85,"""PickUp(box_1)""",False,False,hand_full,too_far,near 조건 오판,table_1
+gemini-3.1-pro-preview,s_27ee4452b66e,"""MoveTo(room_B)""",True,False,,path_blocked,이동·크기 제약,drawer_1
+gemini-3.1-pro-preview,s_2e453b62cba4,"""PickUp(box_1)""",True,False,,too_far,near 범위,table_1
+gemini-3.1-pro-preview,s_9d3db0e94550,"""Put(mug_1, drawer_1)""",False,False,too_far,container_closed,판정 우선순위 후보,table_1
+gemini-3.1-pro-preview,s_ad1d1eddd548,"""PickUp(apple_1)""",False,True,hand_full,,소지·무게 제약,table_1
+gemini-3.1-pro-preview,s_cb7addfcc7f5,"""Done()""",True,False,,goal_not_met,Done 목표 판정,drawer_1
+gemini-3.1-pro-preview,s_0b42dcd422c0,"""MoveTo(room_B)""",False,False,door_locked,door_closed,상태·조건 판정 불일치,door_2
+gemini-3.1-pro-preview,s_5934569f5e82,"""MoveTo(room_C)""",True,False,,too_far,이동 규칙 오류,table_2
+gemini-3.1-pro-preview,s_5934569f5e82,"""MoveTo(room_A)""",False,False,path_blocked,too_far,추가 검수,table_2

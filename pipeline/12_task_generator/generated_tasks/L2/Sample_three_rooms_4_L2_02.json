@@ -1,0 +1,62 @@
+{
+  "task": {
+    "template": "three_rooms_4",
+    "level": 2,
+    "seed": 12002,
+    "instruction": "room_C에 있는 box_1을 가져와",
+    "goal": {
+      "holding": "box_1"
+    },
+    "max_steps": 36,
+    "agent": {
+      "room": "room_A",
+      "near": "drawer_1",
+      "carry_limit": 10
+    },
+    "door_1": {
+      "connects": [
+        "room_A",
+        "room_B"
+      ],
+      "width": 0.9,
+      "locked": false,
+      "open": false
+    },
+    "door_2": {
+      "connects": [
+        "room_B",
+        "room_C"
+      ],
+      "width": 0.9,
+      "locked": true,
+      "open": false,
+      "key": "key_1"
+    },
+    "table_1": {
+      "room": "room_A"
+    },
+    "drawer_1": {
+      "room": "room_A",
+      "width": 0.4,
+      "open": false
+    },
+    "table_2": {
+      "room": "room_B"
+    },
+    "shelf_1": {
+      "room": "room_C"
+    },
+    "key_1": {
+      "room": "room_A",
+      "in": "drawer_1",
+      "weight": 0.1,
+      "width": 0.05
+    },
+    "box_1": {
+      "room": "room_C",
+      "on": "shelf_1",
+      "weight": 2,
+      "width": 0.2
+    }
+  }
+}
