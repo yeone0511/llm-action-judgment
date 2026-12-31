@@ -36,6 +36,7 @@ Evaluating the Reliability of LLM Action Success Judgments by Task Type for Buil
 | 필터에서 제외한 91개 문항의 판정 | `experiments/S4_추가실험/필터제외_91문항/` |
 | reasoning effort high 재판정 | `experiments/S4_추가실험/effort_high_62문항/` |
 | 시간 간격, 반복 계산 횟수, 판정 시점 검사 | `experiments/S4_추가실험/시뮬레이터_설정/` |
+| 장면 단위 부트스트랩(5.2절), 제외 문항을 포함한 학습 쌍 비율(표 A-8) | `experiments/S4_추가실험/재분석.py` |
 
 파일 안의 `규칙형`, `계산형`, `충돌형`은 논문의 규칙, 쌓기, 충돌 과제입니다.
 
